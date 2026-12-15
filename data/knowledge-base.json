@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "metaStaples": {
+    "title": "META STAPLES",
+    "format": "Yu-Gi-Oh! TCG · Advanced Format · Europe",
+    "reviewCadence": "Mensile",
+    "lastReviewed": "2026-12-15",
+    "reviewStatus": "Prima struttura pubblicata · catalogo da ampliare e verificare",
+    "description": "Archivio trasversale di carte generiche e staple. Genericità, diffusione e rilevanza competitiva sono valutazioni distinte: una carta non viene definita meta staple senza riscontri nel formato.",
+    "categories": [
+      {
+        "id": "hand-traps",
+        "name": "Hand Traps",
+        "description": "Interazioni attivabili dalla mano durante il turno avversario."
+      },
+      {
+        "id": "board-breakers",
+        "name": "Board Breakers",
+        "description": "Carte per superare o smontare board già sviluppate."
+      },
+      {
+        "id": "generic-monsters",
+        "name": "Generic Monsters & Extenders",
+        "description": "Mostri generici, starter ed extender utilizzabili in più strategie."
+      },
+      {
+        "id": "xyz",
+        "name": "Xyz Staples",
+        "description": "Mostri Xyz generici e strumenti per linee Xyz."
+      },
+      {
+        "id": "synchro",
+        "name": "Synchro Staples",
+        "description": "Mostri Synchro generici e strumenti per linee Synchro."
+      },
+      {
+        "id": "fusion",
+        "name": "Fusion Staples",
+        "description": "Mostri Fusion generici e strumenti per linee Fusion."
+      },
+      {
+        "id": "link",
+        "name": "Link Staples",
+        "description": "Mostri Link generici e strumenti per linee Link."
+      },
+      {
+        "id": "ritual",
+        "name": "Ritual Staples",
+        "description": "Carte generiche di supporto alle Summon Ritual e ai motori Ritual."
+      },
+      {
+        "id": "spells",
+        "name": "Spell Staples",
+        "description": "Magie generiche di interazione, vantaggio e utility."
+      },
+      {
+        "id": "traps",
+        "name": "Trap Staples",
+        "description": "Trappole generiche e strumenti di controllo."
+      }
+    ],
+    "entries": [],
+    "sources": [
+      {
+        "label": "TCG Contender · Meta TCG",
+        "url": "https://tcgcontender.com/yugioh/meta/tcg",
+        "purpose": "Analisi del meta e risultati aggregati."
+      },
+      {
+        "label": "YGOrganization · Yu-Gi-Oh! TCG",
+        "url": "https://ygorganization.com/",
+        "purpose": "Notizie e aggiornamenti del TCG."
+      },
+      {
+        "label": "Konami · Forbidden & Limited List",
+        "url": "https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/",
+        "purpose": "Verifica preventiva della legalità delle carte."
+      }
+    ]
+  },
+  "ruling": {
+    "title": "RULING",
+    "format": "Yu-Gi-Oh! TCG · Advanced Format",
+    "reviewCadence": "Mensile + aggiornamenti straordinari",
+    "lastReviewed": "2026-12-15",
+    "reviewStatus": "Archivio di riferimento iniziale · casi specifici da inserire e verificare",
+    "description": "Archivio consultabile di chiarimenti sulle interazioni. Ogni scheda dovrà distinguere testo della carta, regole generali, ruling ufficiale e policy di torneo; i casi non confermati non saranno presentati come ruling ufficiali.",
+    "principles": [
+      {
+        "title": "Problem-Solving Card Text (PSCT)",
+        "text": "Aiuta a leggere condizioni, costi, attivazioni, risoluzioni e relazioni tra le parti del testo."
+      },
+      {
+        "title": "Fast Effect Timing",
+        "text": "Riferimento per stabilire quando gli effetti rapidi possono essere attivati e come si costruiscono le Chain."
+      },
+      {
+        "title": "Game mechanics",
+        "text": "Regole su Summon, priorità di attivazione, Damage Step, targeting, distruzione, negazione e risoluzione."
+      },
+      {
+        "title": "Tournament Policy",
+        "text": "Le procedure di torneo e le penalità sono distinte dai ruling sulle carte."
+      }
+    ],
+    "caseTemplate": [
+      "Carte coinvolte",
+      "Situazione iniziale e stato del campo",
+      "Effetto/azione che avvia l'interazione",
+      "Costi e condizioni",
+      "Finestra di attivazione e Chain",
+      "Risoluzione passo per passo",
+      "Conclusione",
+      "Fonte ufficiale e data di verifica"
+    ],
+    "sources": [
+      {
+        "label": "Konami · Judge Program FAQ",
+        "url": "https://www.yugioh-card.com/en/judges/judge-faq/",
+        "purpose": "Indicazioni ufficiali sulle fonti di ruling e sullo studio delle regole."
+      },
+      {
+        "label": "Konami · Problem-Solving Card Text",
+        "url": "https://www.yugioh-card.com/en/play/psct/",
+        "purpose": "Guida ufficiale alla lettura del testo delle carte."
+      },
+      {
+        "label": "Konami · Fast Effect Timing",
+        "url": "https://www.yugioh-card.com/en/play/fast-effect-timing/",
+        "purpose": "Guida ufficiale alle finestre di attivazione e alle Chain."
+      },
+      {
+        "label": "Konami Europe · Tournament Policy",
+        "url": "https://www.yugioh-card.com/eu/events/",
+        "purpose": "Documentazione ufficiale per il gioco organizzato europeo."
+      }
+    ],
+    "cases": []
+  },
+  "bannedList": {
+    "title": "BANNED LIST",
+    "format": "Yu-Gi-Oh! TCG · Advanced Format · Europe",
+    "reviewCadence": "Controllo settimanale + aggiornamento immediato alle pubblicazioni",
+    "lastChecked": "2026-12-15",
+    "effectiveDate": "2026-10-19",
+    "status": "Ultima lista ufficiale individuata: effective from 19 October 2026",
+    "description": "La legalità delle carte va verificata sulla lista ufficiale Konami TCG europea. Le limitazioni si applicano al totale delle copie nel Main Deck, Extra Deck e Side Deck.",
+    "rules": [
+      {
+        "name": "Forbidden",
+        "limit": "0 copie",
+        "description": "Non utilizzabile nel Main Deck, Extra Deck o Side Deck."
+      },
+      {
+        "name": "Limited",
+        "limit": "Massimo 1 copia",
+        "description": "Massimo una copia complessiva tra Main Deck, Extra Deck e Side Deck."
+      },
+      {
+        "name": "Semi-Limited",
+        "limit": "Massimo 2 copie",
+        "description": "Massimo due copie complessive tra Main Deck, Extra Deck e Side Deck."
+      }
+    ],
+    "officialUrl": "https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/",
+    "archiveUrl": "https://www.yugioh-card.com/en/limited/",
+    "note": "Questa sezione rimanda alla fonte ufficiale live: non mostra un elenco locale copiato che potrebbe diventare obsoleto. Data di efficacia e stato vengono riconfermati durante ogni controllo."
+  }
+}
