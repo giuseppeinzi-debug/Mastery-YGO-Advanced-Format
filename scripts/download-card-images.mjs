@@ -34,15 +34,21 @@ for (const name of names) {
     }
   }
   if (!card) continue;
-  const image = await fetch(card.card_images[0].image_url_small);
-  if (!image.ok) throw new Error('Download immagine fallito: ' + name);
-  const buffer = Buffer.from(await image.arrayBuffer());
-  const filename = card.id + '.jpg';
-  await fs.writeFile(path.join(outDir, filename), buffer);
-  mapping[name] = 'assets/cards/' + filename;
   details[name] = { id: card.id, name: card.name, type: card.type, desc: card.desc, race: card.race, attribute: card.attribute, level: card.level, atk: card.atk, def: card.def, scale: card.scale, linkval: card.linkval };
+  try {
+    const image = await fetch(card.card_images[0].image_url_small);
+    if (!image.ok) throw new Error('HTTP ' + image.status);
+    const buffer = Buffer.from(await image.arrayBuffer());
+    const filename = card.id + '.jpg';
+    await fs.writeFile(path.join(outDir, filename), buffer);
+    mapping[name] = 'assets/cards/' + filename;
+  } catch (error) {
+    if (requiredNames.has(name)) throw new Error('Download immagine fallito: ' + name + ': ' + error.message);
+    console.warn('Miniatura opzionale non scaricata:', name, error.message);
+  }
   console.log('Scaricata miniatura:', name);
   await sleep(120);
 }
 await fs.writeFile('data/card-images.json', JSON.stringify(mapping, null, 2) + '\n');
-console.log('Miniature locali pronte:', Object.keys(mapping).length);
+await fs.writeFile('data/card-details.json', JSON.stringify(details, null, 2) + '\\n');
+console.log('Miniature e testi carta pronti:', Object.keys(mapping).length, Object.keys(details).length);
