@@ -37,7 +37,8 @@ for (const name of names) {
   if (!card) continue;
   details[name] = { id: card.id, name: card.name, type: card.type, desc: card.desc, race: card.race, attribute: card.attribute, level: card.level, atk: card.atk, def: card.def, scale: card.scale, linkval: card.linkval };
   try {
-    const image = await fetch(card.card_images[0].image_url_small);
+    const imageUrl = name === 'Odd-Eyes Rebellion Dragon Overlord' ? card.card_images[0].image_url : card.card_images[0].image_url_small;
+    const image = await fetch(imageUrl);
     if (!image.ok) throw new Error('HTTP ' + image.status);
     const buffer = Buffer.from(await image.arrayBuffer());
     const filename = card.id + '.jpg';
