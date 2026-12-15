@@ -39,3 +39,14 @@
  .stat{padding:10px 8px}
  .stat span{font-size:10px}
 }
+
+/* Learning dashboard */
+.learning-dashboard{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:14px;margin:22px 0 30px}
+.learning-progress,.next-step{padding:20px;background:linear-gradient(145deg,#172238,#111a2b);border:1px solid var(--line);border-radius:15px}
+.learning-progress-top{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.learning-progress-top strong{font-size:30px;color:var(--gold)}
+.learning-progress .progress{margin:12px 0 8px;height:8px}
+.learning-progress p,.next-step p{color:var(--muted);font-size:13px;margin:8px 0 0}
+.next-step h2{font-size:22px;margin:8px 0 5px}
+.next-step-status{display:inline-block;margin-top:13px;padding:4px 9px;border:1px solid #6b5737;border-radius:99px;color:var(--gold);font-size:9px;font-weight:800;letter-spacing:1px}
+@media(max-width:760px){.learning-dashboard{grid-template-columns:1fr;gap:9px;margin:16px 0 24px}.learning-progress,.next-step{padding:15px}.next-step h2{font-size:19px}}
