@@ -122,3 +122,9 @@
 .ban-card-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:10px 12px;background:#121d30;border:1px solid #26334a;border-radius:8px;min-width:0}
 .ban-card-row span{font-size:12px;overflow-wrap:anywhere}.ban-card-row b{flex:0 0 auto;color:var(--muted);font-size:10px;white-space:nowrap}
 @media(max-width:650px){.ban-card-list{grid-template-columns:1fr}.knowledge-grid .card-entry{grid-template-columns:58px minmax(0,1fr)}.knowledge-grid .card-thumb{width:58px}}
+
+
+.card-full-text{margin-top:12px;padding-top:10px;border-top:1px solid var(--line)}
+.card-full-text summary{cursor:pointer;color:var(--gold);font-size:12px;font-weight:750}
+.card-full-text p{white-space:pre-line;color:#c5d0e1;font-size:12px;line-height:1.55}
+.card-database-meta{color:var(--muted);font-size:10px!important;letter-spacing:.2px}
