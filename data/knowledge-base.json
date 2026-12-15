@@ -68,7 +68,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Cambia tutti i mostri scoperti sul Terreno in Posizione di Difesa coperta; durante la End Phase i mostri avversari ancora coperti vengono scoperti e il loro controllore pesca.",
         "role": "Interrompe temporaneamente board di mostri; il drawback di pescata va considerato."
       },
@@ -80,7 +80,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Nega gli effetti di tutti i mostri scoperti controllati dall'avversario per il turno; l'avversario non subisce danni per il resto del turno.",
         "role": "Risposta a board basate su mostri con effetti; non risolve da sola il problema di Magie/Trappole."
       },
@@ -92,7 +92,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Alla fine della Battle Phase, se l'avversario controlla più carte, lo costringe a bandire coperte carte fino ad averne lo stesso numero.",
         "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano."
       },
@@ -104,7 +104,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Invia carte dalla mano o Terreno al Cimitero come costo, bersaglia mostri avversari e nega i loro effetti con riduzione ATK.",
         "role": "Interazione e board breaker; la scelta dei costi influenza le risposte possibili dell'avversario."
       },
@@ -116,7 +116,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Se non si controllano carte scoperte, permette di scegliere tra distruggere tutti i mostri in Posizione di Attacco o tutte le Magie/Trappole avversarie.",
         "role": "Board breaker flessibile; la condizione di attivazione limita il momento in cui è utilizzabile."
       },
@@ -128,7 +128,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Quando mandata al Cimitero, può bersagliare e distruggere una carta sul Terreno.",
         "role": "Utility da Extra Deck per linee che la mandano al Cimitero; non è una Fusion da evocare necessariamente."
       },
@@ -140,7 +140,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Materiali Fusion con stesso Tipo e Attributo ma nomi diversi; se mandata al Cimitero, permette di pescare.",
         "role": "Utility da Extra Deck per effetti che mandano mostri al Cimitero."
       },
@@ -152,7 +152,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Richiede materiali dello stesso Attributo ma Tipo diverso; offre protezione dal targeting a mostri con Attributo condiviso.",
         "role": "Opzione Fusion situazionale quando i materiali sono compatibili."
       },
@@ -164,7 +164,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può Evocarsi Specialmente dalla mano se l'avversario controlla più mostri; può Tributarne uno per distruggere una carta controllata dall'avversario.",
         "role": "Extender going second e rimozione rapida; il Tributo è costo e la carta non nega l'effetto della carta distrutta."
       },
@@ -176,7 +176,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può Evocarsi Specialmente dalla mano se non si controllano mostri; può tornare in mano.",
         "role": "Extender gratuito di Livello 1 per linee che sfruttano corpi aggiuntivi o mostri di Livello 1."
       },
@@ -188,7 +188,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può Evocarsi Specialmente dalla mano quando si effettua una Link Summon e può evocare un'altra copia dal Deck.",
         "role": "Extender per strategie Link; richiede una Link Summon e disponibilità di copie nel Deck."
       },
@@ -200,7 +200,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può Evocarsi Specialmente dalla mano se si controlla un mostro di Livello 3; offre inoltre un effetto di distruzione in condizioni specifiche.",
         "role": "Extender per strategie Livello 3 e linee Synchro."
       },
@@ -213,7 +213,7 @@
           "Staple",
           "Meta Relevant"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Scartandola, può negare l'attivazione di un effetto che include aggiungere dal Deck alla mano, Evocare Specialmente dal Deck o mandare dal Deck al Cimitero.",
         "role": "Interazione versatile contro ricerca, estensione e setup dal Deck. Verificare che l'effetto attivato includa almeno una delle azioni indicate nel testo.",
         "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
@@ -228,7 +228,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Scartandola, bandisce una carta dal Cimitero avversario.",
         "role": "Interazione rapida contro bersagli e risorse nel Cimitero; non nega l'effetto che ha eventualmente selezionato quella carta."
       },
@@ -256,11 +256,12 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Durante la Main Phase avversaria, può bersagliare un mostro Effect scoperto controllato dall'avversario e negarne gli effetti fino alla fine del turno.",
         "role": "Negazione mirata di mostri; richiede una finestra di attivazione compatibile e non è utilizzabile in ogni fase.",
         "metaEvidence": "Staple generica storica; non assegnata una percentuale nel campione disponibile.",
-        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/"
+        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "Ghost Belle & Haunted Mansion",
@@ -270,7 +271,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Negazione da mano contro effetti che includono recuperare dal Cimitero, bandire dal Cimitero o Evocare Specialmente dal Cimitero.",
         "role": "Interazione mirata contro risorse e linee basate sul Cimitero."
       },
@@ -283,7 +284,7 @@
           "Staple",
           "Meta Relevant"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può scartarsi per distruggere una carta sul Terreno che attiva il proprio effetto, senza negarlo.",
         "role": "Rimuove carte-chiave che attivano effetti sul Terreno; non è una negazione e non ferma effetti che non richiedono la carta sul Terreno.",
         "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
@@ -299,7 +300,7 @@
           "Staple",
           "Meta Relevant"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Hand Trap che genera vantaggio quando l'avversario effettua determinate Special Summon dal Deck o Extra Deck.",
         "role": "Interazione preventiva contro strategie che sviluppano molte evocazioni. Va valutata in base al matchup e alla costruzione del deck.",
         "metaEvidence": "Citata tra le hand trap più diffuse nel campione TCG del 10/11/2026; il report la include tra le quattro più giocate.",
@@ -314,7 +315,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Dopo che l'avversario ha Evocato Normalmente o Specialmente almeno 5 mostri durante il turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.",
         "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive."
       },
@@ -326,7 +327,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Generic · dipende dalla disponibilità di materiali Link",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Link-4 che ottiene ATK in base ai Link usati e può bandire mostri Link dal Terreno o Cimitero per distruggere carte avversarie.",
         "role": "Chiusura della partita e rimozione multipla; l'uso dei diversi Attributi Link limita le attivazioni."
       },
@@ -338,7 +339,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Durante la Main Phase avversaria, può effettuare una Link Summon usando i propri materiali; il Link Summoned ottiene protezione dalla distruzione tramite effetti.",
         "role": "Trasforma risorse lasciate sul campo in interazione durante il turno avversario."
       },
@@ -350,7 +351,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Link-2 che scarta una carta per bersagliare e distruggere una Magia/Trappola; se co-linkata, pesca dopo la risoluzione.",
         "role": "Rimozione generica di backrow in Extra Deck."
       },
@@ -362,7 +363,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Scarta una carta per mischiare nel Deck una carta sul Terreno, con vantaggio aggiuntivo se co-linkata.",
         "role": "Rimozione non distruttiva generica; richiede materiali Link adeguati."
       },
@@ -375,7 +376,7 @@
           "Staple",
           "Meta Relevant"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Link generico che può bandire temporaneamente carte in seguito a evocazione Link o all'attivazione di un effetto avversario, rispettando le condizioni del testo.",
         "role": "Rimozione temporanea e interazione dall'Extra Deck, con requisiti di materiali da rispettare.",
         "metaEvidence": "Carta Extra Deck più condivisa nel campione TCG del 10/11/2026, riportata nel 60% delle liste analizzate.",
@@ -390,7 +391,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Generic · requisiti specifici",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Link-5 che può usare un mostro avversario come materiale per la propria Link Summon, rispettando le condizioni riportate nel testo.",
         "role": "Risposta a mostri difficili da rimuovere; richiede quattro o più materiali e un mostro avversario utilizzabile."
       },
@@ -402,7 +403,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Quando Evocato Normalmente o Specialmente, può mandare dal Deck o Extra Deck al Cimitero un mostro Fairy; il Livello può aumentare.",
         "role": "Starter e setup per motori Fairy/Ritual e linee Synchro che sfruttano il Livello."
       },
@@ -414,7 +415,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Aggiunge dal Deck alla mano una Magia Ritual e un mostro Ritual il cui nome è specificamente menzionato in quella Magia.",
         "role": "Accessorio di consistenza per motori Ritual con corrispondenza esplicita tra carta Ritual e Magia Ritual."
       },
@@ -426,7 +427,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Aggiunge dal Deck alla mano un mostro Ritual di Livello 7 o inferiore.",
         "role": "Ricerca generica per strategie Ritual che utilizzano mostri Ritual entro il requisito di Livello."
       },
@@ -437,7 +438,7 @@
         "tags": [
           "Generic"
         ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "status": "Forbidden · 0 copie",
         "effectSummary": "Bandisce un mostro dal Cimitero e nega gli effetti dei mostri con lo stesso nome fino alla fine del turno.",
         "role": "Esempio di staple difensiva storica ora Forbidden."
       },
@@ -449,7 +450,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Paga 1000 LP per bandire una Magia/Trappola sul Terreno.",
         "role": "Rimozione di backrow senza distruggere; utile contro carte che traggono vantaggio dalla distruzione."
       },
@@ -541,7 +542,7 @@
         "tags": [
           "Generic"
         ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "status": "Forbidden · 0 copie",
         "effectSummary": "Magia che offre scelta tra pesca, controllo mano o rimozione, se l'avversario ha attivato un effetto mostro durante la Main Phase.",
         "role": "Esempio di staple generica storica ora Forbidden; non proporla per deck attuali."
       },
@@ -553,7 +554,7 @@
           "Generic",
           "Meta Relevant"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può essere attivata dalla mano se l'avversario controlla almeno 2 Magie/Trappole; distrugge una Magia/Trappola scoperta.",
         "role": "Interazione rapida contro retrocampo, spesso considerata per il Side Deck.",
         "metaEvidence": "Il report TCG del 10/11/2026 la indica come carta più giocata nel Side Deck del campione (57%).",
@@ -567,7 +568,7 @@
         "tags": [
           "Generic"
         ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "status": "Forbidden · 0 copie",
         "effectSummary": "Synchro con negazione e interazioni multiple.",
         "role": "Esempio di staple Synchro storica non legale nel formato attuale."
       },
@@ -578,7 +579,7 @@
         "tags": [
           "Generic"
         ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "status": "Forbidden · 0 copie",
         "effectSummary": "Synchro che può equipaggiare un Link dal Cimitero e ottenere una negazione.",
         "role": "Esempio di staple Synchro storica non legale nel formato attuale."
       },
@@ -590,7 +591,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Generic · requisiti di Synchro specifici",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Synchro Livello 10 che richiede almeno un Tuner e un non-Tuner; può usare mostri LUCE/OSCURITÀ per ottenere effetti aggiuntivi.",
         "role": "Boss generico per strategie che possono raggiungere Livello 10 con materiali corretti; non è uno staple universale."
       },
@@ -602,10 +603,11 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Bersaglia un mostro scoperto avversario e nega i suoi effetti fino alla fine del turno; se Set, può essere attivata dalla mano quando non si controllano carte.",
         "role": "Interazione flessibile da mano o retrocampo; la colonna può avere rilevanza per il suo effetto aggiuntivo.",
-        "metaEvidence": "Staple generica di interazione; nessuna quota di utilizzo attribuita nel campione consultato."
+        "metaEvidence": "Staple generica di interazione; nessuna quota di utilizzo attribuita nel campione consultato.",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "Skill Drain",
@@ -639,7 +641,7 @@
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "status": "Forbidden · 0 copie",
         "effectSummary": "Xyz Rango 4 che può staccare un materiale per impedire l'attivazione degli effetti nel Cimitero avversario durante il turno.",
         "role": "Esempio didattico di staple storica non più legale: non inserirla in deck TCG Advanced."
       },
@@ -651,7 +653,7 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Xyz Rank 12 che può essere Evocato usando un mostro Xyz come materiale dopo una battaglia; può mandare al Cimitero le altre carte sul Terreno.",
         "role": "Board reset generico per strategie che riescono a condurre un attacco con un Xyz."
       },
@@ -662,7 +664,7 @@
         "tags": [
           "Generic"
         ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "status": "Forbidden · 0 copie",
         "effectSummary": "Xyz Rango 4 con effetti di controllo in posizione di Difesa.",
         "role": "Esempio di carta storicamente generica ma attualmente Forbidden; esclusa dalle proposte di deckbuilding."
       },
@@ -674,30 +676,192 @@
           "Generic",
           "Staple"
         ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Xyz Rank 12 con procedura alternativa dopo che l'avversario ha Evocato Specialmente 2 o più mostri dall'Extra Deck; offre un'interazione di rimozione.",
         "role": "Opzione di recupero contro board sviluppate dall'Extra Deck; la procedura alternativa e le restrizioni vanno rispettate."
+      },
+      {
+        "name": "Mulcharmy Purulia",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Hand Trap della serie Mulcharmy che limita il vantaggio generato da determinate Special Summon dell'avversario dalla mano o dal Deck, secondo il testo specifico.",
+        "role": "Scelta di Side o Main in base al matchup; verificare con precisione le zone e le condizioni del testo.",
+        "metaEvidence": "Compare nel Side Deck di liste Angelechy Toon e Angelechy/Elfnote recenti; la frequenza varia per matchup.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Artifact Lancea",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
+        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
+        "metaEvidence": "Presente nel Side Deck della lista Angelechy TCG citata da KotaCards.",
+        "source": "https://www.kotacards.com/deck.php?id=473",
+        "sourceDate": "2026-12-15",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Skull Meister",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Quando un effetto viene attivato nel Cimitero avversario, può essere scartato per negare quell'effetto.",
+        "role": "Hand Trap specializzata contro effetti attivati nel Cimitero; non risponde a ogni carta che semplicemente si trova lì.",
+        "metaEvidence": "Indicata tra le carte più usate nel Side Deck delle liste Angelechy Toon del periodo recente.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Inspector Boarder",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Limita le attivazioni di effetti mostro in base al numero di tipi di mostro presenti sul Terreno.",
+        "role": "Mostro floodgate da Side Deck in strategie capaci di giocare con poche attivazioni proprie.",
+        "metaEvidence": "Presente nel Side Deck di liste Angelechy recenti.",
+        "source": "https://www.kotacards.com/deck.php?id=473",
+        "sourceDate": "2026-12-15",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Lava Golem",
+        "category": "board-breakers",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
+        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
+        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
+        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
+        "sourceDate": "2026--12-12",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Hey, Trunade!",
+        "category": "board-breakers",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic"
+        ],
+        "effectSummary": "Rimanda nella mano tutte le Magie e Trappole coperte sul Terreno.",
+        "role": "Board breaker contro backrow Set; non rimuove carte scoperte e non è una distruzione.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Solemn Accusation",
+        "category": "traps",
+        "type": "Trap · Counter",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Counter Trap di negazione; controllare il testo ufficiale e il costo specifico prima dell'uso.",
+        "role": "Opzione di interazione da Side Deck nelle strategie che possono permettersi il costo e la velocità di una Counter Trap.",
+        "metaEvidence": "Indicata come opzione di Side Deck contro Angelechy nel report del 14/12/2026.",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Lava Golem",
+        "category": "board-breakers",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
+        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
+        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
+        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
+        "sourceDate": "2026-12-12",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Artifact Lancea",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
+        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
+        "metaEvidence": "Presente nel Side Deck di liste Angelechy TCG recenti.",
+        "source": "https://www.kotacards.com/deck.php?id=473",
+        "sourceDate": "2026-12-15",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Mulcharmy Purulia",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Hand Trap che genera pescate quando l'avversario Evoca Normalmente o Specialmente mostri dalla mano, nel rispetto delle condizioni e restrizioni del testo.",
+        "role": "Interazione di vantaggio contro strategie che sviluppano mostri dalla mano; valutare il matchup e il limite di copie.",
+        "metaEvidence": "Side Deck tech presente nelle liste Angelechy Toon recenti.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       }
     ],
     "sources": [
       {
-        "label": "Konami · Forbidden & Limited List",
+        "label": "Konami Europe · Forbidden & Limited List",
         "url": "https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/",
-        "purpose": "Controllo della legalità TCG EU."
+        "purpose": "Fonte definitiva per la legalità TCG EU."
       },
       {
-        "label": "TCG Contender · Meta TCG",
-        "url": "https://tcgcontender.com/yugioh/meta/tcg",
-        "purpose": "Contesto competitivo e risultati TCG aggiornati."
+        "label": "Reprint Radar · Meta TCG, 15 dicembre 2026",
+        "url": "https://reprintradar.com/blog/best-yugioh-decks-2026-w51/",
+        "purpose": "326 top-cut decklist, 55 eventi, finestra 16/11–15/12/2026."
       },
       {
-        "label": "Magos del Nexo · Staples Advanced Format",
-        "url": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "purpose": "Campione quantitativo di 101 decklist top tra 24 ottobre e 8 novembre 2026."
+        "label": "Reprint Radar · Hand Traps, 14 dicembre 2026",
+        "url": "https://reprintradar.com/hand-traps/",
+        "purpose": "Hand trap e side option rilevanti contro i principali deck."
+      },
+      {
+        "label": "Reprint Radar · Angelechy Toon",
+        "url": "https://reprintradar.com/meta/angelechy-toon/",
+        "purpose": "17 top list e percentuali di utilizzo di carte nel deck."
+      },
+      {
+        "label": "Reprint Radar · Angelechy Elfnote",
+        "url": "https://reprintradar.com/meta/angelechy-elfnote/",
+        "purpose": "8 top list, staple, side deck e Extra Deck."
+      },
+      {
+        "label": "KotaCards · Angelechy TCG list",
+        "url": "https://www.kotacards.com/deck.php?id=473",
+        "purpose": "Esempio di lista TCG con Main, Extra e Side Deck."
       }
     ],
-    "snapshotDate": "2026-11-10",
-    "snapshotNote": "La rilevanza meta riportata per alcune carte deriva da un campione pubblicato il 10 novembre 2026: 101 decklist piazzate ai vertici di 33 tornei tra 24 ottobre e 8 novembre. Non è una percentuale universale né una garanzia per il meta del 16 dicembre."
+    "snapshotDate": "2026-12-15",
+    "snapshotNote": "Snapshot TCG al 15 dicembre 2026: 326 top-cut decklist in 55 eventi tra 16 novembre e 15 dicembre, con 45 deck differenti. Le indicazioni sulle singole carte riportano soltanto esempi e frequenze esplicitamente pubblicate nelle fonti collegate; non sono una classifica universale."
   },
   "ruling": {
     "title": "RULING",
