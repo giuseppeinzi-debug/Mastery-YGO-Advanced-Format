@@ -50,5 +50,5 @@ for (const name of names) {
   await sleep(120);
 }
 await fs.writeFile('data/card-images.json', JSON.stringify(mapping, null, 2) + '\n');
-await fs.writeFile('data/card-details.json', JSON.stringify(details, null, 2) + '\\n');
+await fs.writeFile('data/card-details.json', JSON.stringify(details, null, 2) + '\n');
 console.log('Miniature e testi carta pronti:', Object.keys(mapping).length, Object.keys(details).length);
