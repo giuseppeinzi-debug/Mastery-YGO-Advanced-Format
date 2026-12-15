@@ -891,10 +891,16 @@
         "label": "KotaCards · Angelechy TCG list",
         "url": "https://www.kotacards.com/deck.php?id=473",
         "purpose": "Esempio di lista TCG con Main, Extra e Side Deck."
+      },
+      {
+        "label": "YGOPRODeck · Card Database",
+        "url": "https://db.ygoprodeck.com/",
+        "purpose": "Testo carta, tipologia, statistiche e miniature usate nelle schede; verificare sempre il testo ufficiale Konami per ruling e aggiornamenti."
       }
     ],
     "snapshotDate": "2026-12-15",
-    "snapshotNote": "Snapshot TCG al 15 dicembre 2026: 326 top-cut decklist in 55 eventi tra 16 novembre e 15 dicembre, con 45 deck differenti. Le indicazioni sulle singole carte riportano soltanto esempi e frequenze esplicitamente pubblicate nelle fonti collegate; non sono una classifica universale."
+    "snapshotNote": "Snapshot TCG al 15 dicembre 2026: 326 top-cut decklist in 55 eventi tra 16 novembre e 15 dicembre, con 45 deck differenti. Le indicazioni sulle singole carte riportano soltanto esempi e frequenze esplicitamente pubblicate nelle fonti collegate; non sono una classifica universale.",
+    "cardTextSource": "YGOPRODeck Card Database (testo e dati carta); la fonte ufficiale Konami resta il riferimento per regole, errata e ruling."
   },
   "ruling": {
     "title": "RULING",
