@@ -4,8 +4,8 @@
     "title": "META STAPLES",
     "format": "Yu-Gi-Oh! TCG · Advanced Format · Europe",
     "reviewCadence": "Mensile",
-    "lastReviewed": "2026-12-15",
-    "reviewStatus": "Prima struttura pubblicata · catalogo da ampliare e verificare",
+    "lastReviewed": "2026-12-16",
+    "reviewStatus": "Prima selezione popolata · classificazione da aggiornare con ogni nuovo meta snapshot",
     "description": "Archivio trasversale di carte generiche e staple. Genericità, diffusione e rilevanza competitiva sono valutazioni distinte: una carta non viene definita meta staple senza riscontri nel formato.",
     "categories": [
       {
@@ -59,31 +59,544 @@
         "description": "Trappole generiche e strumenti di controllo."
       }
     ],
-    "entries": [],
+    "entries": [
+      {
+        "name": "Mulcharmy Fuwalos",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Hand Trap che genera vantaggio quando l'avversario effettua determinate Special Summon dal Deck o Extra Deck.",
+        "role": "Interazione preventiva contro strategie che sviluppano molte evocazioni. Va valutata in base al matchup e alla costruzione del deck.",
+        "metaEvidence": "Citata tra le hand trap più diffuse nel campione TCG del 10/11/2026; il report la include tra le quattro più giocate.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Droll & Lock Bird",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Dopo che l'avversario aggiunge una o più carte dal Deck alla mano fuori dalla Draw Phase, impedisce ulteriori aggiunte dal Deck alla mano per il resto del turno.",
+        "role": "Interrompe sequenze di ricerca e motori che aggiungono ripetutamente carte.",
+        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026. Attualmente Limited nella lista del 19/10/2026.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Ghost Ogre & Snow Rabbit",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può scartarsi per distruggere una carta sul Terreno che attiva il proprio effetto, senza negarlo.",
+        "role": "Rimuove carte-chiave che attivano effetti sul Terreno; non è una negazione e non ferma effetti che non richiedono la carta sul Terreno.",
+        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Ash Blossom & Joyous Spring",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Scartandola, può negare l'attivazione di un effetto che include aggiungere dal Deck alla mano, Evocare Specialmente dal Deck o mandare dal Deck al Cimitero.",
+        "role": "Interazione versatile contro ricerca, estensione e setup dal Deck. Verificare che l'effetto attivato includa almeno una delle azioni indicate nel testo.",
+        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Effect Veiler",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Durante la Main Phase avversaria, può bersagliare un mostro Effect scoperto controllato dall'avversario e negarne gli effetti fino alla fine del turno.",
+        "role": "Negazione mirata di mostri; richiede una finestra di attivazione compatibile e non è utilizzabile in ogni fase.",
+        "metaEvidence": "Staple generica storica; non assegnata una percentuale nel campione disponibile.",
+        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/"
+      },
+      {
+        "name": "Infinite Impermanence",
+        "category": "traps",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Bersaglia un mostro scoperto avversario e nega i suoi effetti fino alla fine del turno; se Set, può essere attivata dalla mano quando non si controllano carte.",
+        "role": "Interazione flessibile da mano o retrocampo; la colonna può avere rilevanza per il suo effetto aggiuntivo.",
+        "metaEvidence": "Staple generica di interazione; nessuna quota di utilizzo attribuita nel campione consultato."
+      },
+      {
+        "name": "Nibiru, the Primal Being",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Dopo che l'avversario ha Evocato Normalmente o Specialmente almeno 5 mostri durante il turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.",
+        "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive."
+      },
+      {
+        "name": "Ghost Belle & Haunted Mansion",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Negazione da mano contro effetti che includono recuperare dal Cimitero, bandire dal Cimitero o Evocare Specialmente dal Cimitero.",
+        "role": "Interazione mirata contro risorse e linee basate sul Cimitero."
+      },
+      {
+        "name": "D.D. Crow",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Scartandola, bandisce una carta dal Cimitero avversario.",
+        "role": "Interazione rapida contro bersagli e risorse nel Cimitero; non nega l'effetto che ha eventualmente selezionato quella carta."
+      },
+      {
+        "name": "S:P Little Knight",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Link generico che può bandire temporaneamente carte in seguito a evocazione Link o all'attivazione di un effetto avversario, rispettando le condizioni del testo.",
+        "role": "Rimozione temporanea e interazione dall'Extra Deck, con requisiti di materiali da rispettare.",
+        "metaEvidence": "Carta Extra Deck più condivisa nel campione TCG del 10/11/2026, riportata nel 60% delle liste analizzate.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Knightmare Phoenix",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Link-2 che scarta una carta per bersagliare e distruggere una Magia/Trappola; se co-linkata, pesca dopo la risoluzione.",
+        "role": "Rimozione generica di backrow in Extra Deck."
+      },
+      {
+        "name": "Knightmare Unicorn",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Scarta una carta per mischiare nel Deck una carta sul Terreno, con vantaggio aggiuntivo se co-linkata.",
+        "role": "Rimozione non distruttiva generica; richiede materiali Link adeguati."
+      },
+      {
+        "name": "Underworld Goddess of the Closed World",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Generic · requisiti specifici",
+        "effectSummary": "Link-5 che può usare un mostro avversario come materiale per la propria Link Summon, rispettando le condizioni riportate nel testo.",
+        "role": "Risposta a mostri difficili da rimuovere; richiede quattro o più materiali e un mostro avversario utilizzabile."
+      },
+      {
+        "name": "Accesscode Talker",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Generic · dipende dalla disponibilità di materiali Link",
+        "effectSummary": "Link-4 che ottiene ATK in base ai Link usati e può bandire mostri Link dal Terreno o Cimitero per distruggere carte avversarie.",
+        "role": "Chiusura della partita e rimozione multipla; l'uso dei diversi Attributi Link limita le attivazioni."
+      },
+      {
+        "name": "Abyss Dweller",
+        "category": "xyz",
+        "type": "Monster · Xyz · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Xyz Rango 4 che può staccare un materiale per impedire l'attivazione degli effetti nel Cimitero avversario durante il turno.",
+        "role": "Esempio didattico di staple storica non più legale: non inserirla in deck TCG Advanced."
+      },
+      {
+        "name": "Number 41: Bagooska the Terribly Tired Tapir",
+        "category": "xyz",
+        "type": "Monster · Xyz · Effect",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Xyz Rango 4 con effetti di controllo in posizione di Difesa.",
+        "role": "Esempio di carta storicamente generica ma attualmente Forbidden; esclusa dalle proposte di deckbuilding."
+      },
+      {
+        "name": "Baronne de Fleur",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Synchro con negazione e interazioni multiple.",
+        "role": "Esempio di staple Synchro storica non legale nel formato attuale."
+      },
+      {
+        "name": "Borreload Savage Dragon",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Synchro che può equipaggiare un Link dal Cimitero e ottenere una negazione.",
+        "role": "Esempio di staple Synchro storica non legale nel formato attuale."
+      },
+      {
+        "name": "Triple Tactics Talent",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Magia che offre scelta tra pesca, controllo mano o rimozione, se l'avversario ha attivato un effetto mostro durante la Main Phase.",
+        "role": "Esempio di staple generica storica ora Forbidden; non proporla per deck attuali."
+      },
+      {
+        "name": "Called by the Grave",
+        "category": "spells",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Bandisce un mostro dal Cimitero e nega gli effetti dei mostri con lo stesso nome fino alla fine del turno.",
+        "role": "Esempio di staple difensiva storica ora Forbidden."
+      },
+      {
+        "name": "Pot of Prosperity",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Bandisce carte coperte dall'Extra Deck per scavare nel Deck e aggiungere una carta alla mano, con restrizioni alla pesca per il resto del turno.",
+        "role": "Selezione della carta necessaria; il costo e la riduzione del potenziale Extra Deck sono trade-off rilevanti."
+      },
+      {
+        "name": "Harpie's Feather Duster",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Distrugge tutte le Magie e Trappole controllate dall'avversario.",
+        "role": "Board breaker contro strategie che investono nel retrocampo."
+      },
+      {
+        "name": "Lightning Storm",
+        "category": "board-breakers",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Se non si controllano carte scoperte, permette di scegliere tra distruggere tutti i mostri in Posizione di Attacco o tutte le Magie/Trappole avversarie.",
+        "role": "Board breaker flessibile; la condizione di attivazione limita il momento in cui è utilizzabile."
+      },
+      {
+        "name": "Evenly Matched",
+        "category": "board-breakers",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Alla fine della Battle Phase, se l'avversario controlla più carte, lo costringe a bandire coperte carte fino ad averne lo stesso numero.",
+        "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano."
+      },
+      {
+        "name": "Dark Ruler No More",
+        "category": "board-breakers",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Nega gli effetti di tutti i mostri scoperti controllati dall'avversario per il turno; l'avversario non subisce danni per il resto del turno.",
+        "role": "Risposta a board basate su mostri con effetti; non risolve da sola il problema di Magie/Trappole."
+      },
+      {
+        "name": "Forbidden Droplet",
+        "category": "board-breakers",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Invia carte dalla mano o Terreno al Cimitero come costo, bersaglia mostri avversari e nega i loro effetti con riduzione ATK.",
+        "role": "Interazione e board breaker; la scelta dei costi influenza le risposte possibili dell'avversario."
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "category": "spells",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Paga 1000 LP per bandire una Magia/Trappola sul Terreno.",
+        "role": "Rimozione di backrow senza distruggere; utile contro carte che traggono vantaggio dalla distruzione."
+      },
+      {
+        "name": "Book of Eclipse",
+        "category": "board-breakers",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Cambia tutti i mostri scoperti sul Terreno in Posizione di Difesa coperta; durante la End Phase i mostri avversari ancora coperti vengono scoperti e il loro controllore pesca.",
+        "role": "Interrompe temporaneamente board di mostri; il drawback di pescata va considerato."
+      },
+      {
+        "name": "Solemn Judgment",
+        "category": "traps",
+        "type": "Trap · Counter",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Paga metà dei LP per negare l'attivazione di una Magia/Trappola o una Summon che include una procedura di Summon.",
+        "role": "Protezione del proprio campo e negazione di attivazioni o Summon nei casi previsti."
+      },
+      {
+        "name": "Skill Drain",
+        "category": "traps",
+        "type": "Trap · Continuous",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Paga 1000 LP per negare gli effetti dei mostri scoperti sul Terreno.",
+        "role": "Carta di controllo potente ma simmetrica; va valutata rispetto al proprio deck."
+      },
+      {
+        "name": "Monster Reborn",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Evoca Specialmente un mostro da uno dei Cimiteri.",
+        "role": "Recupero generico, estensione o interazione; resta soggetta alle condizioni di evocazione del mostro."
+      },
+      {
+        "name": "Foolish Burial",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Manda un mostro dal Deck al Cimitero.",
+        "role": "Setup del Cimitero e accesso a effetti che si attivano o funzionano da lì."
+      },
+      {
+        "name": "Reinforcement of the Army",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Aggiunge dal Deck alla mano un Guerriero di Livello 4 o inferiore.",
+        "role": "Ricerca generica solo per strategie con target Guerriero compatibili."
+      },
+      {
+        "name": "One for One",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Scarta un mostro per Evocare Specialmente dal Deck un mostro di Livello 1.",
+        "role": "Starter/extender per strategie con target di Livello 1."
+      },
+      {
+        "name": "Terraforming",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Aggiunge una Magia Terreno dal Deck alla mano.",
+        "role": "Accesso a Field Spell chiave; la qualità dipende dal motore."
+      },
+      {
+        "name": "Typhoon",
+        "category": "spells",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può essere attivata dalla mano se l'avversario controlla almeno 2 Magie/Trappole; distrugge una Magia/Trappola scoperta.",
+        "role": "Interazione rapida contro retrocampo, spesso considerata per il Side Deck.",
+        "metaEvidence": "Il report TCG del 10/11/2026 la indica come carta più giocata nel Side Deck del campione (57%).",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Elder Entity N'tss",
+        "category": "fusion",
+        "type": "Monster · Fusion · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Quando mandata al Cimitero, può bersagliare e distruggere una carta sul Terreno.",
+        "role": "Utility da Extra Deck per linee che la mandano al Cimitero; non è una Fusion da evocare necessariamente."
+      },
+      {
+        "name": "Garura, Wings of Resonant Life",
+        "category": "fusion",
+        "type": "Monster · Fusion · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Materiali Fusion con stesso Tipo e Attributo ma nomi diversi; se mandata al Cimitero, permette di pescare.",
+        "role": "Utility da Extra Deck per effetti che mandano mostri al Cimitero."
+      },
+      {
+        "name": "Mudragon of the Swamp",
+        "category": "fusion",
+        "type": "Monster · Fusion · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Richiede materiali dello stesso Attributo ma Tipo diverso; offre protezione dal targeting a mostri con Attributo condiviso.",
+        "role": "Opzione Fusion situazionale quando i materiali sono compatibili."
+      },
+      {
+        "name": "Chaos Angel",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Generic · requisiti di Synchro specifici",
+        "effectSummary": "Synchro Livello 10 che richiede almeno un Tuner e un non-Tuner; può usare mostri LUCE/OSCURITÀ per ottenere effetti aggiuntivi.",
+        "role": "Boss generico per strategie che possono raggiungere Livello 10 con materiali corretti; non è uno staple universale."
+      },
+      {
+        "name": "I:P Masquerena",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Durante la Main Phase avversaria, può effettuare una Link Summon usando i propri materiali; il Link Summoned ottiene protezione dalla distruzione tramite effetti.",
+        "role": "Trasforma risorse lasciate sul campo in interazione durante il turno avversario."
+      }
+    ],
     "sources": [
-      {
-        "label": "TCG Contender · Meta TCG",
-        "url": "https://tcgcontender.com/yugioh/meta/tcg",
-        "purpose": "Analisi del meta e risultati aggregati."
-      },
-      {
-        "label": "YGOrganization · Yu-Gi-Oh! TCG",
-        "url": "https://ygorganization.com/",
-        "purpose": "Notizie e aggiornamenti del TCG."
-      },
       {
         "label": "Konami · Forbidden & Limited List",
         "url": "https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/",
-        "purpose": "Verifica preventiva della legalità delle carte."
+        "purpose": "Controllo della legalità TCG EU."
+      },
+      {
+        "label": "TCG Contender · Meta TCG",
+        "url": "https://tcgcontender.com/yugioh/meta/tcg",
+        "purpose": "Contesto competitivo e risultati TCG aggiornati."
+      },
+      {
+        "label": "Magos del Nexo · Staples Advanced Format",
+        "url": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "purpose": "Campione quantitativo di 101 decklist top tra 24 ottobre e 8 novembre 2026."
       }
-    ]
+    ],
+    "snapshotDate": "2026-11-10",
+    "snapshotNote": "La rilevanza meta riportata per alcune carte deriva da un campione pubblicato il 10 novembre 2026: 101 decklist piazzate ai vertici di 33 tornei tra 24 ottobre e 8 novembre. Non è una percentuale universale né una garanzia per il meta del 16 dicembre."
   },
   "ruling": {
     "title": "RULING",
     "format": "Yu-Gi-Oh! TCG · Advanced Format",
     "reviewCadence": "Mensile + aggiornamenti straordinari",
-    "lastReviewed": "2026-12-15",
-    "reviewStatus": "Archivio di riferimento iniziale · casi specifici da inserire e verificare",
+    "lastReviewed": "2026-12-16",
+    "reviewStatus": "8 schede introduttive · basate su PSCT e guide ufficiali Konami; non sostituiscono il Judge Program per casi torneo",
     "description": "Archivio consultabile di chiarimenti sulle interazioni. Ogni scheda dovrà distinguere testo della carta, regole generali, ruling ufficiale e policy di torneo; i casi non confermati non saranno presentati come ruling ufficiali.",
     "principles": [
       {
@@ -115,36 +628,206 @@
     ],
     "sources": [
       {
-        "label": "Konami · Judge Program FAQ",
-        "url": "https://www.yugioh-card.com/en/judges/judge-faq/",
-        "purpose": "Indicazioni ufficiali sulle fonti di ruling e sullo studio delle regole."
+        "label": "Konami · PSCT",
+        "url": "https://www.yugioh-card.com/en/play/psct/",
+        "purpose": "Indice ufficiale delle guide Problem-Solving Card Text."
       },
       {
-        "label": "Konami · Problem-Solving Card Text",
-        "url": "https://www.yugioh-card.com/en/play/psct/",
-        "purpose": "Guida ufficiale alla lettura del testo delle carte."
+        "label": "Konami · PSCT Part 3",
+        "url": "https://www.yugioh-card.com/en/play/psct/psct-3/",
+        "purpose": "Condizioni, attivazione, effetti e Chain."
+      },
+      {
+        "label": "Konami · PSCT Part 4",
+        "url": "https://www.yugioh-card.com/en/play/psct/psct-4/",
+        "purpose": "Costi, target e requisiti alla risoluzione."
+      },
+      {
+        "label": "Konami · PSCT Part 5",
+        "url": "https://www.yugioh-card.com/en/play/psct/psct-5/",
+        "purpose": "Summon procedure e mostri da Evocare correttamente."
+      },
+      {
+        "label": "Konami · PSCT Part 7",
+        "url": "https://www.yugioh-card.com/en/play/psct/psct-7/",
+        "purpose": "Significato di Then, Also, And if you do, And."
       },
       {
         "label": "Konami · Fast Effect Timing",
         "url": "https://www.yugioh-card.com/en/play/fast-effect-timing/",
-        "purpose": "Guida ufficiale alle finestre di attivazione e alle Chain."
+        "purpose": "Finestre per attivare Fast Effect e costruzione delle Chain."
+      },
+      {
+        "label": "Konami · Judge Program FAQ",
+        "url": "https://www.yugioh-card.com/en/judges/judge-faq/",
+        "purpose": "Fonti ufficiali e documenti per judge e tournament policy."
       },
       {
         "label": "Konami Europe · Tournament Policy",
-        "url": "https://www.yugioh-card.com/eu/events/",
-        "purpose": "Documentazione ufficiale per il gioco organizzato europeo."
+        "url": "https://www.yugioh-card.com/eu/play/policy-documents/",
+        "purpose": "Documenti di policy per tornei europei."
       }
     ],
-    "cases": []
+    "cases": [
+      {
+        "id": "psct-cost-vs-resolution",
+        "title": "Costo vs effetto: cosa succede all'attivazione",
+        "cards": [
+          "Raigeki Break",
+          "Gemini Spark"
+        ],
+        "scenario": "Un effetto usa la struttura PSCT con un punto e virgola. Il testo prima del punto e virgola descrive ciò che avviene all'attivazione; il testo dopo descrive la risoluzione.",
+        "steps": [
+          "Verifica le condizioni prima dei due punti (:).",
+          "Paga/scarta/tributa e scegli eventuali bersagli prima del punto e virgola (;).",
+          "L'avversario può rispondere formando la Chain.",
+          "Risolvi gli effetti in ordine inverso; i costi già pagati non vengono restituiti."
+        ],
+        "conclusion": "Il costo non è parte della risoluzione. Se la carta viene negata dopo aver pagato il costo, il costo resta pagato.",
+        "classification": "PSCT · regola generale",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-3/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "chain-resolution",
+        "title": "La Chain si risolve al contrario",
+        "cards": [
+          "Trident Warrior",
+          "Raigeki Break",
+          "Gemini Spark"
+        ],
+        "scenario": "Il giocatore A attiva Trident Warrior (CL1); il giocatore B risponde con Raigeki Break (CL2); A risponde con Gemini Spark (CL3).",
+        "steps": [
+          "Si completa la costruzione della Chain: CL1, CL2, CL3.",
+          "Si risolve CL3: Gemini Spark.",
+          "Si risolve CL2: Raigeki Break.",
+          "Si risolve CL1: Trident Warrior."
+        ],
+        "conclusion": "La risoluzione avviene dall'ultimo Chain Link attivato al primo (LIFO). Gli effetti non si risolvono appena vengono attivati.",
+        "classification": "PSCT · esempio Konami",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-3/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "colon-semicolon",
+        "title": "Due punti e punto e virgola: effetto che inizia una Chain",
+        "cards": [
+          "Sangan",
+          "Cyber Dragon"
+        ],
+        "scenario": "Confronta l'effetto Trigger di Sangan con la procedura di Evocazione Speciale di Cyber Dragon dalla mano.",
+        "steps": [
+          "Sangan usa i due punti per indicare la condizione di attivazione: il suo effetto attiva e inizia una Chain.",
+          "Cyber Dragon si Evoca Specialmente tramite una procedura che non attiva un effetto e non inizia una Chain.",
+          "Non confondere una Summon con un effetto che Evoca Specialmente."
+        ],
+        "conclusion": "Nel testo PSCT dei mostri, i due punti o il punto e virgola indicano un effetto che inizia una Chain; una procedura di Summon non è un effetto attivato.",
+        "classification": "PSCT · regola generale",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-3/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "targeting-still-target",
+        "title": "Target: quando i requisiti devono essere ancora validi",
+        "cards": [
+          "Trap Hole",
+          "Adreus, Keeper of Armageddon"
+        ],
+        "scenario": "Un effetto bersaglia un mostro e poi, alla risoluzione, usa la formula 'that target' oppure si riferisce al bersaglio con 'it'.",
+        "steps": [
+          "Identifica il testo di attivazione e il bersaglio scelto.",
+          "Controlla se la risoluzione richiede ancora che il bersaglio soddisfi le condizioni descritte come 'that target'.",
+          "Se il testo si riferisce al bersaglio come 'it', le condizioni per selezionarlo normalmente sono verificate all'attivazione; il bersaglio deve comunque essere nella zona richiesta per applicare l'effetto."
+        ],
+        "conclusion": "La formulazione esatta del testo è determinante: 'that target' può richiedere che il target sia ancora valido alla risoluzione, mentre 'it' può non richiedere che mantenga le stesse caratteristiche. Verificare sempre il testo aggiornato della carta.",
+        "classification": "PSCT · regola generale con esempi Konami",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-4/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "then-also-and",
+        "title": "Then, also, and if you do, and: non sono sinonimi",
+        "cards": [
+          "Heraldry Change",
+          "Mask of Restrict"
+        ],
+        "scenario": "Un effetto contiene una delle congiunzioni PSCT che determinano ordine, simultaneità e dipendenza tra le operazioni.",
+        "steps": [
+          "THEN: A avviene prima di B; B dipende da A.",
+          "ALSO: A e B avvengono simultaneamente; applica quanto possibile.",
+          "AND IF YOU DO: A e poi B; B avviene solo se A è riuscita.",
+          "AND: A e B avvengono simultaneamente; entrambe devono poter essere applicate secondo il testo."
+        ],
+        "conclusion": "Le congiunzioni incidono sul 'last thing that happened' e sulla possibilità di attivare effetti con timing 'when'. Leggere la formulazione esatta.",
+        "classification": "PSCT · guida ufficiale Konami",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-7/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "fast-effect-window",
+        "title": "Chi può attivare il prossimo Fast Effect?",
+        "cards": [
+          "Infinite Impermanence",
+          "Effect Veiler"
+        ],
+        "scenario": "Durante una fase, un giocatore passa la possibilità di agire oppure viene attivata una carta/effetto.",
+        "steps": [
+          "In uno stato di gioco aperto, il Turn Player può compiere azioni appropriate o attivare un Fast Effect.",
+          "Quando viene attivato un effetto, l'opportunità passa all'altro giocatore per una risposta.",
+          "Durante una Chain, i giocatori alternano la possibilità di aggiungere Fast Effect secondo le regole della Chain.",
+          "Dopo la risoluzione, se non ci sono Trigger da mettere in Chain, si torna alle finestre indicate dal diagramma ufficiale."
+        ],
+        "conclusion": "Non si può saltare direttamente alla fase successiva senza concedere all'avversario l'opportunità prevista di attivare un Fast Effect.",
+        "classification": "Fast Effect Timing · guida ufficiale",
+        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "summon-negation-vs-effect-summon",
+        "title": "Negare una Summon vs negare un effetto che Evoca",
+        "cards": [
+          "Solemn Judgment",
+          "Monster Reborn"
+        ],
+        "scenario": "Una carta tenta di Evocare un mostro. Occorre distinguere una Summon che avviene senza attivare un effetto da una Summon eseguita durante la risoluzione di un effetto.",
+        "steps": [
+          "Una Normal Summon, Synchro Summon o Xyz Summon eseguita come procedura di gioco non inizia una Chain.",
+          "Una carta/effetto che si attiva e poi Evoca durante la risoluzione inizia una Chain; non si può usare una carta che nega una Summon per negare la Summon interna alla risoluzione.",
+          "Per negare l'effetto che Evoca, occorre una risposta che neghi l'attivazione o l'effetto, se le condizioni lo consentono."
+        ],
+        "conclusion": "Le carte che negano una Summon non negano automaticamente un effetto che Evoca Specialmente. Distinguere il momento e la natura dell'azione.",
+        "classification": "Advanced Rules · PSCT",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-5/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "must-first-summon",
+        "title": "Mostri che devono essere prima Evocati correttamente",
+        "cards": [
+          "Chaos Angel",
+          "Monster Reborn"
+        ],
+        "scenario": "Un mostro con una procedura di Summon propria viene mandato al Cimitero senza essere stato Evocato correttamente, oppure la sua Summon viene negata.",
+        "steps": [
+          "Controlla se il mostro ha una clausola 'Must first be Special Summoned...' o equivalente.",
+          "Se la Summon richiesta non è stata completata con successo, il mostro non è stato Evocato correttamente.",
+          "Non può essere poi Evocato Specialmente dal Cimitero da Monster Reborn o effetti simili, finché non è stato prima Evocato correttamente."
+        ],
+        "conclusion": "La precedente Summon corretta è un requisito per la successiva rianimazione dei mostri soggetti a tale clausola.",
+        "classification": "PSCT · Special Summons",
+        "source": "https://www.yugioh-card.com/en/play/psct/psct-5/",
+        "verifiedDate": "2026-12-16"
+      }
+    ]
   },
   "bannedList": {
     "title": "BANNED LIST",
     "format": "Yu-Gi-Oh! TCG · Advanced Format · Europe",
     "reviewCadence": "Controllo settimanale + aggiornamento immediato alle pubblicazioni",
-    "lastChecked": "2026-12-15",
+    "lastChecked": "2026-12-16",
     "effectiveDate": "2026-10-19",
-    "status": "Ultima lista ufficiale individuata: effective from 19 October 2026",
-    "description": "La legalità delle carte va verificata sulla lista ufficiale Konami TCG europea. Le limitazioni si applicano al totale delle copie nel Main Deck, Extra Deck e Side Deck.",
+    "status": "Lista ufficiale TCG Advanced Format in vigore dal 19 ottobre 2026",
+    "description": "Elenco locale completo della Forbidden & Limited List Konami TCG Advanced Format, trascritto dalla pubblicazione ufficiale del 19 ottobre 2026. La pagina Konami resta la fonte definitiva in caso di aggiornamenti o differenze.",
     "rules": [
       {
         "name": "Forbidden",
@@ -163,7 +846,1307 @@
       }
     ],
     "officialUrl": "https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/",
-    "archiveUrl": "https://www.yugioh-card.com/en/limited/",
-    "note": "Questa sezione rimanda alla fonte ufficiale live: non mostra un elenco locale copiato che potrebbe diventare obsoleto. Data di efficacia e stato vengono riconfermati durante ogni controllo."
+    "archiveUrl": "https://www.yugioh-card.com/en/limited/list_2026-10-19/",
+    "note": "La modifica di Perfectron Hydradrive Dragon è indicata dalla pagina ufficiale come effettiva dall'uscita di Magnificent Maestros (11 novembre 2026). La lista è quindi stata acquisita nella sua forma pienamente effettiva. Le copie Limited e Semi-Limited si conteggiano complessivamente tra Main, Extra e Side Deck.",
+    "sourceTitle": "Konami · Forbidden & Limited Lists – October 19, 2026",
+    "counts": {
+      "forbidden": 156,
+      "limited": 93,
+      "semiLimited": 7
+    },
+    "entries": [
+      {
+        "name": "Agido the Ancient Sentinel",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Amorphage Goliath",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Amorphage Sloth",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Archlord Kristya",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Archnemeses Protos",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Artifact Mjollnir",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Artifact Scythe",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Barrier Statue of the Drought",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Barrier Statue of the Inferno",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Barrier Statue of the Stormwinds",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Barrier Statue of the Torrent",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Blackwing - Gofu the Vague Shadow",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Block Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Cyber-Stein",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Dandylion",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Dimension Shifter",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Djinn Releaser of Rituals",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Eclipse Wyvern",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Elfnote Tinia",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Fiber Jar",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Fishborg Blaster",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Fossil Dyna Pachycephalo",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Gimmick Puppet Nightmare",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Grinder Golem",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Jowgen the Spiritualist",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "K9-04 Noroi",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Kelbek the Ancient Vanguard",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Kewl Tune Rotary",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Level Eater",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Magical Scientist",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Magicians' Souls",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Maxx \"C\"",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Naturia Rosewhip",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Pharaonic Advent",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Phoenixian Cluster Amaryllis",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Ronintoadin",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Spell Canceller",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "SPYRAL Master Plan",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "The Tyrant Neptune",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Victory Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Wind-Up Hunter",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Aerial Eater",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Albion the Branded Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Azamina Ilia Silvia",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Red-Eyes Dark Dragoon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Supreme King Dragon Starving Venom",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Tearlaments Kitkallos",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Apollousa, Bow of the Goddess",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Charmer Quartet in Bloom",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Cross-Sheep",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Crystron Halqifibrax",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Curious, the Lightsworn Dominion",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Guardragon Agarpain",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Guardragon Elpy",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Heavymetalfoes Electrumite",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Isolde, Two Tales of the Noble Knights",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Knightmare Goblin",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Knightmare Gryphon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Knightmare Mermaid",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Link Decoder",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Linkross",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Maliss <Q> White Binder",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Mecha Phantom Beast Auroradon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Moon of the Closed Heaven",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Prank-Kids Meow-Meow-Mu",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Predaplant Verte Anaconda",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Protectcode Talker",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Reprodocus",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Saryuja Skull Dread",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Simorgh, Bird of Sovereignty",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Splash Mage",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Spright Elf",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Superheavy Samurai Scarecrow",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Topologic Gumblar Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Union Carrier",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Zenna's Deceiving Doll Maidens",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Ame no Habakiri no Mitsurugi",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Baronne de Fleur",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Beelze of the Diabolic Dragons",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Borreload Savage Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Chaos Ruler, the Chaotic Magical Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Crystal Wing Synchro Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Cupsy★Yummy Way",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "F.A. Dawn Dragster",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Herald of the Arc Light",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Hot Red Dragon Archfiend King Calamity",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Naturia Beast",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Phantasmal Lord Ultimitl Bishbaalkin",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "PSY-Framelord Omega",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Tempest Magician",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Trishula, Dragon of the Ice Barrier",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "XX-Saber Gottoms",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Abyss Dweller",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Bahamut Shark",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Beatrice, Lady of the Eternal",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "CXyz Gimmick Puppet Fanatix Machinix",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "D/D/D Wave High King Caesar",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Evilswarm Ouroboros",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Kashtira Arise-Heart",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "King of the Feral Imps",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Lavalval Chain",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 16: Shock Master",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 41: Bagooska the Terribly Tired Tapir",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 42: Galaxy Tomahawk",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 60: Dugares the Timeless",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 67: Pair-a-Dice Smasher",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 86: Heroic Champion - Rhongomyniad",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 89: Diablosis the Mind Hacker",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number 95: Galaxy-Eyes Dark Matter Dragon",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Number S0: Utopic ZEXAL",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Outer Entity Azathot",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "True King of All Calamities",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Varudras, the Final Bringer of the End Times",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Zoodiac Broadbull",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Butterfly Dagger - Elma",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Called by the Grave",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Card of Safe Return",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Cold Wave",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Confiscation",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Crossout Designator",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Delinquent Duo",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Dimension Fusion",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Giant Trunade",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Graceful Charity",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Heavy Storm",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Kaiser Colosseum",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Last Will",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Mass Driver",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Mystic Mine",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Original Sinful Spoils - Snake-Eye",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Painful Choice",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Pot of Greed",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Secret Village of the Spellcasters",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Smoke Grenade of the Thief",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Soul Charge",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "The Forceful Sentry",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Triple Tactics Talent",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Anti-Spell Fragrance",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Appointer of the Red Lotus",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Branded Expulsion",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Dimensional Barrier",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Gozen Match",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Harpie's Feather Storm",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Imperial Order",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Last Turn",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Red Reboot",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Return from the Different Dimension",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Rivalry of Warlords",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Royal Oppression",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Self-Destruct Button",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Sixth Sense",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Summon Limit",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "There Can Be Only One",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Trap Dustshoot",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Ultimate Offering",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Vanity's Emptiness",
+        "status": "Forbidden",
+        "deckLimit": 0
+      },
+      {
+        "name": "Left Arm of the Forbidden One",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Left Leg of the Forbidden One",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Right Arm of the Forbidden One",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Right Leg of the Forbidden One",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Astrograph Sorcerer",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Bystial Druiswurm",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Bystial Magnamhut",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Cupsy☆Yummy",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Dracotail Mululu",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Droll & Lock Bird",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Exodia the Forbidden One",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Ext Ryzeal",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Fairy Tail - Snow",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Griffoh",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Keldo the Sacred Protector",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "K9-66a Jokul",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Maliss <P> Dormouse",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Maliss <P> White Rabbit",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Mathmech Circular",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Miscellaneousaurus",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Mudora the Sword Oracle",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "PSY-Framegear Gamma",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Substitoad",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Tearlaments Havnis",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Tearlaments Merrli",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Tearlaments Scheiren",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Tenpai Dragon Chundra",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Vanquish Soul Hollie Sue",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Zoodiac Ratpier",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Fiendsmith's Lacrima",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Gem-Knight Master Diamond",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Phantom of Yubel",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Linkuriboh",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Perfectron Hydradrive Dragon",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Striker Dragon",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Summon Sorceress",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Sunavalon Dryas",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Sunvine Healer",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Yummy★Snatchy",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "T.G. Hyper Librarian",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Daigusto Emeral",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Number 40: Gimmick Puppet of Strings",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Number C40: Gimmick Puppet of Dark Strings",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Ryzeal Detonator",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Superdreadnought Rail Cannon Gustav Max",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "\"A Case for K9\"",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Bonfire",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Branded Fusion",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Branded in High Spirits",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Branded Opening",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Brilliant Fusion",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Card Destruction",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Card of Demise",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Chain Strike",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Chaos Space",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Chicken Game",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Divine Wind of Mist Valley",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Final Countdown",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Foolish Burial",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Gateway of the Six",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Gold Sarcophagus",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Harpie's Feather Duster",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Infernity Launcher",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Instant Fusion",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Into the Void",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Ketu Dracotail",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Magical Mid-Breaker Field",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Monster Gate",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Monster Reborn",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Obedience Schooled",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "One Day of Peace",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "One for One",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Pot of Prosperity",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Prohibited Power Patron Portal - Terminus",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Radiant Typhoon Chant",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Rahu Dracotail",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Reasoning",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Reinforcement of the Army",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Sangen Kaimen",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Sangen Summoning",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Sekka's Light",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Set Rotation",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Sky Striker Mecha - Hornet Drones",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Slash Draw",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Synchro Overtake",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Terraforming",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "That Grass Looks Greener",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Toon Bookmark",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Toon Table of Contents",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Magical Explosion",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Naturia Sacred Tree",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Skill Drain",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Solemn Judgment",
+        "status": "Limited",
+        "deckLimit": 1
+      },
+      {
+        "name": "Dracotail Lukias",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      },
+      {
+        "name": "Ice Ryzeal",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      },
+      {
+        "name": "Sword Ryzeal",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      },
+      {
+        "name": "Dracotail Arthalion",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      },
+      {
+        "name": "Maliss in Underground",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      },
+      {
+        "name": "Purrely Sleepy Memory",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      },
+      {
+        "name": "Sky Striker Mobilize - Engage!",
+        "status": "Semi-Limited",
+        "deckLimit": 2
+      }
+    ],
+    "sources": [
+      {
+        "label": "Konami Europe · Forbidden & Limited List",
+        "url": "https://www.yugioh-card.com/eu/play/forbidden-and-limited-list/",
+        "purpose": "Pagina ufficiale TCG europea: fonte definitiva e aggiornamenti live."
+      },
+      {
+        "label": "Konami · Lista del 19 ottobre 2026",
+        "url": "https://www.yugioh-card.com/en/limited/list_2026-10-19/",
+        "purpose": "Elenco completo usato per il caricamento locale e data di efficacia."
+      }
+    ]
   }
 }
