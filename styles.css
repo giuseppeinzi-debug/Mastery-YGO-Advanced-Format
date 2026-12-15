@@ -214,3 +214,14 @@
  .deck-card-arcv .deck-card-content{max-width:88%}
  .deck-card-arcv p{font-size:12px}
 }
+
+
+/* ARC-V Pendulum detail hero: same artwork as the library deck tile */
+.deck-header-arcv{position:relative;isolation:isolate;overflow:hidden;min-height:280px;padding:clamp(22px,4vw,38px);margin:0 0 24px;border:1px solid #485c7b;border-radius:22px;background-color:#111a2b;background-image:linear-gradient(90deg,#0d1525 0%,rgba(13,21,37,.98) 30%,rgba(13,21,37,.78) 53%,rgba(13,21,37,.16) 100%),linear-gradient(0deg,rgba(7,13,25,.58),transparent 58%),var(--deck-cover-image);background-repeat:no-repeat;background-position:center,right center;background-size:cover,cover,auto 145%;box-shadow:0 14px 36px #0005,inset 0 0 0 1px #ffffff08}
+.deck-header-arcv:after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 83% 45%,rgba(73,174,255,.2),transparent 48%),linear-gradient(135deg,rgba(219,177,99,.08),transparent 42%)}
+.deck-header-arcv>div{position:relative;z-index:1;max-width:68%}
+.deck-header-arcv h1,.deck-header-arcv .lead,.deck-header-arcv .eyebrow{position:relative;z-index:1;text-shadow:0 2px 12px #07101f99}
+.deck-header-arcv .lead{color:#c3d0e4}
+.deck-header-arcv>.pill{position:relative;z-index:1;align-self:flex-start;background:#15243bd9;backdrop-filter:blur(8px)}
+@media(max-width:760px){.deck-header-arcv{min-height:300px;padding:22px 18px;background-position:center,right center;background-size:cover,cover,auto 118%}.deck-header-arcv>div{max-width:78%}}
+@media(max-width:420px){.deck-header-arcv{min-height:310px;background-size:cover,cover,auto 108%}.deck-header-arcv>div{max-width:88%}.deck-header-arcv .lead{font-size:14px;line-height:1.55}}
