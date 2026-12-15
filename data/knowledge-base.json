@@ -94,7 +94,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Alla fine della Battle Phase, se l'avversario controlla più carte, lo costringe a bandire coperte carte fino ad averne lo stesso numero.",
-        "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano."
+        "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano.",
+        "metaEvidence": "Presente nel Side Deck del 38% delle top list Angelechy Elfnote.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "Forbidden Droplet",
@@ -107,6 +110,47 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Invia carte dalla mano o Terreno al Cimitero come costo, bersaglia mostri avversari e nega i loro effetti con riduzione ATK.",
         "role": "Interazione e board breaker; la scelta dei costi influenza le risposte possibili dell'avversario."
+      },
+      {
+        "name": "Hey, Trunade!",
+        "category": "board-breakers",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic"
+        ],
+        "effectSummary": "Rimanda nella mano tutte le Magie e Trappole coperte sul Terreno.",
+        "role": "Board breaker contro backrow Set; non rimuove carte scoperte e non è una distruzione.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Lava Golem",
+        "category": "board-breakers",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
+        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
+        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
+        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
+        "sourceDate": "2026-12-12",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Lava Golem",
+        "category": "board-breakers",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
+        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
+        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
+        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
+        "sourceDate": "2026-12-12",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
         "name": "Lightning Storm",
@@ -169,6 +213,22 @@
         "role": "Extender going second e rimozione rapida; il Tributo è costo e la carta non nega l'effetto della carta distrutta."
       },
       {
+        "name": "Inspector Boarder",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Limita le attivazioni di effetti mostro in base al numero di tipi di mostro presenti sul Terreno.",
+        "role": "Mostro floodgate da Side Deck in strategie capaci di giocare con poche attivazioni proprie.",
+        "metaEvidence": "Presente nel Side Deck di liste Angelechy recenti.",
+        "source": "https://www.kotacards.com/deck.php?id=473",
+        "sourceDate": "2026-12-15",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
         "name": "Jester Confit",
         "category": "generic-monsters",
         "type": "Monster · Effect",
@@ -205,6 +265,36 @@
         "role": "Extender per strategie Livello 3 e linee Synchro."
       },
       {
+        "name": "Artifact Lancea",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
+        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
+        "metaEvidence": "Presente nel Side Deck della lista Angelechy TCG citata da KotaCards.",
+        "source": "https://www.kotacards.com/deck.php?id=473",
+        "sourceDate": "2026-12-15",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Artifact Lancea",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
+        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
+        "metaEvidence": "Presente nel Side Deck di liste Angelechy TCG recenti.",
+        "source": "https://www.kotacards.com/deck.php?id=473",
+        "sourceDate": "2026-12-15",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
         "name": "Ash Blossom & Joyous Spring",
         "category": "hand-traps",
         "type": "Monster · Tuner · Effect",
@@ -216,9 +306,9 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Scartandola, può negare l'attivazione di un effetto che include aggiungere dal Deck alla mano, Evocare Specialmente dal Deck o mandare dal Deck al Cimitero.",
         "role": "Interazione versatile contro ricerca, estensione e setup dal Deck. Verificare che l'effetto attivato includa almeno una delle azioni indicate nel testo.",
-        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
+        "metaEvidence": "In 100% delle 17 top list Angelechy Toon analizzate (3 copie); presente anche in 100% delle 8 top list Angelechy Elfnote del campione pubblicato.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "D.D. Crow",
@@ -244,9 +334,9 @@
         "status": "Limited · massimo 1 copia totale",
         "effectSummary": "Dopo che l'avversario aggiunge una o più carte dal Deck alla mano fuori dalla Draw Phase, impedisce ulteriori aggiunte dal Deck alla mano per il resto del turno.",
         "role": "Interrompe sequenze di ricerca e motori che aggiungono ripetutamente carte.",
-        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026. Attualmente Limited nella lista del 19/10/2026.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
+        "metaEvidence": "Presente in 100% delle 17 top list Angelechy Toon (1 copia).",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "Effect Veiler",
@@ -259,8 +349,8 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Durante la Main Phase avversaria, può bersagliare un mostro Effect scoperto controllato dall'avversario e negarne gli effetti fino alla fine del turno.",
         "role": "Negazione mirata di mostri; richiede una finestra di attivazione compatibile e non è utilizzabile in ogni fase.",
-        "metaEvidence": "Staple generica storica; non assegnata una percentuale nel campione disponibile.",
-        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/",
+        "metaEvidence": "Presente in 100% delle 17 top list Angelechy Toon; utilizzo in Angelechy salito dal 46% all'89% nel confronto mensile.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
         "sourceDate": "2026-12-14"
       },
       {
@@ -287,9 +377,9 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può scartarsi per distruggere una carta sul Terreno che attiva il proprio effetto, senza negarlo.",
         "role": "Rimuove carte-chiave che attivano effetti sul Terreno; non è una negazione e non ferma effetti che non richiedono la carta sul Terreno.",
-        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
+        "metaEvidence": "Indicata come hand trap principale contro Angelechy; presente in 83% dei top main deck secondo il matchup report.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "Mulcharmy Fuwalos",
@@ -303,9 +393,39 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Hand Trap che genera vantaggio quando l'avversario effettua determinate Special Summon dal Deck o Extra Deck.",
         "role": "Interazione preventiva contro strategie che sviluppano molte evocazioni. Va valutata in base al matchup e alla costruzione del deck.",
-        "metaEvidence": "Citata tra le hand trap più diffuse nel campione TCG del 10/11/2026; il report la include tra le quattro più giocate.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
+        "metaEvidence": "Presente in 100% delle 8 top list Angelechy Elfnote del campione (3 copie).",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
+      },
+      {
+        "name": "Mulcharmy Purulia",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Hand Trap della serie Mulcharmy che limita il vantaggio generato da determinate Special Summon dell'avversario dalla mano o dal Deck, secondo il testo specifico.",
+        "role": "Scelta di Side o Main in base al matchup; verificare con precisione le zone e le condizioni del testo.",
+        "metaEvidence": "Compare nel Side Deck di liste Angelechy Toon e Angelechy/Elfnote recenti; la frequenza varia per matchup.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Mulcharmy Purulia",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Hand Trap che genera pescate quando l'avversario Evoca Normalmente o Specialmente mostri dalla mano, nel rispetto delle condizioni e restrizioni del testo.",
+        "role": "Interazione di vantaggio contro strategie che sviluppano mostri dalla mano; valutare il matchup e il limite di copie.",
+        "metaEvidence": "Side Deck tech presente nelle liste Angelechy Toon recenti.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
         "name": "Nibiru, the Primal Being",
@@ -317,7 +437,25 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Dopo che l'avversario ha Evocato Normalmente o Specialmente almeno 5 mostri durante il turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.",
-        "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive."
+        "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive.",
+        "metaEvidence": "Presente nel Side Deck di 82% delle top list Angelechy Toon; 75% delle top list Angelechy Elfnote.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
+      },
+      {
+        "name": "Skull Meister",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "effectSummary": "Quando un effetto viene attivato nel Cimitero avversario, può essere scartato per negare quell'effetto.",
+        "role": "Hand Trap specializzata contro effetti attivati nel Cimitero; non risponde a ogni carta che semplicemente si trova lì.",
+        "metaEvidence": "Indicata tra le carte più usate nel Side Deck delle liste Angelechy Toon del periodo recente.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
         "name": "Accesscode Talker",
@@ -476,7 +614,10 @@
         ],
         "status": "Limited · massimo 1 copia totale",
         "effectSummary": "Distrugge tutte le Magie e Trappole controllate dall'avversario.",
-        "role": "Board breaker contro strategie che investono nel retrocampo."
+        "role": "Board breaker contro strategie che investono nel retrocampo.",
+        "metaEvidence": "Presente nel Side Deck del 63% delle top list Angelechy Elfnote.",
+        "source": "https://reprintradar.com/meta/angelechy-toon/",
+        "sourceDate": "2026-12-14"
       },
       {
         "name": "Monster Reborn",
@@ -679,153 +820,6 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Xyz Rank 12 con procedura alternativa dopo che l'avversario ha Evocato Specialmente 2 o più mostri dall'Extra Deck; offre un'interazione di rimozione.",
         "role": "Opzione di recupero contro board sviluppate dall'Extra Deck; la procedura alternativa e le restrizioni vanno rispettate."
-      },
-      {
-        "name": "Mulcharmy Purulia",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Hand Trap della serie Mulcharmy che limita il vantaggio generato da determinate Special Summon dell'avversario dalla mano o dal Deck, secondo il testo specifico.",
-        "role": "Scelta di Side o Main in base al matchup; verificare con precisione le zone e le condizioni del testo.",
-        "metaEvidence": "Compare nel Side Deck di liste Angelechy Toon e Angelechy/Elfnote recenti; la frequenza varia per matchup.",
-        "source": "https://reprintradar.com/meta/angelechy-toon/",
-        "sourceDate": "2026-12-14",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Artifact Lancea",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
-        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
-        "metaEvidence": "Presente nel Side Deck della lista Angelechy TCG citata da KotaCards.",
-        "source": "https://www.kotacards.com/deck.php?id=473",
-        "sourceDate": "2026-12-15",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Skull Meister",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Quando un effetto viene attivato nel Cimitero avversario, può essere scartato per negare quell'effetto.",
-        "role": "Hand Trap specializzata contro effetti attivati nel Cimitero; non risponde a ogni carta che semplicemente si trova lì.",
-        "metaEvidence": "Indicata tra le carte più usate nel Side Deck delle liste Angelechy Toon del periodo recente.",
-        "source": "https://reprintradar.com/meta/angelechy-toon/",
-        "sourceDate": "2026-12-14",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Inspector Boarder",
-        "category": "generic-monsters",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Archetype-dependent",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Limita le attivazioni di effetti mostro in base al numero di tipi di mostro presenti sul Terreno.",
-        "role": "Mostro floodgate da Side Deck in strategie capaci di giocare con poche attivazioni proprie.",
-        "metaEvidence": "Presente nel Side Deck di liste Angelechy recenti.",
-        "source": "https://www.kotacards.com/deck.php?id=473",
-        "sourceDate": "2026-12-15",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Lava Golem",
-        "category": "board-breakers",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
-        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
-        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
-        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
-        "sourceDate": "2026--12-12",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Hey, Trunade!",
-        "category": "board-breakers",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic"
-        ],
-        "effectSummary": "Rimanda nella mano tutte le Magie e Trappole coperte sul Terreno.",
-        "role": "Board breaker contro backrow Set; non rimuove carte scoperte e non è una distruzione.",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Solemn Accusation",
-        "category": "traps",
-        "type": "Trap · Counter",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Counter Trap di negazione; controllare il testo ufficiale e il costo specifico prima dell'uso.",
-        "role": "Opzione di interazione da Side Deck nelle strategie che possono permettersi il costo e la velocità di una Counter Trap.",
-        "metaEvidence": "Indicata come opzione di Side Deck contro Angelechy nel report del 14/12/2026.",
-        "source": "https://reprintradar.com/hand-traps/",
-        "sourceDate": "2026-12-14",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Lava Golem",
-        "category": "board-breakers",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
-        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
-        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
-        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
-        "sourceDate": "2026-12-12",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Artifact Lancea",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
-        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
-        "metaEvidence": "Presente nel Side Deck di liste Angelechy TCG recenti.",
-        "source": "https://www.kotacards.com/deck.php?id=473",
-        "sourceDate": "2026-12-15",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Mulcharmy Purulia",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Hand Trap che genera pescate quando l'avversario Evoca Normalmente o Specialmente mostri dalla mano, nel rispetto delle condizioni e restrizioni del testo.",
-        "role": "Interazione di vantaggio contro strategie che sviluppano mostri dalla mano; valutare il matchup e il limite di copie.",
-        "metaEvidence": "Side Deck tech presente nelle liste Angelechy Toon recenti.",
-        "source": "https://reprintradar.com/meta/angelechy-toon/",
-        "sourceDate": "2026-12-14",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
       }
     ],
     "sources": [
