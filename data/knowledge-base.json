@@ -186,6 +186,18 @@
         "role": "Opzione Fusion situazionale quando i materiali sono compatibili."
       },
       {
+        "name": "Predaplant Dragostapelia",
+        "category": "fusion",
+        "type": "Monster · Fusion · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "effectSummary": "Fusion che può mettere un Predator Counter su un mostro avversario e negare gli effetti dei mostri con Predator Counter.",
+        "role": "Interazione Fusion per strategie che possono soddisfare i materiali Fusion indicati.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
         "name": "Dinowrestler Pankratops",
         "category": "generic-monsters",
         "type": "Monster · Effect",
@@ -224,6 +236,18 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può Evocarsi Specialmente dalla mano se non si controllano mostri; può tornare in mano.",
         "role": "Extender gratuito di Livello 1 per linee che sfruttano corpi aggiuntivi o mostri di Livello 1."
+      },
+      {
+        "name": "Kashtira Fenrir",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "effectSummary": "Può Evocarsi Specialmente dalla mano se non si controllano mostri; quando Evocato Normalmente o Specialmente, aggiunge un mostro Kashtira dal Deck; può bandire coperta una carta scoperta avversaria quando un mostro attiva un effetto.",
+        "role": "Corpo generico going second con rimozione non distruttiva; il suo effetto di ricerca è archetype-dependent.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
         "name": "Parallel eXceed",
@@ -669,6 +693,18 @@
         "role": "Esempio di staple Synchro storica non legale nel formato attuale."
       },
       {
+        "name": "Black Rose Dragon",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "effectSummary": "Quando Synchro Evocato, può distruggere tutte le carte sul Terreno; dispone anche di un effetto alternativo relativo ai mostri in Difesa.",
+        "role": "Opzione Synchro generica di reset del campo per strategie che possono produrre Livello 7 con Tuner.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
         "name": "Borreload Savage Dragon",
         "category": "synchro",
         "type": "Monster · Synchro · Effect",
@@ -690,6 +726,30 @@
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Synchro Livello 10 che richiede almeno un Tuner e un non-Tuner; può usare mostri LUCE/OSCURITÀ per ottenere effetti aggiuntivi.",
         "role": "Boss generico per strategie che possono raggiungere Livello 10 con materiali corretti; non è uno staple universale."
+      },
+      {
+        "name": "Stardust Dragon",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "effectSummary": "Può offrire come Tributo se stesso per negare un effetto che distruggerebbe carte sul Terreno e, se possibile, tornare durante la End Phase.",
+        "role": "Protezione Synchro generica contro effetti di distruzione; non è una negazione universale.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Ice Dragon's Prison",
+        "category": "traps",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "effectSummary": "Bersaglia un mostro nel Cimitero avversario, lo Evoca Specialmente sul tuo Terreno e può bandire dal Terreno un mostro di ciascun giocatore con lo stesso Tipo.",
+        "role": "Interazione e rimozione situazionale; richiede un bersaglio nel Cimitero e corrispondenza di Tipo.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
         "name": "Infinite Impermanence",
@@ -728,6 +788,30 @@
         "status": "Limited · massimo 1 copia totale",
         "effectSummary": "Paga metà dei LP per negare l'attivazione di una Magia/Trappola o una Summon che include una procedura di Summon.",
         "role": "Protezione del proprio campo e negazione di attivazioni o Summon nei casi previsti."
+      },
+      {
+        "name": "Solemn Strike",
+        "category": "traps",
+        "type": "Trap · Counter",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "effectSummary": "Paga 1500 LP per negare l'attivazione di un effetto mostro o una Evocazione Speciale, nei casi indicati dal testo.",
+        "role": "Interazione Counter Trap contro mostri e Summon; non negare una Summon interna alla risoluzione di una Chain.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
+      },
+      {
+        "name": "Torrential Tribute",
+        "category": "traps",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "effectSummary": "Quando uno o più mostri vengono Evocati: distrugge tutti i mostri sul Terreno.",
+        "role": "Rimozione di massa che può essere attivata in risposta a una Summon; valutare il timing rispetto agli effetti Trigger.",
+        "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
         "name": "Abyss Dweller",
@@ -817,7 +901,7 @@
     "format": "Yu-Gi-Oh! TCG · Advanced Format",
     "reviewCadence": "Mensile + aggiornamenti straordinari",
     "lastReviewed": "2026-12-16",
-    "reviewStatus": "8 schede introduttive · basate su PSCT e guide ufficiali Konami; non sostituiscono il Judge Program per casi torneo",
+    "reviewStatus": "12 casi introduttivi · regole generali e PSCT con riferimenti Konami; per ruling di torneo su casi specifici consultare il Judge Program",
     "description": "Archivio consultabile di chiarimenti sulle interazioni. Ogni scheda dovrà distinguere testo della carta, regole generali, ruling ufficiale e policy di torneo; i casi non confermati non saranno presentati come ruling ufficiali.",
     "principles": [
       {
@@ -849,29 +933,19 @@
     ],
     "sources": [
       {
-        "label": "Konami · PSCT",
-        "url": "https://www.yugioh-card.com/en/play/psct/",
-        "purpose": "Indice ufficiale delle guide Problem-Solving Card Text."
+        "label": "Konami Europe · PSCT Part 3",
+        "url": "https://www.yugioh-card.com/eu/play/understanding-card-text/part-3-conditions-activations-and-effects/",
+        "purpose": "Condizioni, attivazioni, effetti e Chain."
       },
       {
-        "label": "Konami · PSCT Part 3",
-        "url": "https://www.yugioh-card.com/en/play/psct/psct-3/",
-        "purpose": "Condizioni, attivazione, effetti e Chain."
+        "label": "Konami Europe · PSCT Part 4",
+        "url": "https://www.yugioh-card.com/eu/play/understanding-card-text/part-4-the-clues-on-your-cards/",
+        "purpose": "Costi, condizioni e target."
       },
       {
-        "label": "Konami · PSCT Part 4",
-        "url": "https://www.yugioh-card.com/en/play/psct/psct-4/",
-        "purpose": "Costi, target e requisiti alla risoluzione."
-      },
-      {
-        "label": "Konami · PSCT Part 5",
-        "url": "https://www.yugioh-card.com/en/play/psct/psct-5/",
-        "purpose": "Summon procedure e mostri da Evocare correttamente."
-      },
-      {
-        "label": "Konami · PSCT Part 7",
-        "url": "https://www.yugioh-card.com/en/play/psct/psct-7/",
-        "purpose": "Significato di Then, Also, And if you do, And."
+        "label": "Konami Europe · PSCT Part 5",
+        "url": "https://www.yugioh-card.com/eu/play/understanding-card-text/part-5-special-summons/",
+        "purpose": "Summon che iniziano una Chain e Summon incorporata."
       },
       {
         "label": "Konami · Fast Effect Timing",
@@ -879,14 +953,24 @@
         "purpose": "Finestre per attivare Fast Effect e costruzione delle Chain."
       },
       {
+        "label": "Konami Europe · Damage Step Rules",
+        "url": "https://www.yugioh-card.com/eu/it/play/regole-del-damage-step/",
+        "purpose": "Sequenza e limiti di attivazione nel Damage Step."
+      },
+      {
+        "label": "Konami · Official Rulebook",
+        "url": "https://www.yugioh-card.com/ygo_cms/ygo/all/uploads/Rulebook_v9_en.pdf",
+        "purpose": "Effetti simultanei, ordine dei Trigger e regole generali."
+      },
+      {
         "label": "Konami · Judge Program FAQ",
         "url": "https://www.yugioh-card.com/en/judges/judge-faq/",
-        "purpose": "Fonti ufficiali e documenti per judge e tournament policy."
+        "purpose": "Riferimenti per Judge e casi ufficiali."
       },
       {
         "label": "Konami Europe · Tournament Policy",
         "url": "https://www.yugioh-card.com/eu/play/policy-documents/",
-        "purpose": "Documenti di policy per tornei europei."
+        "purpose": "Policy e procedure per eventi ufficiali."
       }
     ],
     "cases": [
@@ -1037,6 +1121,85 @@
         "conclusion": "La precedente Summon corretta è un requisito per la successiva rianimazione dei mostri soggetti a tale clausola.",
         "classification": "PSCT · Special Summons",
         "source": "https://www.yugioh-card.com/en/play/psct/psct-5/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "damage-step-activation",
+        "title": "Quali carte si possono attivare nel Damage Step?",
+        "cards": [
+          "Honest",
+          "Blackwing - Kalut the Moon Shadow",
+          "Solemn Strike"
+        ],
+        "scenario": "Durante il Damage Step, un giocatore vuole attivare un effetto rapido o una carta Trappola.",
+        "steps": [
+          "Il Damage Step ha regole di attivazione più restrittive rispetto alle altre fasi.",
+          "In generale sono consentite le Counter Trap e le carte/effetti che modificano direttamente ATK o DEF, oltre alle eccezioni specifiche previste dalle regole e dai testi.",
+          "Il Rulebook indica anche che le carte che modificano ATK/DEF possono essere attivate solo fino all'inizio del calcolo dei danni.",
+          "Controlla sempre se l'effetto rientra in una categoria ammessa o in un'eccezione ufficiale."
+        ],
+        "conclusion": "Non è corretto trattare il Damage Step come una normale finestra di Fast Effect: le attivazioni sono limitate. Per casi particolari serve la regola specifica dell'effetto.",
+        "classification": "Advanced Rules · Official Rulebook",
+        "source": "https://www.yugioh-card.com/eu/it/play/regole-del-damage-step/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "simultaneous-trigger-effects",
+        "title": "Più effetti Trigger si attivano contemporaneamente",
+        "cards": [
+          "Sangan",
+          "Mystic Tomato",
+          "Torrential Tribute"
+        ],
+        "scenario": "Più effetti Spell Speed 1 soddisfano le proprie condizioni nello stesso momento, per esempio dopo la risoluzione di una carta o un evento di gioco.",
+        "steps": [
+          "Prima di costruire la Chain, individua tutti gli effetti Trigger che hanno soddisfatto le condizioni nello stesso momento.",
+          "Si costruisce una Chain speciale: prima gli effetti obbligatori del Turn Player, poi quelli obbligatori dell'avversario, poi gli effetti facoltativi del Turn Player e infine quelli facoltativi dell'avversario.",
+          "Quando un giocatore ha più effetti dello stesso gruppo, sceglie l'ordine dei propri Chain Link.",
+          "Dopo aver completato questa costruzione, l'altro giocatore può rispondere con Fast Effects secondo le normali regole."
+        ],
+        "conclusion": "Gli effetti Trigger simultanei non si attivano uno alla volta in ordine libero: l'ordine segue la procedura ufficiale SEGOC e determina la struttura della Chain.",
+        "classification": "Official Rulebook · Simultaneous Effects",
+        "source": "https://www.yugioh-card.com/ygo_cms/ygo/all/uploads/Rulebook_v9_en.pdf",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "damage-step-flip-timing",
+        "title": "Quando si attivano gli effetti FLIP nel Damage Step?",
+        "cards": [
+          "Man-Eater Bug",
+          "Solemn Judgment"
+        ],
+        "scenario": "Un mostro coperto in Difesa viene attaccato e girato scoperto durante il Damage Step.",
+        "steps": [
+          "Il mostro viene girato scoperto prima del calcolo dei danni.",
+          "Gli effetti FLIP non si attivano immediatamente quando viene girato scoperto.",
+          "Dopo il calcolo dei danni, gli effetti FLIP vengono attivati e risolti.",
+          "Se l'effetto deve scegliere un bersaglio, un mostro già determinato come distrutto durante il calcolo dei danni non può essere scelto."
+        ],
+        "conclusion": "Gli effetti FLIP si attivano dopo il calcolo dei danni, non nel momento in cui il mostro viene girato scoperto.",
+        "classification": "Official Rulebook · Damage Step",
+        "source": "https://www.yugioh-card.com/eu/it/play/regole-del-damage-step/",
+        "verifiedDate": "2026-12-16"
+      },
+      {
+        "id": "built-in-summon-vs-chain",
+        "title": "Summon incorporata: perché non inizia una Chain",
+        "cards": [
+          "Cyber Dragon",
+          "Monster Reborn",
+          "Solemn Judgment"
+        ],
+        "scenario": "Si confronta l'Evocazione Speciale di Cyber Dragon dalla mano con l'attivazione di Monster Reborn.",
+        "steps": [
+          "Cyber Dragon applica una procedura di Evocazione Speciale che non attiva un effetto e non crea un Chain Link.",
+          "Monster Reborn è una carta Magia: la sua attivazione avvia una Chain.",
+          "Una Summon incorporata può essere negata nella finestra di negazione della Summon, se la carta di risposta lo consente.",
+          "Una Summon effettuata durante la risoluzione di Monster Reborn non può essere negata come Summon separata: la Chain deve essere contrastata negando l'attivazione o l'effetto della carta."
+        ],
+        "conclusion": "Distinguere sempre una Summon che non avvia una Chain da un effetto che Evoca durante la risoluzione di una Chain.",
+        "classification": "PSCT · Special Summons",
+        "source": "https://www.yugioh-card.com/eu/play/understanding-card-text/part-5-special-summons/",
         "verifiedDate": "2026-12-16"
       }
     ]
