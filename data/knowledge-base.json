@@ -61,310 +61,16 @@
     ],
     "entries": [
       {
-        "name": "Mulcharmy Fuwalos",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Staple",
-          "Meta Relevant"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Hand Trap che genera vantaggio quando l'avversario effettua determinate Special Summon dal Deck o Extra Deck.",
-        "role": "Interazione preventiva contro strategie che sviluppano molte evocazioni. Va valutata in base al matchup e alla costruzione del deck.",
-        "metaEvidence": "Citata tra le hand trap più diffuse nel campione TCG del 10/11/2026; il report la include tra le quattro più giocate.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
-      },
-      {
-        "name": "Droll & Lock Bird",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Staple",
-          "Meta Relevant"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Dopo che l'avversario aggiunge una o più carte dal Deck alla mano fuori dalla Draw Phase, impedisce ulteriori aggiunte dal Deck alla mano per il resto del turno.",
-        "role": "Interrompe sequenze di ricerca e motori che aggiungono ripetutamente carte.",
-        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026. Attualmente Limited nella lista del 19/10/2026.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
-      },
-      {
-        "name": "Ghost Ogre & Snow Rabbit",
-        "category": "hand-traps",
-        "type": "Monster · Tuner · Effect",
-        "tags": [
-          "Generic",
-          "Staple",
-          "Meta Relevant"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Può scartarsi per distruggere una carta sul Terreno che attiva il proprio effetto, senza negarlo.",
-        "role": "Rimuove carte-chiave che attivano effetti sul Terreno; non è una negazione e non ferma effetti che non richiedono la carta sul Terreno.",
-        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
-      },
-      {
-        "name": "Ash Blossom & Joyous Spring",
-        "category": "hand-traps",
-        "type": "Monster · Tuner · Effect",
-        "tags": [
-          "Generic",
-          "Staple",
-          "Meta Relevant"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Scartandola, può negare l'attivazione di un effetto che include aggiungere dal Deck alla mano, Evocare Specialmente dal Deck o mandare dal Deck al Cimitero.",
-        "role": "Interazione versatile contro ricerca, estensione e setup dal Deck. Verificare che l'effetto attivato includa almeno una delle azioni indicate nel testo.",
-        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
-      },
-      {
-        "name": "Effect Veiler",
-        "category": "hand-traps",
-        "type": "Monster · Tuner · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Durante la Main Phase avversaria, può bersagliare un mostro Effect scoperto controllato dall'avversario e negarne gli effetti fino alla fine del turno.",
-        "role": "Negazione mirata di mostri; richiede una finestra di attivazione compatibile e non è utilizzabile in ogni fase.",
-        "metaEvidence": "Staple generica storica; non assegnata una percentuale nel campione disponibile.",
-        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/"
-      },
-      {
-        "name": "Infinite Impermanence",
-        "category": "traps",
-        "type": "Trap · Normal",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Bersaglia un mostro scoperto avversario e nega i suoi effetti fino alla fine del turno; se Set, può essere attivata dalla mano quando non si controllano carte.",
-        "role": "Interazione flessibile da mano o retrocampo; la colonna può avere rilevanza per il suo effetto aggiuntivo.",
-        "metaEvidence": "Staple generica di interazione; nessuna quota di utilizzo attribuita nel campione consultato."
-      },
-      {
-        "name": "Nibiru, the Primal Being",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Dopo che l'avversario ha Evocato Normalmente o Specialmente almeno 5 mostri durante il turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.",
-        "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive."
-      },
-      {
-        "name": "Ghost Belle & Haunted Mansion",
-        "category": "hand-traps",
-        "type": "Monster · Tuner · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Negazione da mano contro effetti che includono recuperare dal Cimitero, bandire dal Cimitero o Evocare Specialmente dal Cimitero.",
-        "role": "Interazione mirata contro risorse e linee basate sul Cimitero."
-      },
-      {
-        "name": "D.D. Crow",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Scartandola, bandisce una carta dal Cimitero avversario.",
-        "role": "Interazione rapida contro bersagli e risorse nel Cimitero; non nega l'effetto che ha eventualmente selezionato quella carta."
-      },
-      {
-        "name": "S:P Little Knight",
-        "category": "link",
-        "type": "Monster · Link · Effect",
-        "tags": [
-          "Generic",
-          "Staple",
-          "Meta Relevant"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Link generico che può bandire temporaneamente carte in seguito a evocazione Link o all'attivazione di un effetto avversario, rispettando le condizioni del testo.",
-        "role": "Rimozione temporanea e interazione dall'Extra Deck, con requisiti di materiali da rispettare.",
-        "metaEvidence": "Carta Extra Deck più condivisa nel campione TCG del 10/11/2026, riportata nel 60% delle liste analizzate.",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
-      },
-      {
-        "name": "Knightmare Phoenix",
-        "category": "link",
-        "type": "Monster · Link · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Link-2 che scarta una carta per bersagliare e distruggere una Magia/Trappola; se co-linkata, pesca dopo la risoluzione.",
-        "role": "Rimozione generica di backrow in Extra Deck."
-      },
-      {
-        "name": "Knightmare Unicorn",
-        "category": "link",
-        "type": "Monster · Link · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Scarta una carta per mischiare nel Deck una carta sul Terreno, con vantaggio aggiuntivo se co-linkata.",
-        "role": "Rimozione non distruttiva generica; richiede materiali Link adeguati."
-      },
-      {
-        "name": "Underworld Goddess of the Closed World",
-        "category": "link",
-        "type": "Monster · Link · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Generic · requisiti specifici",
-        "effectSummary": "Link-5 che può usare un mostro avversario come materiale per la propria Link Summon, rispettando le condizioni riportate nel testo.",
-        "role": "Risposta a mostri difficili da rimuovere; richiede quattro o più materiali e un mostro avversario utilizzabile."
-      },
-      {
-        "name": "Accesscode Talker",
-        "category": "link",
-        "type": "Monster · Link · Effect",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Generic · dipende dalla disponibilità di materiali Link",
-        "effectSummary": "Link-4 che ottiene ATK in base ai Link usati e può bandire mostri Link dal Terreno o Cimitero per distruggere carte avversarie.",
-        "role": "Chiusura della partita e rimozione multipla; l'uso dei diversi Attributi Link limita le attivazioni."
-      },
-      {
-        "name": "Abyss Dweller",
-        "category": "xyz",
-        "type": "Monster · Xyz · Effect",
-        "tags": [
-          "Generic",
-          "Archetype-dependent"
-        ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
-        "effectSummary": "Xyz Rango 4 che può staccare un materiale per impedire l'attivazione degli effetti nel Cimitero avversario durante il turno.",
-        "role": "Esempio didattico di staple storica non più legale: non inserirla in deck TCG Advanced."
-      },
-      {
-        "name": "Number 41: Bagooska the Terribly Tired Tapir",
-        "category": "xyz",
-        "type": "Monster · Xyz · Effect",
-        "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
-        "effectSummary": "Xyz Rango 4 con effetti di controllo in posizione di Difesa.",
-        "role": "Esempio di carta storicamente generica ma attualmente Forbidden; esclusa dalle proposte di deckbuilding."
-      },
-      {
-        "name": "Baronne de Fleur",
-        "category": "synchro",
-        "type": "Monster · Synchro · Effect",
-        "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
-        "effectSummary": "Synchro con negazione e interazioni multiple.",
-        "role": "Esempio di staple Synchro storica non legale nel formato attuale."
-      },
-      {
-        "name": "Borreload Savage Dragon",
-        "category": "synchro",
-        "type": "Monster · Synchro · Effect",
-        "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
-        "effectSummary": "Synchro che può equipaggiare un Link dal Cimitero e ottenere una negazione.",
-        "role": "Esempio di staple Synchro storica non legale nel formato attuale."
-      },
-      {
-        "name": "Triple Tactics Talent",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
-        "effectSummary": "Magia che offre scelta tra pesca, controllo mano o rimozione, se l'avversario ha attivato un effetto mostro durante la Main Phase.",
-        "role": "Esempio di staple generica storica ora Forbidden; non proporla per deck attuali."
-      },
-      {
-        "name": "Called by the Grave",
-        "category": "spells",
+        "name": "Book of Eclipse",
+        "category": "board-breakers",
         "type": "Spell · Quick-Play",
         "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
-        "effectSummary": "Bandisce un mostro dal Cimitero e nega gli effetti dei mostri con lo stesso nome fino alla fine del turno.",
-        "role": "Esempio di staple difensiva storica ora Forbidden."
-      },
-      {
-        "name": "Pot of Prosperity",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Bandisce carte coperte dall'Extra Deck per scavare nel Deck e aggiungere una carta alla mano, con restrizioni alla pesca per il resto del turno.",
-        "role": "Selezione della carta necessaria; il costo e la riduzione del potenziale Extra Deck sono trade-off rilevanti."
-      },
-      {
-        "name": "Harpie's Feather Duster",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Distrugge tutte le Magie e Trappole controllate dall'avversario.",
-        "role": "Board breaker contro strategie che investono nel retrocampo."
-      },
-      {
-        "name": "Lightning Storm",
-        "category": "board-breakers",
-        "type": "Spell · Normal",
-        "tags": [
           "Generic",
           "Staple"
         ],
         "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Se non si controllano carte scoperte, permette di scegliere tra distruggere tutti i mostri in Posizione di Attacco o tutte le Magie/Trappole avversarie.",
-        "role": "Board breaker flessibile; la condizione di attivazione limita il momento in cui è utilizzabile."
-      },
-      {
-        "name": "Evenly Matched",
-        "category": "board-breakers",
-        "type": "Trap · Normal",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Alla fine della Battle Phase, se l'avversario controlla più carte, lo costringe a bandire coperte carte fino ad averne lo stesso numero.",
-        "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano."
+        "effectSummary": "Cambia tutti i mostri scoperti sul Terreno in Posizione di Difesa coperta; durante la End Phase i mostri avversari ancora coperti vengono scoperti e il loro controllore pesca.",
+        "role": "Interrompe temporaneamente board di mostri; il drawback di pescata va considerato."
       },
       {
         "name": "Dark Ruler No More",
@@ -379,6 +85,18 @@
         "role": "Risposta a board basate su mostri con effetti; non risolve da sola il problema di Magie/Trappole."
       },
       {
+        "name": "Evenly Matched",
+        "category": "board-breakers",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Alla fine della Battle Phase, se l'avversario controlla più carte, lo costringe a bandire coperte carte fino ad averne lo stesso numero.",
+        "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano."
+      },
+      {
         "name": "Forbidden Droplet",
         "category": "board-breakers",
         "type": "Spell · Quick-Play",
@@ -391,124 +109,16 @@
         "role": "Interazione e board breaker; la scelta dei costi influenza le risposte possibili dell'avversario."
       },
       {
-        "name": "Cosmic Cyclone",
-        "category": "spells",
-        "type": "Spell · Quick-Play",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Paga 1000 LP per bandire una Magia/Trappola sul Terreno.",
-        "role": "Rimozione di backrow senza distruggere; utile contro carte che traggono vantaggio dalla distruzione."
-      },
-      {
-        "name": "Book of Eclipse",
+        "name": "Lightning Storm",
         "category": "board-breakers",
-        "type": "Spell · Quick-Play",
+        "type": "Spell · Normal",
         "tags": [
           "Generic",
           "Staple"
         ],
         "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Cambia tutti i mostri scoperti sul Terreno in Posizione di Difesa coperta; durante la End Phase i mostri avversari ancora coperti vengono scoperti e il loro controllore pesca.",
-        "role": "Interrompe temporaneamente board di mostri; il drawback di pescata va considerato."
-      },
-      {
-        "name": "Solemn Judgment",
-        "category": "traps",
-        "type": "Trap · Counter",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Paga metà dei LP per negare l'attivazione di una Magia/Trappola o una Summon che include una procedura di Summon.",
-        "role": "Protezione del proprio campo e negazione di attivazioni o Summon nei casi previsti."
-      },
-      {
-        "name": "Skill Drain",
-        "category": "traps",
-        "type": "Trap · Continuous",
-        "tags": [
-          "Generic",
-          "Archetype-dependent"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Paga 1000 LP per negare gli effetti dei mostri scoperti sul Terreno.",
-        "role": "Carta di controllo potente ma simmetrica; va valutata rispetto al proprio deck."
-      },
-      {
-        "name": "Monster Reborn",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Evoca Specialmente un mostro da uno dei Cimiteri.",
-        "role": "Recupero generico, estensione o interazione; resta soggetta alle condizioni di evocazione del mostro."
-      },
-      {
-        "name": "Foolish Burial",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic",
-          "Staple"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Manda un mostro dal Deck al Cimitero.",
-        "role": "Setup del Cimitero e accesso a effetti che si attivano o funzionano da lì."
-      },
-      {
-        "name": "Reinforcement of the Army",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Archetype-dependent"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Aggiunge dal Deck alla mano un Guerriero di Livello 4 o inferiore.",
-        "role": "Ricerca generica solo per strategie con target Guerriero compatibili."
-      },
-      {
-        "name": "One for One",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Archetype-dependent"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Scarta un mostro per Evocare Specialmente dal Deck un mostro di Livello 1.",
-        "role": "Starter/extender per strategie con target di Livello 1."
-      },
-      {
-        "name": "Terraforming",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Archetype-dependent"
-        ],
-        "status": "Limited · massimo 1 copia totale",
-        "effectSummary": "Aggiunge una Magia Terreno dal Deck alla mano.",
-        "role": "Accesso a Field Spell chiave; la qualità dipende dal motore."
-      },
-      {
-        "name": "Typhoon",
-        "category": "spells",
-        "type": "Spell · Quick-Play",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
-        "effectSummary": "Può essere attivata dalla mano se l'avversario controlla almeno 2 Magie/Trappole; distrugge una Magia/Trappola scoperta.",
-        "role": "Interazione rapida contro retrocampo, spesso considerata per il Side Deck.",
-        "metaEvidence": "Il report TCG del 10/11/2026 la indica come carta più giocata nel Side Deck del campione (57%).",
-        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
-        "sourceDate": "2026-11-10"
+        "effectSummary": "Se non si controllano carte scoperte, permette di scegliere tra distruggere tutti i mostri in Posizione di Attacco o tutte le Magie/Trappole avversarie.",
+        "role": "Board breaker flessibile; la condizione di attivazione limita il momento in cui è utilizzabile."
       },
       {
         "name": "Elder Entity N'tss",
@@ -547,16 +157,178 @@
         "role": "Opzione Fusion situazionale quando i materiali sono compatibili."
       },
       {
-        "name": "Chaos Angel",
-        "category": "synchro",
-        "type": "Monster · Synchro · Effect",
+        "name": "Dinowrestler Pankratops",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può Evocarsi Specialmente dalla mano se l'avversario controlla più mostri; può Tributarne uno per distruggere una carta controllata dall'avversario.",
+        "role": "Extender going second e rimozione rapida; il Tributo è costo e la carta non nega l'effetto della carta distrutta."
+      },
+      {
+        "name": "Jester Confit",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
         "tags": [
           "Generic",
           "Archetype-dependent"
         ],
-        "status": "Generic · requisiti di Synchro specifici",
-        "effectSummary": "Synchro Livello 10 che richiede almeno un Tuner e un non-Tuner; può usare mostri LUCE/OSCURITÀ per ottenere effetti aggiuntivi.",
-        "role": "Boss generico per strategie che possono raggiungere Livello 10 con materiali corretti; non è uno staple universale."
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può Evocarsi Specialmente dalla mano se non si controllano mostri; può tornare in mano.",
+        "role": "Extender gratuito di Livello 1 per linee che sfruttano corpi aggiuntivi o mostri di Livello 1."
+      },
+      {
+        "name": "Parallel eXceed",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può Evocarsi Specialmente dalla mano quando si effettua una Link Summon e può evocare un'altra copia dal Deck.",
+        "role": "Extender per strategie Link; richiede una Link Summon e disponibilità di copie nel Deck."
+      },
+      {
+        "name": "Psychic Wheeleder",
+        "category": "generic-monsters",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può Evocarsi Specialmente dalla mano se si controlla un mostro di Livello 3; offre inoltre un effetto di distruzione in condizioni specifiche.",
+        "role": "Extender per strategie Livello 3 e linee Synchro."
+      },
+      {
+        "name": "Ash Blossom & Joyous Spring",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Scartandola, può negare l'attivazione di un effetto che include aggiungere dal Deck alla mano, Evocare Specialmente dal Deck o mandare dal Deck al Cimitero.",
+        "role": "Interazione versatile contro ricerca, estensione e setup dal Deck. Verificare che l'effetto attivato includa almeno una delle azioni indicate nel testo.",
+        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "D.D. Crow",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Scartandola, bandisce una carta dal Cimitero avversario.",
+        "role": "Interazione rapida contro bersagli e risorse nel Cimitero; non nega l'effetto che ha eventualmente selezionato quella carta."
+      },
+      {
+        "name": "Droll & Lock Bird",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Dopo che l'avversario aggiunge una o più carte dal Deck alla mano fuori dalla Draw Phase, impedisce ulteriori aggiunte dal Deck alla mano per il resto del turno.",
+        "role": "Interrompe sequenze di ricerca e motori che aggiungono ripetutamente carte.",
+        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026. Attualmente Limited nella lista del 19/10/2026.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Effect Veiler",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Durante la Main Phase avversaria, può bersagliare un mostro Effect scoperto controllato dall'avversario e negarne gli effetti fino alla fine del turno.",
+        "role": "Negazione mirata di mostri; richiede una finestra di attivazione compatibile e non è utilizzabile in ogni fase.",
+        "metaEvidence": "Staple generica storica; non assegnata una percentuale nel campione disponibile.",
+        "source": "https://www.yugioh-card.com/en/play/fast-effect-timing/"
+      },
+      {
+        "name": "Ghost Belle & Haunted Mansion",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Negazione da mano contro effetti che includono recuperare dal Cimitero, bandire dal Cimitero o Evocare Specialmente dal Cimitero.",
+        "role": "Interazione mirata contro risorse e linee basate sul Cimitero."
+      },
+      {
+        "name": "Ghost Ogre & Snow Rabbit",
+        "category": "hand-traps",
+        "type": "Monster · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può scartarsi per distruggere una carta sul Terreno che attiva il proprio effetto, senza negarlo.",
+        "role": "Rimuove carte-chiave che attivano effetti sul Terreno; non è una negazione e non ferma effetti che non richiedono la carta sul Terreno.",
+        "metaEvidence": "Tra le hand trap più diffuse nel campione TCG del 10/11/2026.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Mulcharmy Fuwalos",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Hand Trap che genera vantaggio quando l'avversario effettua determinate Special Summon dal Deck o Extra Deck.",
+        "role": "Interazione preventiva contro strategie che sviluppano molte evocazioni. Va valutata in base al matchup e alla costruzione del deck.",
+        "metaEvidence": "Citata tra le hand trap più diffuse nel campione TCG del 10/11/2026; il report la include tra le quattro più giocate.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Nibiru, the Primal Being",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Dopo che l'avversario ha Evocato Normalmente o Specialmente almeno 5 mostri durante il turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.",
+        "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive."
+      },
+      {
+        "name": "Accesscode Talker",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Generic · dipende dalla disponibilità di materiali Link",
+        "effectSummary": "Link-4 che ottiene ATK in base ai Link usati e può bandire mostri Link dal Terreno o Cimitero per distruggere carte avversarie.",
+        "role": "Chiusura della partita e rimozione multipla; l'uso dei diversi Attributi Link limita le attivazioni."
       },
       {
         "name": "I:P Masquerena",
@@ -569,6 +341,342 @@
         "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
         "effectSummary": "Durante la Main Phase avversaria, può effettuare una Link Summon usando i propri materiali; il Link Summoned ottiene protezione dalla distruzione tramite effetti.",
         "role": "Trasforma risorse lasciate sul campo in interazione durante il turno avversario."
+      },
+      {
+        "name": "Knightmare Phoenix",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Link-2 che scarta una carta per bersagliare e distruggere una Magia/Trappola; se co-linkata, pesca dopo la risoluzione.",
+        "role": "Rimozione generica di backrow in Extra Deck."
+      },
+      {
+        "name": "Knightmare Unicorn",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Scarta una carta per mischiare nel Deck una carta sul Terreno, con vantaggio aggiuntivo se co-linkata.",
+        "role": "Rimozione non distruttiva generica; richiede materiali Link adeguati."
+      },
+      {
+        "name": "S:P Little Knight",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Link generico che può bandire temporaneamente carte in seguito a evocazione Link o all'attivazione di un effetto avversario, rispettando le condizioni del testo.",
+        "role": "Rimozione temporanea e interazione dall'Extra Deck, con requisiti di materiali da rispettare.",
+        "metaEvidence": "Carta Extra Deck più condivisa nel campione TCG del 10/11/2026, riportata nel 60% delle liste analizzate.",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Underworld Goddess of the Closed World",
+        "category": "link",
+        "type": "Monster · Link · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Generic · requisiti specifici",
+        "effectSummary": "Link-5 che può usare un mostro avversario come materiale per la propria Link Summon, rispettando le condizioni riportate nel testo.",
+        "role": "Risposta a mostri difficili da rimuovere; richiede quattro o più materiali e un mostro avversario utilizzabile."
+      },
+      {
+        "name": "Diviner of the Herald",
+        "category": "ritual",
+        "type": "Monster · Fairy · Tuner · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Quando Evocato Normalmente o Specialmente, può mandare dal Deck o Extra Deck al Cimitero un mostro Fairy; il Livello può aumentare.",
+        "role": "Starter e setup per motori Fairy/Ritual e linee Synchro che sfruttano il Livello."
+      },
+      {
+        "name": "Pre-Preparation of Rites",
+        "category": "ritual",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Aggiunge dal Deck alla mano una Magia Ritual e un mostro Ritual il cui nome è specificamente menzionato in quella Magia.",
+        "role": "Accessorio di consistenza per motori Ritual con corrispondenza esplicita tra carta Ritual e Magia Ritual."
+      },
+      {
+        "name": "Preparation of Rites",
+        "category": "ritual",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Aggiunge dal Deck alla mano un mostro Ritual di Livello 7 o inferiore.",
+        "role": "Ricerca generica per strategie Ritual che utilizzano mostri Ritual entro il requisito di Livello."
+      },
+      {
+        "name": "Called by the Grave",
+        "category": "spells",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Bandisce un mostro dal Cimitero e nega gli effetti dei mostri con lo stesso nome fino alla fine del turno.",
+        "role": "Esempio di staple difensiva storica ora Forbidden."
+      },
+      {
+        "name": "Cosmic Cyclone",
+        "category": "spells",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Paga 1000 LP per bandire una Magia/Trappola sul Terreno.",
+        "role": "Rimozione di backrow senza distruggere; utile contro carte che traggono vantaggio dalla distruzione."
+      },
+      {
+        "name": "Foolish Burial",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Manda un mostro dal Deck al Cimitero.",
+        "role": "Setup del Cimitero e accesso a effetti che si attivano o funzionano da lì."
+      },
+      {
+        "name": "Harpie's Feather Duster",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Distrugge tutte le Magie e Trappole controllate dall'avversario.",
+        "role": "Board breaker contro strategie che investono nel retrocampo."
+      },
+      {
+        "name": "Monster Reborn",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Evoca Specialmente un mostro da uno dei Cimiteri.",
+        "role": "Recupero generico, estensione o interazione; resta soggetta alle condizioni di evocazione del mostro."
+      },
+      {
+        "name": "One for One",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Scarta un mostro per Evocare Specialmente dal Deck un mostro di Livello 1.",
+        "role": "Starter/extender per strategie con target di Livello 1."
+      },
+      {
+        "name": "Pot of Prosperity",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Bandisce carte coperte dall'Extra Deck per scavare nel Deck e aggiungere una carta alla mano, con restrizioni alla pesca per il resto del turno.",
+        "role": "Selezione della carta necessaria; il costo e la riduzione del potenziale Extra Deck sono trade-off rilevanti."
+      },
+      {
+        "name": "Reinforcement of the Army",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Aggiunge dal Deck alla mano un Guerriero di Livello 4 o inferiore.",
+        "role": "Ricerca generica solo per strategie con target Guerriero compatibili."
+      },
+      {
+        "name": "Terraforming",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Aggiunge una Magia Terreno dal Deck alla mano.",
+        "role": "Accesso a Field Spell chiave; la qualità dipende dal motore."
+      },
+      {
+        "name": "Triple Tactics Talent",
+        "category": "spells",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Magia che offre scelta tra pesca, controllo mano o rimozione, se l'avversario ha attivato un effetto mostro durante la Main Phase.",
+        "role": "Esempio di staple generica storica ora Forbidden; non proporla per deck attuali."
+      },
+      {
+        "name": "Typhoon",
+        "category": "spells",
+        "type": "Spell · Quick-Play",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Può essere attivata dalla mano se l'avversario controlla almeno 2 Magie/Trappole; distrugge una Magia/Trappola scoperta.",
+        "role": "Interazione rapida contro retrocampo, spesso considerata per il Side Deck.",
+        "metaEvidence": "Il report TCG del 10/11/2026 la indica come carta più giocata nel Side Deck del campione (57%).",
+        "source": "https://magosdelnexo.com/en/blog/post/staples-formato-avanzado-yugioh/",
+        "sourceDate": "2026-11-10"
+      },
+      {
+        "name": "Baronne de Fleur",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Synchro con negazione e interazioni multiple.",
+        "role": "Esempio di staple Synchro storica non legale nel formato attuale."
+      },
+      {
+        "name": "Borreload Savage Dragon",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Synchro che può equipaggiare un Link dal Cimitero e ottenere una negazione.",
+        "role": "Esempio di staple Synchro storica non legale nel formato attuale."
+      },
+      {
+        "name": "Chaos Angel",
+        "category": "synchro",
+        "type": "Monster · Synchro · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Generic · requisiti di Synchro specifici",
+        "effectSummary": "Synchro Livello 10 che richiede almeno un Tuner e un non-Tuner; può usare mostri LUCE/OSCURITÀ per ottenere effetti aggiuntivi.",
+        "role": "Boss generico per strategie che possono raggiungere Livello 10 con materiali corretti; non è uno staple universale."
+      },
+      {
+        "name": "Infinite Impermanence",
+        "category": "traps",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Bersaglia un mostro scoperto avversario e nega i suoi effetti fino alla fine del turno; se Set, può essere attivata dalla mano quando non si controllano carte.",
+        "role": "Interazione flessibile da mano o retrocampo; la colonna può avere rilevanza per il suo effetto aggiuntivo.",
+        "metaEvidence": "Staple generica di interazione; nessuna quota di utilizzo attribuita nel campione consultato."
+      },
+      {
+        "name": "Skill Drain",
+        "category": "traps",
+        "type": "Trap · Continuous",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Paga 1000 LP per negare gli effetti dei mostri scoperti sul Terreno.",
+        "role": "Carta di controllo potente ma simmetrica; va valutata rispetto al proprio deck."
+      },
+      {
+        "name": "Solemn Judgment",
+        "category": "traps",
+        "type": "Trap · Counter",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Limited · massimo 1 copia totale",
+        "effectSummary": "Paga metà dei LP per negare l'attivazione di una Magia/Trappola o una Summon che include una procedura di Summon.",
+        "role": "Protezione del proprio campo e negazione di attivazioni o Summon nei casi previsti."
+      },
+      {
+        "name": "Abyss Dweller",
+        "category": "xyz",
+        "type": "Monster · Xyz · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Xyz Rango 4 che può staccare un materiale per impedire l'attivazione degli effetti nel Cimitero avversario durante il turno.",
+        "role": "Esempio didattico di staple storica non più legale: non inserirla in deck TCG Advanced."
+      },
+      {
+        "name": "Divine Arsenal AA-ZEUS - Sky Thunder",
+        "category": "xyz",
+        "type": "Monster · Xyz · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Xyz Rank 12 che può essere Evocato usando un mostro Xyz come materiale dopo una battaglia; può mandare al Cimitero le altre carte sul Terreno.",
+        "role": "Board reset generico per strategie che riescono a condurre un attacco con un Xyz."
+      },
+      {
+        "name": "Number 41: Bagooska the Terribly Tired Tapir",
+        "category": "xyz",
+        "type": "Monster · Xyz · Effect",
+        "tags": [
+          "Generic"
+        ],
+        "status": "Forbidden · non utilizzabile nel TCG Advanced dal 19/10/2026",
+        "effectSummary": "Xyz Rango 4 con effetti di controllo in posizione di Difesa.",
+        "role": "Esempio di carta storicamente generica ma attualmente Forbidden; esclusa dalle proposte di deckbuilding."
+      },
+      {
+        "name": "Super Starslayer TY-PHON - Sky Crisis",
+        "category": "xyz",
+        "type": "Monster · Xyz · Effect",
+        "tags": [
+          "Generic",
+          "Staple"
+        ],
+        "status": "Legal · Unlimited (verifica banlist 19/10/2026)",
+        "effectSummary": "Xyz Rank 12 con procedura alternativa dopo che l'avversario ha Evocato Specialmente 2 o più mostri dall'Extra Deck; offre un'interazione di rimozione.",
+        "role": "Opzione di recupero contro board sviluppate dall'Extra Deck; la procedura alternativa e le restrizioni vanno rispettate."
       }
     ],
     "sources": [
