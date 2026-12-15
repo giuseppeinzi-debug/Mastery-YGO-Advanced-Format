@@ -74,3 +74,24 @@
 .interaction-link>p{margin:8px 0 0!important;padding-top:9px;border-top:1px solid #2b3a53;color:#b9c7da;font-size:12px;line-height:1.5}
 @media(max-width:900px){.interaction-flow{grid-template-columns:1fr}}
 @media(max-width:620px){.interaction-section{padding:13px;margin:20px -2px 26px}.interaction-section-heading h3{font-size:18px}.interaction-link{padding:11px}.interaction-cards{gap:6px}.interaction-card{flex-basis:76px}.interaction-card img,.interaction-card-fallback{width:64px;height:94px}.interaction-arrow{flex-basis:52px}.interaction-arrow i{font-size:24px}.interaction-arrow small{font-size:8px}.interaction-card b{font-size:9px}}
+
+/* Global knowledge base */
+.knowledge-link{font-size:12px}
+.knowledge-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 10px}
+.knowledge-date{font-size:11px;color:var(--muted)}
+.knowledge-status{display:inline-block;margin:4px 0 12px;padding:8px 11px;background:#172238;border:1px solid var(--line);border-radius:9px;color:#c5d2e5;font-size:12px}
+.knowledge-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:14px 0 24px}
+.knowledge-card{padding:16px;background:linear-gradient(145deg,#172238,#111a2b);border:1px solid var(--line);border-radius:13px;min-width:0}
+.knowledge-card h3{margin:0 0 7px;font-size:16px;color:var(--text)}
+.knowledge-card p{margin:0 0 9px;color:var(--muted);font-size:13px}
+.knowledge-card .pill{margin-bottom:8px}
+.limit-value{display:block;color:var(--gold);font-size:18px;margin:3px 0 8px}
+.ruling-template{padding-left:22px;color:var(--muted);display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 22px;margin:15px 0 26px}
+.ruling-template li{padding:5px 0;font-size:13px}
+.source-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:9px;margin:14px 0}
+.source-link{display:flex;flex-direction:column;gap:4px;padding:12px;background:#121d30;border:1px solid var(--line);border-radius:10px;color:var(--blue);text-decoration:none;font-size:13px}
+.source-link:hover{border-color:#7188a8}
+.source-link span{color:var(--muted);font-size:11px}
+.knowledge-foot{margin-top:22px;font-size:11px}
+@media(max-width:760px){.knowledge-grid{grid-template-columns:1fr 1fr;gap:8px}.knowledge-card{padding:12px}.knowledge-card h3{font-size:14px}.knowledge-card p{font-size:12px}}
+@media(max-width:420px){.knowledge-grid{grid-template-columns:1fr}}
