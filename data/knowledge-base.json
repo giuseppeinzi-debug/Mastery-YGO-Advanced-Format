@@ -138,21 +138,6 @@
         "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
-        "name": "Lava Golem",
-        "category": "board-breakers",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
-        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
-        "metaEvidence": "Side Deck option ricorrente nelle liste Angelechy Elfnote recenti.",
-        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
-        "sourceDate": "2026-12-12",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
         "name": "Lightning Storm",
         "category": "board-breakers",
         "type": "Spell · Normal",
@@ -280,21 +265,6 @@
         "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
-        "name": "Artifact Lancea",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Può essere offerta come Tributo dalla mano o dal Terreno per impedire a entrambi i giocatori di bandire carte per il resto del turno.",
-        "role": "Interazione mirata contro strategie che richiedono banish; spesso considerata per il Side Deck.",
-        "metaEvidence": "Presente nel Side Deck di liste Angelechy TCG recenti.",
-        "source": "https://www.kotacards.com/deck.php?id=473",
-        "sourceDate": "2026-12-15",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
         "name": "Ash Blossom & Joyous Spring",
         "category": "hand-traps",
         "type": "Monster · Tuner · Effect",
@@ -408,21 +378,6 @@
         "effectSummary": "Hand Trap della serie Mulcharmy che limita il vantaggio generato da determinate Special Summon dell'avversario dalla mano o dal Deck, secondo il testo specifico.",
         "role": "Scelta di Side o Main in base al matchup; verificare con precisione le zone e le condizioni del testo.",
         "metaEvidence": "Compare nel Side Deck di liste Angelechy Toon e Angelechy/Elfnote recenti; la frequenza varia per matchup.",
-        "source": "https://reprintradar.com/meta/angelechy-toon/",
-        "sourceDate": "2026-12-14",
-        "status": "Legal · Unlimited (lista 19/10/2026)"
-      },
-      {
-        "name": "Mulcharmy Purulia",
-        "category": "hand-traps",
-        "type": "Monster · Effect",
-        "tags": [
-          "Generic",
-          "Meta Relevant"
-        ],
-        "effectSummary": "Hand Trap che genera pescate quando l'avversario Evoca Normalmente o Specialmente mostri dalla mano, nel rispetto delle condizioni e restrizioni del testo.",
-        "role": "Interazione di vantaggio contro strategie che sviluppano mostri dalla mano; valutare il matchup e il limite di copie.",
-        "metaEvidence": "Side Deck tech presente nelle liste Angelechy Toon recenti.",
         "source": "https://reprintradar.com/meta/angelechy-toon/",
         "sourceDate": "2026-12-14",
         "status": "Legal · Unlimited (lista 19/10/2026)"
