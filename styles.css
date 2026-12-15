@@ -95,3 +95,15 @@
 .knowledge-foot{margin-top:22px;font-size:11px}
 @media(max-width:760px){.knowledge-grid{grid-template-columns:1fr 1fr;gap:8px}.knowledge-card{padding:12px}.knowledge-card h3{font-size:14px}.knowledge-card p{font-size:12px}}
 @media(max-width:420px){.knowledge-grid{grid-template-columns:1fr}}
+
+/* Collapsible knowledge base menu */
+.knowledge-menu{margin:0 0 8px}
+.knowledge-menu-toggle{display:flex;align-items:center;justify-content:space-between;width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:#121d30;color:#d9e3f2;font:800 10px/1.2 inherit;letter-spacing:1.5px;text-align:left;cursor:pointer}
+.knowledge-menu-toggle>span{display:flex;align-items:center;gap:9px}
+.knowledge-menu-toggle .deck-dot{display:inline-block}
+.menu-chevron{font-size:14px;color:var(--gold);letter-spacing:0}
+.knowledge-menu-toggle:hover{border-color:#657894;background:#17243a}
+.knowledge-menu-items{padding:6px 0 0 10px}
+.knowledge-menu-items[hidden]{display:none}
+.knowledge-menu-items .deck-link{margin:2px 0}
+.knowledge-menu-items .knowledge-link.active{background:#26334a;color:var(--gold);border-left:2px solid var(--gold)}
