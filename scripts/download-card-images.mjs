@@ -4,7 +4,8 @@ import path from 'node:path';
 const data = JSON.parse(await fs.readFile('data/decks.json', 'utf8'));
 const deck = data.decks.find(d => d.id === 'arc-v-pendulum');
 const knowledge = JSON.parse(await fs.readFile('data/knowledge-base.json', 'utf8'));
-const names = [...new Set([...deck.decklist.main, ...deck.decklist.extra].map(x => x[0]).concat(knowledge.metaStaples.entries.map(x => x.name)))];
+const requiredNames = new Set([...deck.decklist.main, ...deck.decklist.extra].map(x => x[0]));
+const names = [...new Set([...requiredNames, ...knowledge.metaStaples.entries.map(x => x.name)])];
 const outDir = 'assets/cards';
 await fs.mkdir(outDir, { recursive: true });
 const mapping = {};
@@ -22,10 +23,16 @@ for (const name of names) {
       if (!card?.card_images?.[0]?.image_url_small) throw new Error('Immagine non trovata');
       break;
     } catch (error) {
-      if (attempt === 3) throw new Error('Impossibile recuperare ' + name + ': ' + error.message);
+      if (attempt === 3) {
+        if (requiredNames.has(name)) throw new Error('Impossibile recuperare ' + name + ': ' + error.message);
+        console.warn('Miniatura opzionale non disponibile:', name, error.message);
+        card = null;
+        break;
+      }
       await sleep(1000 * attempt);
     }
   }
+  if (!card) continue;
   const image = await fetch(card.card_images[0].image_url_small);
   if (!image.ok) throw new Error('Download immagine fallito: ' + name);
   const buffer = Buffer.from(await image.arrayBuffer());
