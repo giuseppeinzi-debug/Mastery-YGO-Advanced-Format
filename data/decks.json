@@ -13,22 +13,217 @@
       "extraCount": 15,
       "decklist": {
         "main": [
-          ["Droll & Lock Bird",2],["Performapal Pendulum Sorcerer",1],["Performapal Skullcrobat Joker",3],["Performapal Monkeyboard",3],["Odd-Eyes Persona Dragon",1],["Odd-Eyes Mirage Dragon",1],["Astrograph Sorcerer",1],["Ash Blossom & Joyous Spring",1],["Performapal Odd-Eyes Dissolver",1],["Performapal Odd-Eyes Synchron",1],["Odd-Eyes Arc Pendulum Dragon",3],["Odd-Eyes Revolution Dragon",3],["Performapal Odd-Eyes Butler",1],["Performapal Odd-Eyes Valet",1],["Performapal Gentrude",1],["Performapal Ladyange",1],["Performapal Odd-Eyes Seer",3],["Mulcharmy Purulia",1],["Sky Iris",3],["Called by the Grave",1],["Primite Lordly Lode",3],["Primite Roar",2],["Primite Drillbeam",2]
+          [
+            "Droll & Lock Bird",
+            2
+          ],
+          [
+            "Performapal Pendulum Sorcerer",
+            1
+          ],
+          [
+            "Performapal Skullcrobat Joker",
+            3
+          ],
+          [
+            "Performapal Monkeyboard",
+            3
+          ],
+          [
+            "Odd-Eyes Persona Dragon",
+            1
+          ],
+          [
+            "Odd-Eyes Mirage Dragon",
+            1
+          ],
+          [
+            "Astrograph Sorcerer",
+            1
+          ],
+          [
+            "Ash Blossom & Joyous Spring",
+            1
+          ],
+          [
+            "Performapal Odd-Eyes Dissolver",
+            1
+          ],
+          [
+            "Performapal Odd-Eyes Synchron",
+            1
+          ],
+          [
+            "Odd-Eyes Arc Pendulum Dragon",
+            3
+          ],
+          [
+            "Odd-Eyes Revolution Dragon",
+            3
+          ],
+          [
+            "Performapal Odd-Eyes Butler",
+            1
+          ],
+          [
+            "Performapal Odd-Eyes Valet",
+            1
+          ],
+          [
+            "Performapal Gentrude",
+            1
+          ],
+          [
+            "Performapal Ladyange",
+            1
+          ],
+          [
+            "Performapal Odd-Eyes Seer",
+            3
+          ],
+          [
+            "Mulcharmy Purulia",
+            1
+          ],
+          [
+            "Sky Iris",
+            3
+          ],
+          [
+            "Called by the Grave",
+            1
+          ],
+          [
+            "Primite Lordly Lode",
+            3
+          ],
+          [
+            "Primite Roar",
+            2
+          ],
+          [
+            "Primite Drillbeam",
+            2
+          ]
         ],
         "extra": [
-          ["Odd-Eyes Vortex Dragon",1],["Chaos Angel",1],["Odd-Eyes Solblaze Dragon",1],["Odd-Eyes Rebellion Dragon",1],["Odd-Eyes Absolute Dragon",1],["Odd-Eyes Raging Dragon",1],["Odd-Eyes Rebellion Dragon Overlord",1],["Raider's Knight",1],["Arc Rebellion Xyz Dragon",1],["I:P Masquerena",1],["Accesscode Talker",1],["Beyond the Pendulum",1],["Exceed the Pendulum",1],["S:P Little Knight",1],["Odd-Eyes Override Dragon",1]
+          [
+            "Odd-Eyes Vortex Dragon",
+            1
+          ],
+          [
+            "Chaos Angel",
+            1
+          ],
+          [
+            "Odd-Eyes Solblaze Dragon",
+            1
+          ],
+          [
+            "Odd-Eyes Rebellion Dragon",
+            1
+          ],
+          [
+            "Odd-Eyes Absolute Dragon",
+            1
+          ],
+          [
+            "Odd-Eyes Raging Dragon",
+            1
+          ],
+          [
+            "Odd-Eyes Rebellion Dragon Overlord",
+            1
+          ],
+          [
+            "Raider's Knight",
+            1
+          ],
+          [
+            "Arc Rebellion Xyz Dragon",
+            1
+          ],
+          [
+            "I:P Masquerena",
+            1
+          ],
+          [
+            "Accesscode Talker",
+            1
+          ],
+          [
+            "Beyond the Pendulum",
+            1
+          ],
+          [
+            "Exceed the Pendulum",
+            1
+          ],
+          [
+            "S:P Little Knight",
+            1
+          ],
+          [
+            "Odd-Eyes Override Dragon",
+            1
+          ]
         ]
       },
       "chapters": [
-        {"id":"anatomy","title":"Deck Anatomy","description":"Struttura, identità e lista completa","content":"<p>Deck di 40 carte Main Deck e 15 carte Extra Deck. La lista è conservata come riferimento di partenza: non viene modificata senza una decisione esplicita.</p><h3>Main Deck · 40 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr></table><p>La lista completa è conservata nel file dati del deck. Usa questa sezione come riferimento per verificare quantità e composizione.</p><h3>Extra Deck · 15 carte</h3><p>15 carte, una copia ciascuna: Odd-Eyes Vortex Dragon, Chaos Angel, Odd-Eyes Solblaze Dragon, Odd-Eyes Rebellion Dragon, Odd-Eyes Absolute Dragon, Odd-Eyes Raging Dragon, Odd-Eyes Rebellion Dragon Overlord, Raider's Knight, Arc Rebellion Xyz Dragon, I:P Masquerena, Accesscode Talker, Beyond the Pendulum, Exceed the Pendulum, S:P Little Knight, Odd-Eyes Override Dragon.</p>"},
-        {"id":"engines","title":"Engine & Sub-engine","description":"Core Performapal, Odd-Eyes e Primite","content":"<h3>Core e sottosistemi identificati</h3><ul><li>Performapal / Pendulum: Skullcrobat Joker, Monkeyboard, Pendulum Sorcerer, Gentrude, Ladyange.</li><li>Odd-Eyes: Arc Pendulum Dragon, Revolution Dragon, Seer, Synchron, Dissolver, Butler, Valet, Persona, Mirage.</li><li>Primite: Lordly Lode, Roar, Drillbeam.</li></ul><p class='note'>Questa classificazione descrive i gruppi di carte della lista, non certifica automaticamente ogni linea di combo.</p>"},
-        {"id":"support","title":"Support & Extender","description":"Starter, extender e accesso alle linee","content":"<p>Carte già studiate includono Skullcrobat Joker, Monkeyboard, Seer, Synchron, Dissolver, Gentrude, Valet, Butler, Pendulum Sorcerer e Astrograph Sorcerer.</p><p>Per ogni carta, il percorso di studio distingue effetto, condizioni, costo, restrizioni e ruolo nelle linee.</p>"},
-        {"id":"nonengine","title":"Non-engine & Interaction","description":"Hand trap, protezioni e interazione","content":"<h3>Carte identificate</h3><ul><li>Droll & Lock Bird ×2</li><li>Ash Blossom & Joyous Spring ×1</li><li>Mulcharmy Purulia ×1</li><li>Called by the Grave ×1</li><li>Primite Drillbeam ×2</li><li>Primite Roar ×2</li></ul><p>Le interazioni Main Deck sono state studiate nella Sessione 14.</p>"},
-        {"id":"extra","title":"Extra Deck Mastery","description":"15 carte dell'Extra Deck","content":"<p>Studio sistematico delle 15 carte Extra Deck completato nelle Sessioni 10–13 e 16, con successivi richiami mirati su Chaos Angel e Solblaze Dragon.</p><p class='note'>Non riaprire lo studio generale dell'Extra Deck salvo necessità specifica di una linea o correzione.</p>"},
-        {"id":"interactions","title":"Interactions","description":"Sinergie, timing e risposte","content":"<p>Sessione 14: analizzate interazioni tra Sky Iris, Arc Pendulum, Butler, Pendulum Sorcerer, Seer, Astrograph, Gentrude/Ladyange, Valet, Dissolver, Monkeyboard/Joker, Called by/Ash, Droll, Persona, Purulia, Mirage, Vortex, Absolute, I:P/S:P e carte Primite.</p><p class='note'>Le interazioni studiate non equivalgono a combo verificate dall'inizio alla fine nel simulatore.</p>"},
-        {"id":"endboards","title":"End Board Development","description":"Costruzione e analisi delle board","content":"<h3>End Board 01 · analisi completata</h3><ul><li>Odd-Eyes Vortex Dragon</li><li>I:P Masquerena</li></ul><p>Analizzati negate di Vortex, timing dell'effetto di I:P, conversione in S:P Little Knight e vulnerabilità in Battle Phase.</p><h3>End Board 02 · da sviluppare</h3><p>Non ancora definita né verificata. Chaos Angel è stato studiato come singola carta, ma non è stata validata una linea per costruire una board con esso.</p><p class='note'>La linea di accesso a End Board 01 resta teorica finché non viene eseguita integralmente in Dueling Nexus.</p>"},
-        {"id":"combos","title":"Combo Mastery","description":"Linee testate, risorse e recovery","content":"<p>Non registrare una linea come verificata finché non è stata eseguita integralmente in Dueling Nexus. Per ogni test annotare mano iniziale, sequenza, stato delle zone, carte in mano/GY/banish/Extra Deck face-up, restrizioni e board finale.</p>"},
-        {"id":"progress","title":"Progress & Session Log","description":"Diario, verifiche e prossimi obiettivi","content":"<h3>Completato</h3><ul><li>Sessione 01: Deck Anatomy.</li><li>Sessioni 02–05: Main Deck Mastery.</li><li>Sessioni 07–08: Primite engine e non-engine.</li><li>Sessione 14: Main Deck interactions.</li><li>Sessione 16: Extra Deck Mastery.</li><li>Sessione 17: End Board 01, analisi tattica.</li></ul><h3>Prossimo obiettivo</h3><p>Progettare End Board 02 partendo dalla lista reale, validando ogni passaggio prima di insegnare la linea.</p>"}
+        {
+          "id": "anatomy",
+          "title": "Deck Anatomy",
+          "description": "Struttura, identità e lista completa",
+          "content": "<p>Deck di 40 carte Main Deck e 15 carte Extra Deck. La lista è conservata come riferimento di partenza: non viene modificata senza una decisione esplicita.</p><h3>Main Deck · 40 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr></table><p>La lista completa è conservata nel file dati del deck. Usa questa sezione come riferimento per verificare quantità e composizione.</p><h3>Extra Deck · 15 carte</h3><p>15 carte, una copia ciascuna: Odd-Eyes Vortex Dragon, Chaos Angel, Odd-Eyes Solblaze Dragon, Odd-Eyes Rebellion Dragon, Odd-Eyes Absolute Dragon, Odd-Eyes Raging Dragon, Odd-Eyes Rebellion Dragon Overlord, Raider's Knight, Arc Rebellion Xyz Dragon, I:P Masquerena, Accesscode Talker, Beyond the Pendulum, Exceed the Pendulum, S:P Little Knight, Odd-Eyes Override Dragon.</p>"
+        },
+        {
+          "id": "engines",
+          "title": "Engine & Sub-engine",
+          "description": "Core Performapal, Odd-Eyes e Primite",
+          "content": "<h3>Core e sottosistemi identificati</h3><ul><li>Performapal / Pendulum: Skullcrobat Joker, Monkeyboard, Pendulum Sorcerer, Gentrude, Ladyange.</li><li>Odd-Eyes: Arc Pendulum Dragon, Revolution Dragon, Seer, Synchron, Dissolver, Butler, Valet, Persona, Mirage.</li><li>Primite: Lordly Lode, Roar, Drillbeam.</li></ul><p class='note'>Questa classificazione descrive i gruppi di carte della lista, non certifica automaticamente ogni linea di combo.</p>"
+        },
+        {
+          "id": "support",
+          "title": "Support & Extender",
+          "description": "Starter, extender e accesso alle linee",
+          "content": "<p>Carte già studiate includono Skullcrobat Joker, Monkeyboard, Seer, Synchron, Dissolver, Gentrude, Valet, Butler, Pendulum Sorcerer e Astrograph Sorcerer.</p><p>Per ogni carta, il percorso di studio distingue effetto, condizioni, costo, restrizioni e ruolo nelle linee.</p>"
+        },
+        {
+          "id": "nonengine",
+          "title": "Non-engine & Interaction",
+          "description": "Hand trap, protezioni e interazione",
+          "content": "<h3>Carte identificate</h3><ul><li>Droll & Lock Bird ×2</li><li>Ash Blossom & Joyous Spring ×1</li><li>Mulcharmy Purulia ×1</li><li>Called by the Grave ×1</li><li>Primite Drillbeam ×2</li><li>Primite Roar ×2</li></ul><p>Le interazioni Main Deck sono state studiate nella Sessione 14.</p>"
+        },
+        {
+          "id": "extra",
+          "title": "Extra Deck Mastery",
+          "description": "15 carte dell'Extra Deck",
+          "content": "<p>Studio sistematico delle 15 carte Extra Deck completato nelle Sessioni 10–13 e 16, con successivi richiami mirati su Chaos Angel e Solblaze Dragon.</p><p class='note'>Non riaprire lo studio generale dell'Extra Deck salvo necessità specifica di una linea o correzione.</p>"
+        },
+        {
+          "id": "interactions",
+          "title": "Interactions",
+          "description": "Sinergie, timing e risposte",
+          "content": "<p>Sessione 14: analizzate interazioni tra Sky Iris, Arc Pendulum, Butler, Pendulum Sorcerer, Seer, Astrograph, Gentrude/Ladyange, Valet, Dissolver, Monkeyboard/Joker, Called by/Ash, Droll, Persona, Purulia, Mirage, Vortex, Absolute, I:P/S:P e carte Primite.</p><p class='note'>Le interazioni studiate non equivalgono a combo verificate dall'inizio alla fine nel simulatore.</p>"
+        },
+        {
+          "id": "endboards",
+          "title": "End Board Development",
+          "description": "Costruzione e analisi delle board",
+          "content": "<h3>End Board 01 · analisi completata</h3><ul><li>Odd-Eyes Vortex Dragon</li><li>I:P Masquerena</li></ul><p>Analizzati negate di Vortex, timing dell'effetto di I:P, conversione in S:P Little Knight e vulnerabilità in Battle Phase.</p><h3>End Board 02 · da sviluppare</h3><p>Non ancora definita né verificata. Chaos Angel è stato studiato come singola carta, ma non è stata validata una linea per costruire una board con esso.</p><p class='note'>La linea di accesso a End Board 01 resta teorica finché non viene eseguita integralmente in Dueling Nexus.</p>"
+        },
+        {
+          "id": "combos",
+          "title": "Combo Mastery",
+          "description": "Linee testate, risorse e recovery",
+          "content": "<p>Non registrare una linea come verificata finché non è stata eseguita integralmente in Dueling Nexus. Per ogni test annotare mano iniziale, sequenza, stato delle zone, carte in mano/GY/banish/Extra Deck face-up, restrizioni e board finale.</p>"
+        },
+        {
+          "id": "progress",
+          "title": "Progress & Session Log",
+          "description": "Diario, verifiche e prossimi obiettivi",
+          "content": "<h3>Completato</h3><ul><li>Sessione 01: Deck Anatomy.</li><li>Sessioni 02–05: Main Deck Mastery.</li><li>Sessioni 07–08: Primite engine e non-engine.</li><li>Sessione 14: Main Deck interactions.</li><li>Sessione 16: Extra Deck Mastery.</li><li>Sessione 17: End Board 01, analisi tattica.</li></ul><h3>Prossimo obiettivo</h3><p>Progettare End Board 02 partendo dalla lista reale, validando ogni passaggio prima di insegnare la linea.</p><h3>Registro didattico delle sessioni</h3><p>È disponibile il registro delle sessioni documentate, con checkpoint, correzioni e distinzione tra studio, analisi teorica e verifica nel simulatore.</p><p><a href='study-notes/arc-v-pendulum-session-ledger.md' target='_blank' rel='noopener'>Apri il registro completo delle sessioni ARC-V Pendulum</a></p><p class='note'>Il registro raccoglie i dettagli effettivamente recuperabili; non è una trascrizione integrale delle conversazioni.</p>"
+        }
       ]
     },
     {
@@ -41,17 +236,65 @@
       "progress": 0,
       "mainCount": 0,
       "extraCount": 0,
-      "decklist": {"main":[],"extra":[]},
+      "decklist": {
+        "main": [],
+        "extra": []
+      },
       "chapters": [
-        {"id":"anatomy","title":"Deck Anatomy","description":"Lista esatta e identità del deck","content":"<p>Da compilare dopo aver acquisito la lista completa e verificata del deck.</p>"},
-        {"id":"engines","title":"Engine & Sub-engine","description":"Core e pacchetti","content":"<p>Da compilare.</p>"},
-        {"id":"support","title":"Support & Extender","description":"Starter, extender e support","content":"<p>Da compilare.</p>"},
-        {"id":"nonengine","title":"Non-engine","description":"Staple e hand trap","content":"<p>Da compilare.</p>"},
-        {"id":"extra","title":"Extra Deck Mastery","description":"Studio dell'Extra Deck","content":"<p>Da compilare.</p>"},
-        {"id":"interactions","title":"Interactions","description":"Interazioni tra carte","content":"<p>Da compilare.</p>"},
-        {"id":"endboards","title":"End Board Development","description":"Board e interazioni avversarie","content":"<p>Da compilare.</p>"},
-        {"id":"combos","title":"Combo Mastery","description":"Linee e test nel simulatore","content":"<p>Da compilare.</p>"},
-        {"id":"progress","title":"Progress & Session Log","description":"Diario e prossimi obiettivi","content":"<p>Da compilare.</p>"}
+        {
+          "id": "anatomy",
+          "title": "Deck Anatomy",
+          "description": "Lista esatta e identità del deck",
+          "content": "<p>Da compilare dopo aver acquisito la lista completa e verificata del deck.</p>"
+        },
+        {
+          "id": "engines",
+          "title": "Engine & Sub-engine",
+          "description": "Core e pacchetti",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "support",
+          "title": "Support & Extender",
+          "description": "Starter, extender e support",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "nonengine",
+          "title": "Non-engine",
+          "description": "Staple e hand trap",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "extra",
+          "title": "Extra Deck Mastery",
+          "description": "Studio dell'Extra Deck",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "interactions",
+          "title": "Interactions",
+          "description": "Interazioni tra carte",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "endboards",
+          "title": "End Board Development",
+          "description": "Board e interazioni avversarie",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "combos",
+          "title": "Combo Mastery",
+          "description": "Linee e test nel simulatore",
+          "content": "<p>Da compilare.</p>"
+        },
+        {
+          "id": "progress",
+          "title": "Progress & Session Log",
+          "description": "Diario e prossimi obiettivi",
+          "content": "<p>Da compilare.</p>"
+        }
       ]
     }
   ]
