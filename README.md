@@ -5,7 +5,7 @@ Web app statica e installabile (PWA) per organizzare lo studio di Yu-Gi-Oh! Adva
 ## Pubblicazione
 Il workflow GitHub Actions in `.github/workflows/pages.yml` pubblica il contenuto del repository su GitHub Pages a ogni push su `main`.
 
-Nel repository, aprire **Settings → Pages** e impostare **Build and deployment → Source: GitHub Actions**. Dopo il completamento del workflow, l'app sarà disponibile su:
+GitHub Pages è configurato per pubblicare tramite **GitHub Actions**. Dopo il completamento del workflow, l'app sarà disponibile su:
 
 https://giuseppeinzi-debug.github.io/Mastery-YGO-Advanced-Format/
 
