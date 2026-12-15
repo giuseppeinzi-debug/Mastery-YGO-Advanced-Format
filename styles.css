@@ -192,3 +192,25 @@
  .main-menu-content .decks-group{display:block}
  .main-menu-content .knowledge-menu{display:block}
 }
+
+
+/* ARC-V Pendulum deck cover */
+.deck-card{position:relative;isolation:isolate;overflow:hidden}
+.deck-card-content{position:relative;z-index:1;min-width:0}
+.deck-card-arcv{min-height:255px;display:flex;align-items:center;background-color:#111a2b;background-image:linear-gradient(90deg,#121d31 0%,rgba(18,29,49,.98) 34%,rgba(18,29,49,.78) 58%,rgba(18,29,49,.28) 100%),linear-gradient(0deg,#111a2b 0%,rgba(17,26,43,.08) 65%),var(--deck-cover-image);background-repeat:no-repeat;background-position:center,center,right center;background-size:cover,cover,auto 118%;border-color:#485c7b;box-shadow:0 12px 34px #0005,inset 0 0 0 1px #ffffff08}
+.deck-card-arcv:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 82% 45%,rgba(71,170,255,.16),transparent 48%),linear-gradient(135deg,rgba(219,177,99,.09),transparent 38%);mix-blend-mode:screen}
+.deck-card-arcv:after{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(0deg,rgba(7,13,25,.38),transparent 48%),linear-gradient(90deg,transparent 58%,rgba(7,13,25,.08))}
+.deck-card-arcv .deck-card-content{max-width:76%;padding:5px 0}
+.deck-card-arcv h3{font-size:clamp(20px,2.4vw,27px);text-shadow:0 2px 12px #07101f99}
+.deck-card-arcv p,.deck-card-arcv .muted{color:#c3d0e4;text-shadow:0 1px 8px #07101f}
+.deck-card-arcv .progress{background:#34445f}
+.deck-card-arcv .pill{background:#15243bd9;backdrop-filter:blur(8px)}
+@media(max-width:760px){
+ .deck-card-arcv{min-height:235px;background-position:center,center,right center;background-size:cover,cover,auto 112%}
+ .deck-card-arcv .deck-card-content{max-width:82%}
+}
+@media(max-width:420px){
+ .deck-card-arcv{min-height:225px;background-size:cover,cover,auto 105%}
+ .deck-card-arcv .deck-card-content{max-width:88%}
+ .deck-card-arcv p{font-size:12px}
+}
