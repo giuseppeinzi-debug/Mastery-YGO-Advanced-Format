@@ -9,6 +9,7 @@ const names = [...new Set([...requiredNames, ...knowledge.metaStaples.entries.ma
 const outDir = 'assets/cards';
 await fs.mkdir(outDir, { recursive: true });
 const mapping = {};
+const details = {};
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
 
 for (const name of names) {
@@ -39,6 +40,7 @@ for (const name of names) {
   const filename = card.id + '.jpg';
   await fs.writeFile(path.join(outDir, filename), buffer);
   mapping[name] = 'assets/cards/' + filename;
+  details[name] = { id: card.id, name: card.name, type: card.type, desc: card.desc, race: card.race, attribute: card.attribute, level: card.level, atk: card.atk, def: card.def, scale: card.scale, linkval: card.linkval };
   console.log('Scaricata miniatura:', name);
   await sleep(120);
 }
