@@ -3,7 +3,8 @@ import path from 'node:path';
 
 const data = JSON.parse(await fs.readFile('data/decks.json', 'utf8'));
 const deck = data.decks.find(d => d.id === 'arc-v-pendulum');
-const names = [...new Set([...deck.decklist.main, ...deck.decklist.extra].map(x => x[0]))];
+const knowledge = JSON.parse(await fs.readFile('data/knowledge-base.json', 'utf8'));
+const names = [...new Set([...deck.decklist.main, ...deck.decklist.extra].map(x => x[0]).concat(knowledge.metaStaples.entries.map(x => x.name)))];
 const outDir = 'assets/cards';
 await fs.mkdir(outDir, { recursive: true });
 const mapping = {};
