@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="Yu-Gi-Oh! Advanced Format — libreria di studio multi-deck.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>YGO Advanced Mastery</title>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="YGO Advanced Mastery home"><span class="brand-mark">Y</span><span>YGO <b>MASTERY</b></span></a>
+    <button id="installBtn" class="install-btn" hidden>Installa app</button>
+  </header>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="side-label">LIBRERIA</div>
+      <button class="nav-item active" data-view="overview"><span>⌂</span> Panoramica</button>
+      <div class="side-label decks-label">I TUOI DECK</div>
+      <div id="deckNav"></div>
+      <button class="add-deck" id="addDeck">＋ Nuovo deck</button>
+      <div class="sidebar-foot">ADVANCED FORMAT<br><span>STUDY • TEST • MASTER</span></div>
+    </aside>
+    <main id="main" class="main-content"><div class="loading">Caricamento libreria…</div></main>
+  </div>
+  <footer class="mobile-footer"><span>YGO ADVANCED MASTERY</span><span id="syncStatus">LIBRERIA</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
