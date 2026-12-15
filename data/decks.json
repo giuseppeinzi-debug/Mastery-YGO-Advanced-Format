@@ -4,7 +4,7 @@
     {
       "id": "arc-v-pendulum",
       "name": "ARC-V Pendulum",
-      "subtitle": "Deck personale da Legendary Decks ARC-V · percorso di studio Advanced Format",
+      "subtitle": "Deck personale · Versione 01 · Legendary Decks ARC-V · percorso di studio Advanced Format",
       "format": "ADVANCED",
       "status": "active",
       "statusLabel": "In studio · End Board Development",
@@ -174,7 +174,7 @@
           "id": "anatomy",
           "title": "Deck Anatomy",
           "description": "Struttura, identità e lista completa",
-          "content": "<p>Deck di 40 carte Main Deck e 15 carte Extra Deck. La lista è conservata come riferimento di partenza: non viene modificata senza una decisione esplicita.</p><h3>Main Deck · 40 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr></table><p>La lista completa è conservata nel file dati del deck. Usa questa sezione come riferimento per verificare quantità e composizione.</p><h3>Extra Deck · 15 carte</h3><p>15 carte, una copia ciascuna: Odd-Eyes Vortex Dragon, Chaos Angel, Odd-Eyes Solblaze Dragon, Odd-Eyes Rebellion Dragon, Odd-Eyes Absolute Dragon, Odd-Eyes Raging Dragon, Odd-Eyes Rebellion Dragon Overlord, Raider's Knight, Arc Rebellion Xyz Dragon, I:P Masquerena, Accesscode Talker, Beyond the Pendulum, Exceed the Pendulum, S:P Little Knight, Odd-Eyes Override Dragon.</p>"
+          "content": "<p>Questa è la Versione 01 (V01) del deck ARC-V Pendulum: una prima configurazione di riferimento, non una lista definitiva. Nel tempo verrà perfezionata attraverso test, analisi e aggiornamenti, con l'aggiunta o la sostituzione di carte per migliorarne consistenza, sinergie e prestazioni. Ogni evoluzione della lista sarà documentata come nuova versione. La V01 è composta da 40 carte Main Deck e 15 carte Extra Deck.</p><h3>Main Deck · 40 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr></table><p>La lista completa è conservata nel file dati del deck. Usa questa sezione come riferimento per verificare quantità e composizione.</p><h3>Extra Deck · 15 carte</h3><p>15 carte, una copia ciascuna: Odd-Eyes Vortex Dragon, Chaos Angel, Odd-Eyes Solblaze Dragon, Odd-Eyes Rebellion Dragon, Odd-Eyes Absolute Dragon, Odd-Eyes Raging Dragon, Odd-Eyes Rebellion Dragon Overlord, Raider's Knight, Arc Rebellion Xyz Dragon, I:P Masquerena, Accesscode Talker, Beyond the Pendulum, Exceed the Pendulum, S:P Little Knight, Odd-Eyes Override Dragon.</p>"
         },
         {
           "id": "engines",
