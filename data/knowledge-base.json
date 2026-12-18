@@ -982,11 +982,16 @@
         "label": "Reprint Radar · Toon",
         "url": "https://reprintradar.com/meta/toon/",
         "purpose": "22 top list Toon negli ultimi 90 giorni; staple, Main e Side."
+      },
+      {
+        "label": "Konami · Yu-Gi-Oh! Neuron Card Database",
+        "url": "https://www.db.yugioh-card.com/yugiohdb/",
+        "purpose": "Fonte primaria per testo ufficiale delle carte, tipologia e dati di stampa."
       }
     ],
     "snapshotDate": "2026-12-15",
     "snapshotNote": "Snapshot competitivo TCG (16/11–15/12/2026): 326 top-cut decklist da 55 eventi, 45 strategie in top cut. Top 10 per piazzamenti: Angelechy 62 (19%), Ars Magna Elfnote 59 (18,1%), Angelechy Toon 18 (5,5%), Toon 17 (5,2%), Toon Tri-Brigade 16 (4,9%), Ars Magna Artmage 15 (4,6%), Unchained 13 (4%), Ryzeal Toon 13 (4%), Radiant Typhoon 11 (3,4%), Ars Magna Chaos Ritual 10 (3,1%). I dati descrivono risultati e campioni specifici, non una percentuale universale di utilizzo di ogni staple. Fonti e finestre sono indicate nelle singole schede.",
-    "cardTextSource": "YGOPRODeck Card Database (testo e dati carta); la fonte ufficiale Konami resta il riferimento per regole, errata e ruling."
+    "cardTextSource": "Testo carta e dati tecnici: database ufficiale Yu-Gi-Oh! Neuron/Konami. YGOPRODeck è una fonte secondaria per dati supplementari e miniature; in caso di differenze prevalgono testo ufficiale, errata e ruling Konami."
   },
   "ruling": {
     "title": "RULING",
