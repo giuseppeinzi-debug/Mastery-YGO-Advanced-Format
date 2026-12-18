@@ -4,7 +4,7 @@
     {
       "id": "arc-v-pendulum",
       "name": "ARC-V Pendulum",
-      "subtitle": "Deck personale · Versione 01 · Legendary Decks ARC-V · percorso di studio Advanced Format",
+      "subtitle": "Deck personale · Versione 01 · Legendary Decks ARC-V",
       "format": "ADVANCED",
       "mainCount": 40,
       "extraCount": 15,
@@ -263,12 +263,6 @@
           "id": "endboards",
           "title": "End Board Development",
           "description": "Board e interazioni avversarie",
-          "content": "<p>Da compilare.</p>"
-        },
-        {
-          "id": "progress",
-          "title": "Progress & Session Log",
-          "description": "Diario e prossimi obiettivi",
           "content": "<p>Da compilare.</p>"
         }
       ]
