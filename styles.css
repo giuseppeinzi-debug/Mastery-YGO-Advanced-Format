@@ -714,3 +714,29 @@ body.duel-fullscreen-active{overflow:hidden}
 .duel-card-strategy{margin-top:10px;padding:12px;background:#111d2e;border-radius:9px}
 .duel-card-strategy h4{margin:0 0 7px;color:var(--gold);font-size:11px;text-transform:uppercase}
 .duel-card-detail{max-height:90dvh;overflow-y:auto;-webkit-overflow-scrolling:touch}
+
+/* Always show the complete opening hand: fixed 3-column x 2-row grid, no scrolling. */
+@media (orientation:landscape) and (max-height:700px){
+ .duel-fullscreen-mode{grid-template-rows:auto auto 190px minmax(0,1fr) auto!important;grid-template-areas:"toolbar field" "counters field" "hand field" "coach field" "selection field"!important}
+ .duel-fullscreen-mode>.duel-hand{height:190px!important;max-height:190px!important;min-height:0!important;align-self:stretch!important;overflow:hidden!important;padding:5px!important}
+ .duel-fullscreen-mode .duel-hand .duel-zone-cards{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;grid-template-rows:repeat(2,minmax(0,1fr))!important;grid-auto-flow:row!important;gap:4px!important;height:150px!important;max-height:150px!important;min-height:0!important;overflow:hidden!important;align-content:stretch!important;justify-content:stretch!important}
+ .duel-fullscreen-mode .duel-card.hand-card{display:grid!important;grid-template-columns:34px minmax(0,1fr)!important;grid-template-rows:1fr auto!important;flex:none!important;width:100%!important;height:72px!important;min-height:0!important;min-width:0!important;overflow:hidden!important;gap:2px!important;padding:2px!important;text-align:left!important}
+ .duel-fullscreen-mode .duel-card.hand-card img,.duel-fullscreen-mode .duel-card.hand-card .duel-card-fallback{grid-column:1!important;grid-row:1/3!important;width:32px!important;height:47px!important;object-fit:cover!important}
+ .duel-fullscreen-mode .duel-card.hand-card>span:last-of-type{grid-column:2!important;grid-row:1!important;font-size:6px!important;line-height:1.05!important;min-height:0!important;overflow:hidden!important;overflow-wrap:anywhere!important;text-align:left!important}
+ .duel-fullscreen-mode .duel-role-labels{grid-column:2!important;grid-row:2!important;font-size:5px!important;padding:1px!important}
+ .duel-fullscreen-mode>.duel-combo-coach{grid-area:coach!important;min-height:0!important;overflow:auto!important}
+}
+.duel-combo-coach{padding:9px;background:#1a2940;border:1px solid #53627a;border-radius:12px;min-width:0}
+.duel-coach-head{display:flex;justify-content:space-between;gap:6px;color:#e6c27a;font-size:8px;font-weight:900;letter-spacing:.08em}
+.duel-combo-coach h3{font-size:11px;line-height:1.2;margin:5px 0}
+.duel-coach-progress{height:4px;background:#0e1726;border-radius:5px;overflow:hidden;margin:6px 0}
+.duel-coach-progress i{display:block;height:100%;background:#d7b56e}
+.duel-coach-step{font-size:10px;line-height:1.35;margin:5px 0;font-weight:700}
+.duel-coach-note,.duel-coach-warning{font-size:8px;line-height:1.3;color:#aab8ca;margin:4px 0}
+.duel-coach-controls{display:flex;gap:5px;margin:6px 0}
+.duel-coach-controls button,.duel-coach-exit{flex:1;padding:5px;border:1px solid #60718a;border-radius:7px;background:#263a56;color:#fff;font-size:8px}
+.duel-coach-controls button:disabled{opacity:.35}
+.duel-coach-outcome{display:flex;flex-direction:column;gap:3px;padding:5px;background:#112c25;border-radius:6px;font-size:8px;line-height:1.3}
+.duel-coach-outcome b{color:#a7d2b2}
+.duel-coach-exit{width:100%;margin-top:5px}
+.combo-train-button{display:block;width:100%;margin-top:12px;padding:11px;border:1px solid #b99451;border-radius:9px;background:#2b3c55;color:#f0cc83;font-weight:800}
