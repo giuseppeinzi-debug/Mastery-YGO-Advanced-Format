@@ -25,6 +25,27 @@
     <main id="main" class="main-content"><div class="loading">Caricamento libreria…</div></main>
   </div>
   <footer class="mobile-footer"><span>YGO ADVANCED MASTERY</span><span id="syncStatus">LIBRERIA</span></footer>
-  <script src="app.js?v=20261219-30"></script>
+  <script>
+    (function(){
+      var main=document.getElementById('main');
+      var status=document.getElementById('syncStatus');
+      if(status)status.textContent='HTML OK · AVVIO JS';
+      window.addEventListener('error',function(e){
+        if(status)status.textContent='ERRORE JAVASCRIPT';
+        if(main)main.innerHTML='<section class="content-panel"><h2>Errore di avvio JavaScript</h2><p class="muted">'+String(e.message||'Errore non identificato')+' · '+String(e.filename||'')+':'+String(e.lineno||'')+'</p></section>';
+      });
+      window.addEventListener('unhandledrejection',function(e){
+        if(status)status.textContent='ERRORE PROMISE';
+        if(main)main.innerHTML='<section class="content-panel"><h2>Errore durante l’avvio</h2><p class="muted">'+String(e.reason&&e.reason.message||e.reason||'Promise rifiutata')+'</p></section>';
+      });
+      setTimeout(function(){
+        if(status&&status.textContent==='HTML OK · AVVIO JS'){
+          status.textContent='SCRIPT NON ESEGUITO';
+          if(main)main.innerHTML='<section class="content-panel"><h2>JavaScript non avviato</h2><p>La pagina HTML è caricata, ma app.js non ha iniziato l’inizializzazione. Questo distingue un problema di caricamento dello script da un problema dei dati.</p></section>';
+        }
+      },8000);
+    })();
+  </script>
+  <script src="app.js?v=20261219-31" onload="var s=document.getElementById('syncStatus');if(s&&s.textContent==='HTML OK · AVVIO JS')s.textContent='SCRIPT CARICATO'" onerror="var s=document.getElementById('syncStatus');if(s)s.textContent='SCRIPT NON CARICATO';document.getElementById('main').innerHTML='<section class=&quot;content-panel&quot;><h2>Impossibile caricare app.js</h2><p>Il browser non ha scaricato lo script dell’app.</p></section>'"></script>
 </body>
 </html>
