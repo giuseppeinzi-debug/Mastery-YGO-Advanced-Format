@@ -756,3 +756,9 @@ body.duel-fullscreen-active{overflow:hidden}
 .duel-browser-pick{border:1px solid #b89451;border-radius:7px;padding:8px 9px;background:#34435a;color:#f2d18a;font-size:10px;font-weight:800}
 .duel-browser-pick.secondary{border-color:#60718a;color:#d5e0ed}
 @media (orientation:landscape) and (max-height:700px){.duel-browser-actions{margin:0 0 4px;gap:4px}.duel-browser-actions button{padding:5px 6px;font-size:8px}.duel-card-browser{max-height:88dvh}}
+
+/* Deck, Extra Deck and Graveyard piles are the direct browser entry points. */
+.duel-browser-actions{display:none!important}
+.browse-pile{cursor:pointer;transition:border-color .15s,background .15s}
+.browse-pile:active{background:#29483e!important;border-color:#d6b36b!important}
+.browse-pile:focus-visible{outline:2px solid #d6b36b;outline-offset:2px}
