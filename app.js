@@ -162,12 +162,17 @@ async function openDuelSimulator(trainingIndex=null){
  const root=document.getElementById('duelSimulator');if(!root)return;
  try{
   duelState=null;duelHistory=[];
-  try{const r=await fetch('data/card-images.json');if(r.ok)duelImages=await r.json()}catch(imageError){console.warn('Card images unavailable',imageError)}
   if(!currentDeck||!currentDeck.decklist||!Array.isArray(currentDeck.decklist.main)||!Array.isArray(currentDeck.decklist.extra))throw new Error('Decklist non disponibile o non valida.');
   createDuelState();
   if(trainingIndex!==null)prepareComboTraining(trainingIndex);
   renderDuelSimulator();
   if(!root.querySelector('.duel-toolbar'))throw new Error('Il simulatore non ha generato i suoi controlli.');
+  // Card artwork is optional: never block the simulator while waiting for the image database.
+  fetch('data/card-images.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(images=>{
+   if(!images||typeof images!=='object')return;
+   duelImages=images;
+   if(document.getElementById('duelSimulator')===root&&duelState)renderDuelSimulator();
+  }).catch(error=>console.warn('Card images unavailable; simulator remains usable:',error));
  }catch(error){
   console.error('Duel Lab startup error:',error);
   root.innerHTML='<section style="margin:12px;padding:18px;border:1px solid #a76b55;border-radius:12px;background:#1b2638;color:#f2e7dc"><h2 style="margin-top:0">Il simulatore non è riuscito ad avviarsi</h2><p style="font-size:14px;line-height:1.5">Dettaglio tecnico: '+esc(error&&error.message?error.message:'errore sconosciuto')+'</p><p style="font-size:12px;color:#b9c5d5">Controlla la connessione e prova ad aggiornare. Se il problema continua, inviami questo messaggio.</p><button type="button" onclick="location.reload()" style="padding:10px 14px;border-radius:8px">Ricarica app</button></section>';
