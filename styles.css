@@ -740,3 +740,19 @@ body.duel-fullscreen-active{overflow:hidden}
 .duel-coach-outcome b{color:#a7d2b2}
 .duel-coach-exit{width:100%;margin-top:5px}
 .combo-train-button{display:block;width:100%;margin-top:12px;padding:11px;border:1px solid #b99451;border-radius:9px;background:#2b3c55;color:#f0cc83;font-weight:800}
+
+.duel-browser-actions{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 7px}
+.duel-browser-actions button{border:1px solid #65758d;border-radius:8px;background:#243650;color:#f2d18a;padding:7px 10px;font-size:10px;font-weight:800}
+.duel-card-browser{width:min(620px,94vw);max-height:88dvh;overflow:hidden;display:flex;flex-direction:column}
+.duel-card-browser h3{margin:5px 0;font-size:20px}
+.duel-browser-hint{font-size:12px;line-height:1.4;color:#b9c5d5;margin:4px 0 10px}
+.duel-browser-search{width:100%;box-sizing:border-box;padding:11px;border:1px solid #64748b;border-radius:9px;background:#101b2c;color:#fff;font-size:14px}
+.duel-browser-count{font-size:10px;color:#d9bd7a;margin:8px 0}
+.duel-browser-list{overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:5px}
+.duel-browser-row{display:flex;align-items:center;gap:8px;padding:5px;border:1px solid #34465f;border-radius:9px;background:#17263a}
+.duel-browser-info{display:flex;align-items:center;gap:9px;flex:1;min-width:0;border:0;background:transparent;color:#fff;text-align:left;font-size:11px;font-weight:700}
+.duel-browser-info img,.duel-browser-placeholder{width:35px;height:50px;object-fit:cover;border-radius:3px;flex:none}
+.duel-browser-placeholder{display:grid;place-items:center;background:#263a56;font-size:10px}
+.duel-browser-pick{border:1px solid #b89451;border-radius:7px;padding:8px 9px;background:#34435a;color:#f2d18a;font-size:10px;font-weight:800}
+.duel-browser-pick.secondary{border-color:#60718a;color:#d5e0ed}
+@media (orientation:landscape) and (max-height:700px){.duel-browser-actions{margin:0 0 4px;gap:4px}.duel-browser-actions button{padding:5px 6px;font-size:8px}.duel-card-browser{max-height:88dvh}}
