@@ -438,3 +438,45 @@ body.duel-fullscreen-active{overflow:hidden}
  .duel-fullscreen-mode .field-slot{padding:1px}
  .duel-fullscreen-mode .duel-selection b{max-width:28%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
+
+/* Fullscreen fit correction: give the flexible row to the board, not the hand. */
+.duel-fullscreen-mode{
+  display:grid!important;
+  grid-template-rows:auto auto auto minmax(0,1fr) auto!important;
+  width:100vw!important;
+  height:100vh!important;
+  height:100dvh!important;
+  min-height:0!important;
+  overflow:hidden!important;
+  box-sizing:border-box!important;
+  padding:4px max(4px,env(safe-area-inset-right)) 4px max(4px,env(safe-area-inset-left))!important;
+  gap:3px!important;
+}
+.duel-fullscreen-mode>.duel-toolbar,
+.duel-fullscreen-mode>.duel-counters,
+.duel-fullscreen-mode>.duel-hand,
+.duel-fullscreen-mode>.official-field,
+.duel-fullscreen-mode>.duel-selection{min-height:0!important;min-width:0!important}
+.duel-fullscreen-mode>.duel-hand{height:auto!important}
+.duel-fullscreen-mode>.official-field{height:auto!important;min-height:0!important;align-self:stretch!important}
+.duel-fullscreen-mode .field-main,
+.duel-fullscreen-mode .field-center,
+.duel-fullscreen-mode .field-side{min-height:0!important}
+.duel-fullscreen-mode .field-slot{min-height:0!important}
+@media(max-height:460px) and (orientation:landscape){
+ .duel-fullscreen-mode{padding:2px!important;gap:2px!important}
+ .duel-fullscreen-mode .duel-toolbar button,
+ .duel-fullscreen-mode .duel-history-actions button{padding:3px 5px!important;font-size:7px!important}
+ .duel-fullscreen-mode .duel-counters{padding:1px 3px!important}
+ .duel-fullscreen-mode .duel-zone-head{margin-bottom:0!important}
+ .duel-fullscreen-mode .duel-card.hand-card{flex-basis:34px!important;min-height:52px!important}
+ .duel-fullscreen-mode .duel-card.hand-card img,
+ .duel-fullscreen-mode .duel-card.hand-card .duel-card-fallback{width:26px!important;height:38px!important}
+ .duel-fullscreen-mode .official-field{padding:2px!important}
+ .duel-fullscreen-mode .field-opponent-edge{display:none!important}
+ .duel-fullscreen-mode .field-slot .duel-card img,
+ .duel-fullscreen-mode .field-slot .duel-card-fallback{height:24px!important}
+ .duel-fullscreen-mode .field-banished,
+ .duel-fullscreen-mode .field-extra-faceup{padding:1px 3px!important}
+ .duel-fullscreen-mode .duel-selection{padding:1px 3px!important}
+}
