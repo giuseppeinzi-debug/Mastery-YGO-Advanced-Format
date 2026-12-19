@@ -368,3 +368,73 @@ body.duel-fullscreen-active{overflow:hidden}
  .duel-selection button{font-size:8px;padding:5px}
  .duel-disclaimer{display:none}
 }
+
+/* Card detail popup */
+.duel-card-detail{width:min(100%,520px);max-height:min(88dvh,720px);overflow:auto}
+.duel-card-detail-head{display:flex;align-items:center;gap:14px;padding-right:24px}
+.duel-card-detail-head img{width:88px;height:128px;object-fit:cover;border-radius:7px;box-shadow:0 6px 18px #0008}
+.duel-card-detail-head h3{margin:5px 0;font-size:17px}
+.duel-card-location{display:block;margin-top:8px;color:var(--muted);font-size:10px}
+.duel-card-detail-body{margin-top:16px;padding:13px;border-radius:10px;background:#111d2e}
+.duel-card-detail-body h4{margin:0 0 7px;color:#f0d49a;font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.duel-card-detail-body p{margin:0;font-size:13px;line-height:1.55}
+.duel-card-effect-available{display:flex;flex-direction:column;gap:4px;margin-top:12px;padding:10px;border:1px solid #6b684b;border-radius:8px;background:#2c2b21}
+.duel-card-effect-available b{font-size:11px;color:#f0d49a}
+.duel-card-effect-available span,.duel-card-detail-note{font-size:10px!important;color:var(--muted)}
+.duel-card-detail-actions{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+.duel-card-detail-actions button{flex:1;min-width:105px;padding:10px 8px;border:1px solid #53627a;border-radius:8px;background:#24344d;color:var(--text);font-size:11px;font-weight:800}
+.duel-card-detail-actions .duel-card-select{background:#d5b16b;color:#171717;border-color:#d5b16b}
+.duel-fullscreen-mode{display:grid!important;grid-template-rows:auto auto minmax(0,1fr) auto auto!important;gap:4px!important;box-sizing:border-box!important;overflow:hidden!important;padding:5px!important}
+.duel-fullscreen-mode .duel-toolbar{display:flex;align-items:center;gap:6px;margin:0;min-height:0}
+.duel-fullscreen-mode .duel-toolbar>div:first-child{display:none}
+.duel-fullscreen-mode .duel-actions,.duel-fullscreen-mode .duel-history-actions{display:flex;gap:4px;margin:0}
+.duel-fullscreen-mode .duel-actions button,.duel-fullscreen-mode .duel-history-actions button{padding:5px 7px;font-size:9px;white-space:nowrap}
+.duel-fullscreen-mode .duel-counters{display:flex;gap:10px;justify-content:center;margin:0;padding:3px 6px;font-size:9px}
+.duel-fullscreen-mode .duel-hand{min-height:0;margin:0;padding:4px 7px;overflow:hidden}
+.duel-fullscreen-mode .duel-zone-head{margin-bottom:2px}
+.duel-fullscreen-mode .duel-zone-head small{font-size:8px}
+.duel-fullscreen-mode .duel-hand .duel-zone-cards{min-height:0;gap:4px;overflow:hidden}
+.duel-fullscreen-mode .duel-card.hand-card{flex:0 0 48px;min-height:76px;padding:1px}
+.duel-fullscreen-mode .duel-card.hand-card img,.duel-fullscreen-mode .duel-card.hand-card .duel-card-fallback{width:38px;height:55px}
+.duel-fullscreen-mode .duel-card.hand-card>span:last-of-type{font-size:6px;min-height:10px;line-height:1.05}
+.duel-fullscreen-mode .duel-role-labels{font-size:5px!important;padding:1px}
+.duel-fullscreen-mode .official-field{min-height:0;height:100%;margin:0;padding:4px;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;gap:3px;overflow:hidden}
+.duel-fullscreen-mode .field-opponent-edge{padding:1px 5px;font-size:6px}
+.duel-fullscreen-mode .field-main{min-height:0;grid-template-columns:42px minmax(0,1fr) 42px;gap:3px}
+.duel-fullscreen-mode .field-side{gap:3px}
+.duel-fullscreen-mode .field-pile{padding:2px 1px;gap:2px}
+.duel-fullscreen-mode .field-pile b,.duel-fullscreen-mode .field-pile>span{font-size:6px}
+.duel-fullscreen-mode .field-pile button,.duel-fullscreen-mode .field-banished button,.duel-fullscreen-mode .field-extra-faceup button{padding:2px;font-size:6px}
+.duel-fullscreen-mode .field-center{gap:2px;justify-content:center}
+.duel-fullscreen-mode .field-row-label{padding:1px;font-size:6px}
+.duel-fullscreen-mode .field-slots{gap:2px}
+.duel-fullscreen-mode .emz-slots{margin:0 auto}
+.duel-fullscreen-mode .field-slot{min-height:0;height:100%;padding:2px 1px;gap:1px}
+.duel-fullscreen-mode .slot-label{font-size:6px}
+.duel-fullscreen-mode .slot-empty{height:30px;font-size:14px}
+.duel-fullscreen-mode .field-slot .duel-card img,.duel-fullscreen-mode .field-slot .duel-card-fallback{max-width:28px;height:40px}
+.duel-fullscreen-mode .field-slot .slot-send{padding:2px 0;font-size:5px}
+.duel-fullscreen-mode .field-banished,.duel-fullscreen-mode .field-extra-faceup{min-height:0;margin:0;padding:3px 5px;gap:5px;flex-wrap:nowrap;overflow:hidden;font-size:7px}
+.duel-fullscreen-mode .field-banished .duel-zone-cards,.duel-fullscreen-mode .field-extra-faceup .duel-zone-cards{min-height:0;overflow:hidden;gap:3px}
+.duel-fullscreen-mode .field-banished .duel-card,.duel-fullscreen-mode .field-extra-faceup .duel-card{flex:0 0 25px;min-height:36px}
+.duel-fullscreen-mode .field-banished .duel-card img,.duel-fullscreen-mode .field-extra-faceup .duel-card img{width:22px;height:32px}
+.duel-fullscreen-mode .duel-selection{display:flex;align-items:center;justify-content:space-between;gap:6px;margin:0;padding:3px 5px;min-height:0}
+.duel-fullscreen-mode .duel-selection b{font-size:8px}
+.duel-fullscreen-mode .duel-selection>div{display:flex;gap:4px}
+.duel-fullscreen-mode .duel-selection button{padding:4px 6px;font-size:7px;white-space:nowrap}
+.duel-fullscreen-mode .duel-disclaimer{display:none}
+@media(max-width:900px) and (orientation:landscape){
+ .duel-fullscreen-mode .duel-card.hand-card{flex-basis:42px;min-height:66px}
+ .duel-fullscreen-mode .duel-card.hand-card img,.duel-fullscreen-mode .duel-card.hand-card .duel-card-fallback{width:33px;height:48px}
+ .duel-fullscreen-mode .field-main{grid-template-columns:34px minmax(0,1fr) 34px}
+ .duel-fullscreen-mode .field-slot .duel-card img,.duel-fullscreen-mode .field-slot .duel-card-fallback{max-width:23px;height:33px}
+ .duel-fullscreen-mode .duel-selection button{font-size:6px;padding:3px}
+}
+@media(max-height:390px) and (orientation:landscape){
+ .duel-fullscreen-mode .duel-hand{padding:2px 5px}
+ .duel-fullscreen-mode .duel-card.hand-card{flex-basis:36px;min-height:56px}
+ .duel-fullscreen-mode .duel-card.hand-card img,.duel-fullscreen-mode .duel-card.hand-card .duel-card-fallback{width:28px;height:41px}
+ .duel-fullscreen-mode .field-slot .duel-card img,.duel-fullscreen-mode .field-slot .duel-card-fallback{height:26px}
+ .duel-fullscreen-mode .field-slot{padding:1px}
+ .duel-fullscreen-mode .duel-selection b{max-width:28%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
