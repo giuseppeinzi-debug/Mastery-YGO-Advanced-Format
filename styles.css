@@ -831,3 +831,31 @@ button,input,select,textarea{max-width:100%;font:inherit}
 .field-slot.drop-ready:active{transform:scale(.97);background:#426b4e}
 .field-slot.drop-ready:focus-visible{outline:2px solid #f3d48f;outline-offset:2px}
 .duel-card,.field-pile button,.field-banished button,.field-extra-faceup button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+
+/* Duel Lab: touch targets, precise slot placement and card orientations */
+.field-slot{position:relative;cursor:default;touch-action:manipulation;user-select:none;-webkit-tap-highlight-color:transparent}
+.field-slot.drop-ready{cursor:pointer;min-height:112px;border:2px solid #e8c477;background:linear-gradient(160deg,#385b45,#244334);box-shadow:inset 0 0 0 2px #e8c47735,0 0 0 2px #e8c47730;transition:background .12s,border-color .12s,transform .12s}
+.field-slot.drop-ready:active{transform:scale(.97);background:#496d50}
+.field-slot.drop-ready .slot-empty{width:100%;min-height:66px;border:1px dashed #f1d89e;border-radius:6px;color:#ffe4a8;font-size:23px}
+.field-slot:focus-visible{outline:3px solid #f3d18c;outline-offset:2px}
+.duel-selection{display:flex;flex-direction:column;align-items:stretch}
+.duel-selection>b{line-height:1.45}
+.duel-position-picker{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:9px;border:1px solid #53627a;border-radius:9px;background:#101a2b}
+.duel-position-picker>span{width:100%;font-size:9px;font-weight:900;letter-spacing:1px;color:#aab8cb}
+.duel-position-picker button{min-height:38px;padding:8px 10px;border:1px solid #53627a;border-radius:8px;background:#24344d;color:#e5edf8;font-size:11px;font-weight:750;touch-action:manipulation}
+.duel-position-picker button.active{border-color:#e8c477;background:#4a3d25;color:#ffe5ad;box-shadow:0 0 0 2px #e8c47730}
+.duel-card.card-defense img{transform:rotate(90deg);width:72%;height:48px;object-fit:cover}
+.duel-card.card-facedown{background:#15243a;border-color:#d0ad68}
+.duel-card-back{display:grid;place-items:center;width:56px;height:82px;border:2px solid #c9a65f;border-radius:5px;background:repeating-linear-gradient(45deg,#263d59,#263d59 5px,#172b43 5px,#172b43 10px);color:#e8c477;font-size:10px;font-weight:900;letter-spacing:1px;box-shadow:inset 0 0 0 3px #101a2b}
+.field-slot .duel-card.card-facedown .duel-card-back{width:100%;max-width:48px;height:65px}
+.field-slot .duel-card.card-defense img{width:72%;height:45px}
+.field-slot .duel-card{min-height:0;justify-content:center}
+@media(max-width:650px){
+ .field-slot{min-height:82px}
+ .field-slot.drop-ready{min-height:96px}
+ .field-slot.drop-ready .slot-empty{min-height:62px}
+ .duel-position-picker{gap:6px}
+ .duel-position-picker button{flex:1 1 calc(50% - 6px);min-height:42px;font-size:10px}
+ .duel-selection>div:last-child{display:flex;gap:6px;flex-wrap:wrap}
+ .field-slot .duel-card.card-facedown .duel-card-back{height:56px}
+}
