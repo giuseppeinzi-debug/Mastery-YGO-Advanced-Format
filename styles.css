@@ -823,3 +823,11 @@ button,input,select,textarea{max-width:100%;font:inherit}
 .duel-card-effect-accordion summary:after{content:'＋';float:right}
 .duel-card-effect-accordion[open] summary:after{content:'−'}
 .duel-card-effect-accordion .duel-card-detail-body{padding:0 12px 12px}
+
+
+/* Faster, direct touch placement for selected cards. */
+.field-slot.drop-ready{cursor:pointer;border:2px solid #e5bd70;background:linear-gradient(145deg,#315642,#1d4939);box-shadow:inset 0 0 0 1px #e5bd7040,0 0 0 1px #e5bd7030;transition:background .12s,border-color .12s,transform .12s;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.field-slot.drop-ready .slot-empty{color:#f3d48f;font-weight:900}
+.field-slot.drop-ready:active{transform:scale(.97);background:#426b4e}
+.field-slot.drop-ready:focus-visible{outline:2px solid #f3d48f;outline-offset:2px}
+.duel-card,.field-pile button,.field-banished button,.field-extra-faceup button{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
