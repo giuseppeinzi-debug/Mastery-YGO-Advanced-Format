@@ -570,3 +570,72 @@ body.duel-fullscreen-active{overflow:hidden}
  .duel-fullscreen-mode .emz-slots{height:30px!important}
  .duel-fullscreen-mode .field-banished,.duel-fullscreen-mode .field-extra-faceup{height:20px!important}
 }
+
+/* Duel Lab landscape redesign: command rail on the left, field on the right. */
+@media (orientation:landscape) and (max-height:700px){
+ .duel-fullscreen-mode{
+  display:grid!important;
+  grid-template-columns:minmax(270px,34%) minmax(0,66%)!important;
+  grid-template-rows:auto auto minmax(0,1fr) auto!important;
+  grid-template-areas:
+   "toolbar field"
+   "counters field"
+   "hand field"
+   "selection field"!important;
+  gap:5px!important;
+  width:100vw!important;height:100vh!important;height:100dvh!important;
+  padding:5px max(5px,env(safe-area-inset-right)) max(8px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left))!important;
+  overflow:hidden!important;align-items:stretch!important;
+ }
+ .duel-fullscreen-mode>.duel-toolbar{grid-area:toolbar!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:center!important;gap:5px!important;margin:0!important;padding:7px!important;min-width:0!important}
+ .duel-fullscreen-mode .duel-toolbar>div:first-child{display:none!important}
+ .duel-fullscreen-mode .duel-actions,.duel-fullscreen-mode .duel-history-actions{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px!important;margin:0!important;width:100%!important}
+ .duel-fullscreen-mode .duel-actions button,.duel-fullscreen-mode .duel-history-actions button{min-width:0!important;white-space:normal!important;padding:7px 4px!important;font-size:9px!important;line-height:1.15!important}
+ .duel-fullscreen-mode>.duel-counters{grid-area:counters!important;display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px!important;margin:0!important;padding:5px!important}
+ .duel-fullscreen-mode .duel-counters span{padding:4px!important;font-size:8px!important}
+ .duel-fullscreen-mode .duel-counters b{font-size:14px!important}
+ .duel-fullscreen-mode>.duel-hand{grid-area:hand!important;min-width:0!important;min-height:0!important;height:auto!important;margin:0!important;padding:7px!important;overflow:hidden!important}
+ .duel-fullscreen-mode .duel-zone-head{margin:0 0 5px!important}
+ .duel-fullscreen-mode .duel-zone-head b{font-size:9px!important}
+ .duel-fullscreen-mode .duel-zone-head small{font-size:7px!important}
+ .duel-fullscreen-mode .duel-hand .duel-zone-cards{display:flex!important;flex-wrap:wrap!important;align-content:flex-start!important;gap:4px!important;min-height:0!important;overflow:auto!important}
+ .duel-fullscreen-mode .duel-card.hand-card{flex:0 0 48px!important;min-height:0!important;height:auto!important;padding:2px!important}
+ .duel-fullscreen-mode .duel-card.hand-card img,.duel-fullscreen-mode .duel-card.hand-card .duel-card-fallback{width:39px!important;height:57px!important}
+ .duel-fullscreen-mode .duel-role-labels{font-size:6px!important}
+ .duel-fullscreen-mode>.official-field{grid-area:field!important;display:grid!important;grid-template-rows:minmax(0,1fr) 44px 44px!important;min-width:0!important;min-height:0!important;height:auto!important;align-self:stretch!important;margin:0!important;padding:6px!important;gap:4px!important;overflow:hidden!important}
+ .duel-fullscreen-mode .field-opponent-edge{display:none!important}
+ .duel-fullscreen-mode .field-main{display:grid!important;grid-template-columns:56px minmax(0,1fr) 56px!important;gap:5px!important;min-width:0!important;min-height:0!important;height:100%!important}
+ .duel-fullscreen-mode .field-side{min-height:0!important;gap:5px!important}
+ .duel-fullscreen-mode .field-pile{min-height:0!important;padding:4px 2px!important;gap:3px!important;overflow:hidden!important}
+ .duel-fullscreen-mode .field-pile b,.duel-fullscreen-mode .field-pile>span{font-size:7px!important}
+ .duel-fullscreen-mode .field-pile button{font-size:7px!important;padding:3px!important}
+ .duel-fullscreen-mode .field-center{display:grid!important;grid-template-rows:16px minmax(0,.8fr) 16px minmax(0,1fr) 16px minmax(0,1fr)!important;gap:3px!important;min-height:0!important;height:100%!important;overflow:hidden!important}
+ .duel-fullscreen-mode .field-row-label{font-size:8px!important;line-height:16px!important;padding:0!important;white-space:nowrap!important}
+ .duel-fullscreen-mode .emz-slots{height:100%!important;max-width:38%!important;margin:0 auto!important;gap:4px!important}
+ .duel-fullscreen-mode .five-slots{height:100%!important;min-height:0!important;gap:4px!important}
+ .duel-fullscreen-mode .field-slot{height:100%!important;min-height:0!important;padding:3px!important;gap:2px!important;overflow:hidden!important}
+ .duel-fullscreen-mode .slot-label{font-size:8px!important}
+ .duel-fullscreen-mode .slot-empty{height:auto!important;flex:1!important;font-size:22px!important}
+ .duel-fullscreen-mode .field-slot .duel-card img,.duel-fullscreen-mode .field-slot .duel-card-fallback{max-width:46px!important;height:auto!important;max-height:68px!important}
+ .duel-fullscreen-mode .field-slot .slot-send{font-size:7px!important;padding:3px!important}
+ .duel-fullscreen-mode .field-banished,.duel-fullscreen-mode .field-extra-faceup{height:44px!important;min-height:0!important;margin:0!important;padding:3px 6px!important;gap:6px!important;flex-wrap:nowrap!important;overflow:hidden!important}
+ .duel-fullscreen-mode .field-banished b,.duel-fullscreen-mode .field-extra-faceup b,.duel-fullscreen-mode .field-banished>span,.duel-fullscreen-mode .field-extra-faceup>span{font-size:7px!important;white-space:nowrap!important}
+ .duel-fullscreen-mode .field-banished .duel-zone-cards,.duel-fullscreen-mode .field-extra-faceup .duel-zone-cards{min-height:0!important;overflow:hidden!important}
+ .duel-fullscreen-mode .field-banished .duel-card,.duel-fullscreen-mode .field-extra-faceup .duel-card{flex:0 0 25px!important;min-height:36px!important}
+ .duel-fullscreen-mode .field-banished .duel-card img,.duel-fullscreen-mode .field-extra-faceup .duel-card img{width:22px!important;height:32px!important}
+ .duel-fullscreen-mode>.duel-selection{grid-area:selection!important;display:flex!important;flex-direction:column!important;align-items:stretch!important;justify-content:center!important;gap:5px!important;min-width:0!important;min-height:0!important;height:auto!important;margin:0!important;padding:7px!important;overflow:hidden!important}
+ .duel-fullscreen-mode .duel-selection>b{font-size:9px!important;white-space:normal!important;max-width:none!important}
+ .duel-fullscreen-mode .duel-selection>div{display:grid!important;grid-template-columns:1fr 1fr!important;gap:4px!important}
+ .duel-fullscreen-mode .duel-selection button{font-size:8px!important;padding:6px 3px!important;white-space:normal!important;min-width:0!important}
+ .duel-fullscreen-mode .duel-disclaimer{display:none!important}
+}
+@media (orientation:landscape) and (max-height:430px){
+ .duel-fullscreen-mode{grid-template-columns:minmax(235px,32%) minmax(0,68%)!important;gap:3px!important;padding:3px!important}
+ .duel-fullscreen-mode>.official-field{grid-template-rows:minmax(0,1fr) 32px 32px!important;padding:3px!important}
+ .duel-fullscreen-mode .field-main{grid-template-columns:42px minmax(0,1fr) 42px!important;gap:3px!important}
+ .duel-fullscreen-mode .field-center{grid-template-rows:12px minmax(0,.8fr) 12px minmax(0,1fr) 12px minmax(0,1fr)!important;gap:2px!important}
+ .duel-fullscreen-mode .field-row-label{font-size:6px!important;line-height:12px!important}
+ .duel-fullscreen-mode .field-banished,.duel-fullscreen-mode .field-extra-faceup{height:32px!important}
+ .duel-fullscreen-mode>.duel-selection{padding:4px!important}
+ .duel-fullscreen-mode .duel-selection button{font-size:7px!important;padding:4px 2px!important}
+}
