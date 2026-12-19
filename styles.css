@@ -639,3 +639,38 @@ body.duel-fullscreen-active{overflow:hidden}
  .duel-fullscreen-mode>.duel-selection{padding:4px!important}
  .duel-fullscreen-mode .duel-selection button{font-size:7px!important;padding:4px 2px!important}
 }
+
+/* Left command rail: keep every control reachable and allow the full hand to scroll. */
+@media (orientation:landscape) and (max-height:700px){
+ .duel-fullscreen-mode>.duel-toolbar{
+  display:grid!important;
+  grid-template-columns:minmax(0,1fr)!important;
+  grid-template-rows:auto auto!important;
+  align-content:start!important;
+  gap:5px!important;
+  overflow:visible!important;
+ }
+ .duel-fullscreen-mode .duel-actions{
+  display:grid!important;
+  grid-template-columns:repeat(3,minmax(0,1fr))!important;
+  width:100%!important;
+ }
+ .duel-fullscreen-mode .duel-history-actions{
+  display:grid!important;
+  grid-template-columns:repeat(2,minmax(0,1fr))!important;
+  width:100%!important;
+ }
+ .duel-fullscreen-mode .duel-actions button,
+ .duel-fullscreen-mode .duel-history-actions button{
+  width:100%!important;min-width:0!important;min-height:28px!important;
+  padding:5px 3px!important;font-size:8px!important;white-space:normal!important;
+ }
+ .duel-fullscreen-mode>.duel-hand{overflow:hidden!important}
+ .duel-fullscreen-mode .duel-hand .duel-zone-cards{
+  display:flex!important;flex-wrap:nowrap!important;overflow-x:auto!important;
+  overflow-y:hidden!important;justify-content:flex-start!important;
+  -webkit-overflow-scrolling:touch!important;padding-bottom:5px!important;
+ }
+ .duel-fullscreen-mode .duel-card.hand-card{flex:0 0 48px!important}
+ .duel-fullscreen-mode>.duel-selection{overflow-y:auto!important}
+}
