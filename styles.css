@@ -865,3 +865,12 @@ button,input,select,textarea{max-width:100%;font:inherit}
 .duel-position-picker button{min-height:42px;padding:9px 12px;border:1px solid #53627a;border-radius:9px;background:#24344d;color:#eef3fb;font-size:12px;font-weight:800;touch-action:manipulation}
 .duel-position-picker button.active{border:2px solid #e8c477;background:#4a3d25;color:#ffe5ad;box-shadow:0 0 0 2px #e8c47730}
 @media(max-width:650px){.duel-position-picker{gap:7px;padding:10px}.duel-position-picker button{flex:1 1 calc(50% - 7px);min-height:46px;font-size:11px}}
+
+/* Extra Deck Pendulum face-up: show all cards in a responsive multi-row area. */
+.field-extra-faceup .duel-zone-cards{display:flex!important;flex:1 1 100%;flex-wrap:wrap!important;align-items:flex-start;justify-content:flex-start;gap:6px;min-width:0;min-height:0;max-height:220px;overflow-y:auto!important;overflow-x:hidden!important;padding:5px 2px;}
+.field-extra-faceup .duel-card{flex:0 0 58px!important;min-width:58px;min-height:0!important;}
+.field-extra-faceup .duel-card img,.field-extra-faceup .duel-card .duel-card-fallback{width:50px;height:72px;}
+#duelSimulator.duel-fullscreen-mode .field-extra-faceup{height:auto!important;max-height:125px!important;flex-wrap:wrap!important;align-items:flex-start!important;}
+#duelSimulator.duel-fullscreen-mode .field-extra-faceup .duel-zone-cards{display:flex!important;flex:1 1 100%!important;flex-wrap:wrap!important;height:auto!important;max-height:88px!important;overflow-y:auto!important;overflow-x:hidden!important;}
+#duelSimulator.duel-fullscreen-mode .field-extra-faceup .duel-card{flex:0 0 34px!important;width:34px!important;height:48px!important;min-height:0!important;padding:0!important;}
+#duelSimulator.duel-fullscreen-mode .field-extra-faceup .duel-card img{width:30px!important;height:44px!important;}
