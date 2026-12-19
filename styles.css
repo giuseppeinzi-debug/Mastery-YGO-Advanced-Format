@@ -564,3 +564,23 @@ button:disabled{cursor:not-allowed}
 .field-pile-preview .duel-card-back{width:46px;height:66px}
 .field-pile-preview .duel-empty{font-size:8px;color:#b8cdb5}
 .field-pile-preview .duel-card:active{transform:scale(.96)}
+
+
+/* Align side piles with the corresponding rows of the official field. */
+@media(min-width:651px){
+ .field-main{align-items:stretch}
+ .field-side{display:grid;grid-template-rows:2fr 1fr;gap:6px;min-height:100%}
+ .field-side>.field-pile{min-height:0;justify-content:center}
+ .field-side>.field-zone-pile,
+ .field-side>.graveyard-pile{grid-row:1;align-self:end}
+ .field-side>.extra-deck-pile,
+ .field-side>.deck-zone-pile{grid-row:2;align-self:center}
+ .field-side>.field-zone-pile .field-pile-preview,
+ .field-side>.graveyard-pile .field-pile-preview{min-height:76px}
+ .field-side>.extra-deck-pile,
+ .field-side>.deck-zone-pile{height:100%;min-height:90px}
+}
+@media(max-width:650px){
+ .field-side{display:flex;flex-direction:column;gap:8px}
+ .field-side>.field-pile{height:auto}
+}
