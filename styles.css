@@ -300,3 +300,5 @@
  .chapter-nav-button>span{flex-basis:20px;width:20px;height:20px}
  .chapter-nav-button b{font-size:9px;overflow-wrap:anywhere}
 }
+
+.card-role-legend{margin:0 0 16px;padding:10px 13px;border:1px solid #3c4b65;border-radius:10px;background:#141f32;color:#aebbd0;font-size:11px;line-height:1.5}.card-role{display:inline-flex;align-items:center;gap:4px;white-space:normal;text-align:right;max-width:60%;line-height:1.35}.card-entry-head{align-items:flex-start}
