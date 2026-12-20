@@ -601,3 +601,15 @@ button:disabled{cursor:not-allowed}
  .field-main .extra-deck-pile,.field-main .deck-zone-pile{min-height:88px}
 }
 .field-opponent-edge,.field-row-label{display:none!important}
+
+/* Combo selector shown before entering the guided Duel Lab. */
+.combo-training-picker{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:18px 0 28px}
+.combo-training-choice{min-width:0;padding:15px;border:1px solid var(--line);border-radius:13px;background:var(--panel, #172338)}
+.combo-training-choice.is-ready{border-color:#718d70}
+.combo-training-choice.is-scouting{opacity:.78}
+.combo-training-choice-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;font-size:9px;font-weight:850;letter-spacing:.07em;color:var(--muted)}
+.combo-training-status{font-size:8px}
+.combo-training-choice h3{margin:12px 0 16px;font-size:15px;line-height:1.35}
+.combo-training-choice button{width:100%;padding:11px;border:1px solid #9aab82;border-radius:9px;background:#294b39;color:#f1f7ed;font-weight:800;cursor:pointer}
+.combo-training-choice p{margin:0;color:var(--muted);font-size:11px;line-height:1.5}
+@media(max-width:600px){.combo-training-picker{grid-template-columns:1fr;gap:9px}.combo-training-choice{padding:13px}.combo-training-choice h3{margin:8px 0 12px}}
