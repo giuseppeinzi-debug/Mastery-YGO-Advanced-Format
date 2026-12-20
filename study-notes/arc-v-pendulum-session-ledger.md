@@ -147,3 +147,36 @@ Riprendere da **End Board 02**, partendo dalla lista ARC-V Pendulum effettiva. N
 ## Limiti documentali
 
 Questo documento è un registro strutturato dei fatti recuperabili dai riepiloghi e dai dati attualmente disponibili. Non contiene il testo integrale di tutte le conversazioni né tutti i dettagli tecnici delle singole lezioni. Le parti mancanti dovranno essere reintegrate consultando le chat originali o riprendendo la specifica lezione; non vanno colmate con supposizioni.
+
+
+## Combo 06 — Beyond the Pendulum → Exceed the Pendulum → Accesscode Talker
+
+**Stato: linea costruita e resa testabile nel Duel Lab; non ancora verificata in Dueling Nexus.**
+
+**Tipo di linea:** go-second / Link climb / rimozione.
+
+**Mano iniziale essenziale (4 carte):**
+- Performapal Ladyange (Scala 1)
+- Odd-Eyes Arc Pendulum Dragon (Scala 8)
+- Performapal Skullcrobat Joker (Livello 4)
+- Performapal Odd-Eyes Seer (Livello 6)
+
+La quinta carta della mano è libera. Performapal Pendulum Sorcerer è protetto nel Deck come target di ricerca di Beyond the Pendulum.
+
+**Sequenza teorica registrata:**
+1. Attivare Ladyange e Arc Pendulum nelle Pendulum Zone.
+2. Pendulum Summon di Joker e Seer dalla mano.
+3. Link Summon di Beyond the Pendulum nella Extra Monster Zone usando Joker e Seer; entrambi i materiali Pendulum vanno scoperti nell'Extra Deck.
+4. Attivare Beyond, pagare 1200 LP e aggiungere Performapal Pendulum Sorcerer dal Deck alla mano.
+5. Pendulum Summon di Joker e Seer dall'Extra Deck scoperto nelle due zone puntate da Beyond. Questa Pendulum Summon soddisfa la condizione richiesta da Beyond per riattivare gli effetti e rende disponibile anche il suo effetto opzionale di distruzione, dato che i Livelli originali 4 e 6 sono diversi.
+6. Link Summon di Exceed the Pendulum usando Beyond (Link-2) e Joker (Pendulum Effect Monster), per un Link Rating totale di 3.
+7. L'effetto di Exceed aggiunge Joker dall'Extra Deck scoperto alla mano.
+8. Il secondo effetto di Exceed Evoca Specialmente Joker dalla mano in Difesa, essendo il Livello 4 compreso tra le Scale 1 e 8.
+9. Link Summon di Accesscode Talker usando Exceed (Link-3) e Joker, per un Link Rating totale di 4.
+10. Accesscode può guadagnare 3000 ATK (totale 5300) scegliendo Exceed come Link Monster usato come materiale. Può poi bandire Exceed (LUCE) e Beyond (OSCURITÀ) dal Cimitero per distruggere fino a due carte avversarie, una per attivazione.
+
+**Outcome teorico:** Accesscode Talker a 5300 ATK, Seer sul Terreno, Ladyange e Arc Pendulum nelle Pendulum Zone, Performapal Pendulum Sorcerer in mano; Beyond ed Exceed nel Cimitero.
+
+**Punti da verificare in Dueling Nexus:** collocazione di Beyond nell'Extra Monster Zone; Pendulum Summon dei due materiali dall'Extra Deck nelle zone puntate; risoluzione dell'effetto di Beyond; Link rating e materiali per Exceed; recupero e successiva evocazione di Joker tramite Exceed; Link Summon di Accesscode e sequenza delle due rimozioni. L'effetto di distruzione di Beyond è opzionale e richiede due bersagli validi.
+
+La linea è stata aggiunta al Combo Coach e alla Combo Library come **testabile**, non come **validata**. Non modificare lo stato a VERIFIED finché la sequenza non è stata completata integralmente su Dueling Nexus.
