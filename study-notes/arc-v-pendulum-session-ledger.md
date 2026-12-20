@@ -223,3 +223,16 @@ La linea è stata aggiunta al Combo Coach e alla Combo Library come **testabile*
 **Commit:** app.js `2f5de2831b747d874c101fc73f9ca8e698dd25b5`; data/decks.json `be5a089f2c69fd13b33bbaa09408678240aea514` (con aggiornamento precedente `a4ed4f46dd3f7c781d1b0432d7af3606f5541696`).
 
 **Nota:** la revisione ha corretto incoerenze editoriali e una provenienza di zona errata nella sequenza. Non equivale a validazione delle combo in Dueling Nexus; gli stati di verifica restano invariati.
+
+
+### Integrazione alla revisione del 21 dicembre 2026
+
+Il controllo finale dei file ha richiesto un'ulteriore correzione della scheda Custom Combo 01 in `data/decks.json`:
+- corretta anche nella Combo Library la Pendulum Summon di Seer: proviene dall'Extra Deck scoperto, non dalla mano;
+- la sequenza della Library ora conta 14 passaggi, come il Combo Coach;
+- aggiunta una sezione esplicita sulle risorse residue attese: sei Pendulum nell'Extra Deck scoperto (Gentrude, Valet, Butler, Seer, Monkeyboard e Skullcrobat Joker), Beyond e Override nel Cimitero, Vortex + I:P + Persona sul Terreno e le due scale;
+- Combo 04 ora ha 5 passaggi, allineati al Coach.
+
+**Commit finale dati:** `791e8d51e8e16b06d006899c5364a7f9e21fa6a5`.
+
+Queste risorse sono l'outcome teorico da controllare durante il test, non una conferma che la linea sia già stata eseguita correttamente.
