@@ -7,7 +7,26 @@ const main=document.getElementById('main');const nav=document.getElementById('de
  nav.querySelectorAll('[data-deck]').forEach(b=>b.onclick=()=>{knowledgeMenuOpen=false;openDeck(b.dataset.deck)});
  nav.querySelectorAll('[data-knowledge]').forEach(b=>b.onclick=()=>{knowledgeMenuOpen=false;renderKnowledge(b.dataset.knowledge)});
 }function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function renderOverview(){currentDeck=null;currentChapter=null;currentView=null;renderNav();main.innerHTML='<div class="eyebrow">YGO ADVANCED MASTERY</div><h1 class="section-title deck-picker-title">Scegli il tuo deck</h1><p class="lead">Seleziona un deck per accedere alla sua libreria, alle combo e agli allenamenti guidati.</p><div class="deck-grid">'+library.decks.filter(d=>d.id!=='new-deck-template').map(d=>'<article class="card deck-card '+(d.id==='arc-v-pendulum'?'deck-card-arcv':'')+'" data-open="'+d.id+'"><div class="deck-card-content"><span class="pill">'+esc(d.format)+'</span><h3>'+esc(d.name)+'</h3><p>'+esc(d.subtitle)+'</p>'+(d.objective?'<div class="deck-objective"><span>OBIETTIVO</span><p>'+esc(d.objective)+'</p></div>':'')+'<div class="deck-home-actions"><button type="button" class="deck-study-btn" data-open-deck="'+d.id+'">Apri deck</button><button type="button" class="deck-train-btn" data-train-deck="'+d.id+'">⚔ Combo &amp; Allenamento</button></div></div></article>').join('')+'</div>';main.querySelectorAll('[data-open]').forEach(el=>el.onclick=e=>{if(!e.target.closest('button'))openDeck(el.dataset.open)});main.querySelectorAll('[data-open-deck]').forEach(b=>b.onclick=()=>openDeck(b.dataset.openDeck));main.querySelectorAll('[data-train-deck]').forEach(b=>b.onclick=()=>launchDuelSimulator(b.dataset.trainDeck,0));const arcvCover=main.querySelector('.deck-card-arcv');if(arcvCover){fetch('data/card-images.json').then(r=>r.ok?r.json():{}).then(images=>{const src=images['Odd-Eyes Rebellion Dragon Overlord'];if(src)arcvCover.style.setProperty('--deck-cover-image','url("'+src+'")')}).catch(()=>{})}}
-function launchDuelSimulator(id,trainingIndex=null){currentView=null;currentDeck=library.decks.find(d=>d.id===id);currentChapter='duel-simulator';renderNav();main.innerHTML='<button class="back" id="duelHomeBack">← Cambia deck</button><div class="eyebrow">YGO ADVANCED MASTERY · DUEL LAB</div><h1>'+esc(currentDeck.name)+'</h1><p class="lead">Campo di test · '+esc(currentDeck.format)+' · '+currentDeck.mainCount+' Main / '+currentDeck.extraCount+' Extra</p><div id="duelSimulator"></div>';document.getElementById('duelHomeBack').onclick=renderOverview;openDuelSimulator(trainingIndex)}
+function launchDuelSimulator(id,trainingIndex=null){
+ currentView=null;currentDeck=library.decks.find(d=>d.id===id);currentChapter='duel-simulator';renderNav();
+ if(trainingIndex===null){renderComboTrainingPicker(id);return}
+ main.innerHTML='<button class="back" id="duelHomeBack">← Cambia deck</button><div class="eyebrow">YGO ADVANCED MASTERY · DUEL LAB</div><h1>'+esc(currentDeck.name)+'</h1><p class="lead">Campo di test · '+esc(currentDeck.format)+' · '+currentDeck.mainCount+' Main / '+currentDeck.extraCount+' Extra</p><div id="duelSimulator"></div>';
+ document.getElementById('duelHomeBack').onclick=()=>renderComboTrainingPicker(id);openDuelSimulator(trainingIndex)
+}
+function renderComboTrainingPicker(id){
+ currentView=null;currentDeck=library.decks.find(d=>d.id===id);currentChapter='duel-simulator';renderNav();
+ const choices=[
+  {title:'Joker / Revolution / Seer → Vortex Dragon',short:'Vortex Dragon',status:'READY'},
+  {title:'Joker / Ladyange / Arc → Butler + Persona',short:'Butler + Persona',status:'READY'},
+  {title:'Synchron / Ladyange / Dissolver → Chaos Angel',short:'Chaos Angel',status:'READY'},
+  {title:'Revolution + Seer → trigger di Arc',short:'Revolution + Seer',status:'SCOUTING'},
+  {title:'Valet + Synchron → Synchro',short:'Valet + Synchron',status:'SCOUTING'},
+  {title:'Beyond → Exceed → Link follow-up',short:'Beyond + Exceed',status:'SCOUTING'}
+ ];
+ main.innerHTML='<button class="back" id="duelHomeBack">← Cambia deck</button><div class="eyebrow">YGO ADVANCED MASTERY · COMBO TRAINING</div><h1>Scegli la combo</h1><p class="lead">Seleziona la linea su cui vuoi esercitarti. Le combo in sviluppo sono visibili, ma non ancora avviabili.</p><div class="combo-training-picker">'+choices.map((c,i)=>'<article class="combo-training-choice '+(c.status==='READY'?'is-ready':'is-scouting')+'"><div class="combo-training-choice-top"><span>COMBO '+String(i+1).padStart(2,'0')+'</span><span class="combo-training-status">'+(c.status==='READY'?'PRONTA PER ALLENAMENTO':'IN SVILUPPO · SCOUTING')+'</span></div><h3>'+esc(c.title)+'</h3>'+(c.status==='READY'?'<button type="button" data-training-choice="'+i+'">▶ Allenati su questa combo</button>':'<p>Sequenza non ancora definita e verificata: sarà disponibile quando la linea sarà sviluppata.</p>')+'</article>').join('')+'</div>';
+ document.getElementById('duelHomeBack').onclick=renderOverview;
+ main.querySelectorAll('[data-training-choice]').forEach(b=>b.onclick=()=>launchDuelSimulator(id,Number(b.dataset.trainingChoice)));
+}
 function renderKnowledge(view){
  currentDeck=null;currentChapter=null;currentView=view;renderNav();
  const d=knowledge[view];if(!d)return;
