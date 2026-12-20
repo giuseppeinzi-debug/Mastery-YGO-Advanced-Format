@@ -209,3 +209,17 @@ La linea è stata aggiunta al Combo Coach e alla Combo Library come **testabile*
 **Costi noti:** 500 LP + 500 LP per Revolution; 1200 LP per Beyond; totale 2200 LP. La pesca di Override è un vantaggio aggiuntivo, non una carta specifica garantita.
 
 **Punti da verificare:** collocazione dei materiali Pendulum nell'Extra Deck scoperto; zone di Pendulum Summon puntate da Beyond e Override; validità della Pendulum Summon aggiuntiva di Override; destinazione di Seer e Monkeyboard dopo Link Summon di I:P; materiali di Fusione richiesti da Vortex e uso di Override + Joker tramite Dissolver; risorse residue e board finale. Non marcare VERIFIED prima dell'esecuzione integrale.
+
+
+## Revisione coerenza Combo Library / Duel Lab — 21 dicembre 2026
+
+**Correzioni applicate al repository:**
+- Il contatore della Combo Library partiva da `COMBO 01 / 06` pur mostrando sette schede. Corretto il valore iniziale a `COMBO 01 / 07`; la navigazione dinamica usa il numero effettivo delle schede.
+- Custom Combo 01: corretto un errore sostanziale nella provenienza di Seer. Dopo essere stato distrutto nella Pendulum Zone, Seer si trova scoperto nell'Extra Deck; la successiva Pendulum Summon avviene quindi **dall'Extra Deck scoperto**, non dalla mano.
+- Custom Combo 01: allineata la numerazione della Combo Library ai 14 passaggi del Combo Coach, separando l'Evocazione di Valet dall'invio di Butler al Cimitero.
+- Combo 04: allineata la scheda della Library ai 5 passaggi del Coach, aggiungendo un passaggio esplicito di controllo delle risorse finali.
+- Custom Combo 01 outcome: esplicitata la destinazione dei Pendulum usati come materiali o distrutti. Nell'Extra Deck scoperto devono risultare Gentrude, Valet, Butler, Seer, Monkeyboard e Skullcrobat Joker; Beyond e Override sono nel Cimitero. L'outcome resta teorico fino alla verifica completa su Dueling Nexus.
+
+**Commit:** app.js `2f5de2831b747d874c101fc73f9ca8e698dd25b5`; data/decks.json `be5a089f2c69fd13b33bbaa09408678240aea514` (con aggiornamento precedente `a4ed4f46dd3f7c781d1b0432d7af3606f5541696`).
+
+**Nota:** la revisione ha corretto incoerenze editoriali e una provenienza di zona errata nella sequenza. Non equivale a validazione delle combo in Dueling Nexus; gli stati di verifica restano invariati.
