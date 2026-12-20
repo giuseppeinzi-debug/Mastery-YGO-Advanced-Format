@@ -584,3 +584,20 @@ button:disabled{cursor:not-allowed}
  .field-side{display:flex;flex-direction:column;gap:8px}
  .field-side>.field-pile{height:auto}
 }
+
+/* Duel field: align side piles to the exact monster and spell/trap rows. */
+@media(min-width:0px){
+ .field-main{display:grid;grid-template-columns:minmax(58px,.75fr) minmax(0,4fr) minmax(58px,.75fr);grid-template-rows:auto auto auto;align-items:stretch;gap:5px}
+ .field-side,.field-center{display:contents}
+ .field-main .field-zone-pile{grid-column:1;grid-row:2}
+ .field-main .extra-deck-pile{grid-column:1;grid-row:3}
+ .field-main .graveyard-pile{grid-column:3;grid-row:2}
+ .field-main .deck-zone-pile{grid-column:3;grid-row:3}
+ .field-main .emz-slots{grid-column:2;grid-row:1;max-width:45%;width:100%;margin:0 auto}
+ .field-main .five-slots:not(.spell-slots){grid-column:2;grid-row:2}
+ .field-main .spell-slots{grid-column:2;grid-row:3}
+ .field-main .field-pile{height:100%;justify-content:center}
+ .field-main .field-slot{height:100%;min-height:88px}
+ .field-main .extra-deck-pile,.field-main .deck-zone-pile{min-height:88px}
+}
+.field-opponent-edge,.field-row-label{display:none!important}
