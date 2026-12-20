@@ -91,7 +91,7 @@ function duelCardHTML(card,showRole=false){
  const position=card.position||'attack';const faceDown=position==='setMonster'||position==='setST';const defense=position==='defense';return '<button type="button" class="duel-card '+(duelState.selected===card.id?'selected ':'')+(showRole?'hand-card ':'')+(faceDown?'card-facedown ':'')+(defense?'card-defense ':'')+'" data-duel-card="'+card.id+'" title="Seleziona '+esc(card.name)+'">'+(faceDown?'<span class="duel-card-back">YGO</span>':(src?'<img src="'+esc(src)+'" alt="">':'<span class="duel-card-fallback">YGO</span>'))+(faceDown?'':'<span>'+esc(card.name)+'</span>')+(showRole&&role?'<span class="duel-role-labels">'+role.slice(0,2).map(esc).join(' · ')+'</span>':'')+'</button>';
 }
 function setupComboTrainingButtons(root){
- root.querySelectorAll('[data-combo-panel]').forEach((panel,index)=>{if(index>6)return;const button=document.createElement('button');button.type='button';button.className='combo-train-button';button.textContent='▶ Allenati su questa combo';button.addEventListener('click',()=>launchDuelSimulator(currentDeck.id,index));const body=panel.querySelector('.combo-detail-body');if(body)body.appendChild(button)});
+ root.querySelectorAll('[data-combo-panel]').forEach((panel,index)=>{if(index>8)return;const button=document.createElement('button');button.type='button';button.className='combo-train-button';button.textContent='▶ Allenati su questa combo';button.addEventListener('click',()=>launchDuelSimulator(currentDeck.id,index));const body=panel.querySelector('.combo-detail-body');if(body)body.appendChild(button)});
 }
 function prepareComboTraining(index){
  const config=COMBO_TRAINING_DATA[index];if(!config)return;const chosen=[];
