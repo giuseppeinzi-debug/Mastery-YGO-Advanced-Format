@@ -180,3 +180,32 @@ La quinta carta della mano è libera. Performapal Pendulum Sorcerer è protetto 
 **Punti da verificare in Dueling Nexus:** collocazione di Beyond nell'Extra Monster Zone; Pendulum Summon dei due materiali dall'Extra Deck nelle zone puntate; risoluzione dell'effetto di Beyond; Link rating e materiali per Exceed; recupero e successiva evocazione di Joker tramite Exceed; Link Summon di Accesscode e sequenza delle due rimozioni. L'effetto di distruzione di Beyond è opzionale e richiede due bersagli validi.
 
 La linea è stata aggiunta al Combo Coach e alla Combo Library come **testabile**, non come **validata**. Non modificare lo stato a VERIFIED finché la sequenza non è stata completata integralmente su Dueling Nexus.
+
+
+## Custom Combo 01 — Seer + Revolution → Vortex + I:P + Persona
+
+**Stato: inserita nel Duel Lab come custom line; da validare integralmente in Dueling Nexus.**
+
+**Fonte:** sequenza individuata online e fornita dall'utente; adattata alla lista ARC-V Pendulum V01.
+
+**Mano essenziale:** Performapal Odd-Eyes Seer + Odd-Eyes Revolution Dragon. Le altre tre carte iniziali sono libere; i target della linea devono restare nel Deck.
+
+**Sequenza registrata:**
+1. Revolution viene scartato pagando 500 LP per cercare Odd-Eyes Arc Pendulum Dragon.
+2. Seer e Arc vengono attivati nelle Pendulum Zone. Seer recupera Revolution dal Cimitero e si distrugge; Arc evoca Valet dal Deck.
+3. Valet manda Butler dal Deck al Cimitero. Revolution viene scartato una seconda volta pagando altri 500 LP per cercare Persona.
+4. Persona viene attivata nella Pendulum Zone; Butler si evoca dal Cimitero bersagliando Persona e poi la distrugge.
+5. Valet + Butler diventano materiali per Beyond the Pendulum. Beyond paga 1200 LP e cerca Monkeyboard.
+6. Monkeyboard viene attivato come Scala 1; Seer viene Pendulum Evocato in Difesa nella zona puntata da Beyond. Seer manda Gentrude dal Deck all'Extra Deck scoperto.
+7. Seer + Beyond diventano materiali per Odd-Eyes Override Dragon (Link-3).
+8. Monkeyboard cerca Skullcrobat Joker; Joker viene Evocato Normalmente e cerca Dissolver.
+9. Override distrugge Monkeyboard nella Pendulum Zone, fa pescare 1 carta e concede la Pendulum Summon aggiuntiva del turno.
+10. Dissolver (Scala 4) + Arc (Scala 8) consentono la Pendulum Summon di Persona dalla Pendulum Zone e di Seer + Monkeyboard dall'Extra Deck scoperto, nelle zone puntate da Override.
+11. Seer + Monkeyboard diventano materiali per I:P Masquerena, evocata in una zona puntata da Override.
+12. L'effetto Pendulum di Dissolver fonde Override (mostro Odd-Eyes) + Skullcrobat Joker (mostro Pendulum) per evocare Odd-Eyes Vortex Dragon.
+
+**End Board attesa:** Odd-Eyes Vortex Dragon in Difesa; I:P Masquerena in Attacco; Odd-Eyes Persona Dragon in Difesa; Dissolver + Arc Pendulum nelle Pendulum Zone.
+
+**Costi noti:** 500 LP + 500 LP per Revolution; 1200 LP per Beyond; totale 2200 LP. La pesca di Override è un vantaggio aggiuntivo, non una carta specifica garantita.
+
+**Punti da verificare:** collocazione dei materiali Pendulum nell'Extra Deck scoperto; zone di Pendulum Summon puntate da Beyond e Override; validità della Pendulum Summon aggiuntiva di Override; destinazione di Seer e Monkeyboard dopo Link Summon di I:P; materiali di Fusione richiesti da Vortex e uso di Override + Joker tramite Dissolver; risorse residue e board finale. Non marcare VERIFIED prima dell'esecuzione integrale.
