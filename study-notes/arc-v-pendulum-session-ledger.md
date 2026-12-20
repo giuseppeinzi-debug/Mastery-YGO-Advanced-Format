@@ -251,3 +251,18 @@ Queste risorse sono l'outcome teorico da controllare durante il test, non una co
 - End Board attesa: Vortex + I:P + Butler; 1 carta pescata da Override. Arc e Dissolver vanno scoperti nell'Extra Deck come materiali Fusion.
 - Costi noti: 1.200 LP per Beyond. La linea è inserita come **CUSTOM · TESTABILE NEL DUEL LAB · DA VALIDARE IN DUELING NEXUS**. Non segnare VERIFIED prima del test completo.
 - Verifiche prioritarie: legalità della distruzione di Monkeyboard nella Pendulum Zone tramite Butler; destinazione di Butler distrutto da Override con Scale occupate; trigger di Arc; concessione e risoluzione della Pendulum Summon aggiuntiva; materiali Fusion Arc + Dissolver.
+
+
+## Custom Combo 03 — Sky Iris + Monkeyboard → Vortex + I:P + Persona
+
+- Mano iniziale: Sky Iris + Performapal Monkeyboard.
+- Monkeyboard cerca Gentrude; Gentrude viene attivato come Scala 8; Sky Iris lo distrugge e cerca Valet. Gentrude colloca Seer dal Deck nella Pendulum Zone.
+- Normal Summon Valet: manda Butler dal Deck al Cimitero. Butler si evoca dal Cimitero bersagliando Seer nella Pendulum Zone e distrugge Seer.
+- Valet + Butler → Beyond. Beyond cerca Arc; Scale 1–8 con Monkeyboard + Arc.
+- Pendulum Summon di Seer + Butler dall'Extra Deck scoperto nelle zone puntate da Beyond. Seer in Difesa manda Persona dal Deck all'Extra Deck scoperto.
+- Seer + Beyond → Odd-Eyes Override Dragon. Override distrugge Butler e pesca 1; non attivare l'effetto opzionale di Butler che lo collocherebbe nella Pendulum Zone. La distruzione di Butler attiva Arc, che evoca Dissolver dal Deck. Override concede la Pendulum Summon aggiuntiva perché ha distrutto un Pendulum Monster.
+- Pendulum Summon aggiuntiva di Persona, Butler e Seer dall'Extra Deck scoperto. Butler + Seer → I:P Masquerena.
+- Dissolver usa Monkeyboard dalla Pendulum Zone e sé stesso dal Terreno come materiali Fusion per Odd-Eyes Vortex Dragon: Dissolver soddisfa il requisito Odd-Eyes; Monkeyboard quello Pendulum.
+- End Board attesa: Vortex + I:P + Persona; Sky Iris nella Field Zone; Arc nella Pendulum Zone; una carta pescata da Override.
+- Costo noto: 1.200 LP per Beyond. Stato: **CUSTOM · TESTABILE NEL DUEL LAB · DA VALIDARE IN DUELING NEXUS**.
+- Verifiche: destinazione di Butler distrutto da Override (declinare il suo trigger opzionale), risoluzione di Arc, Pendulum Summon aggiuntiva, destinazione di Persona scelta da Seer, zone puntate e Fusion Materials di Vortex.
