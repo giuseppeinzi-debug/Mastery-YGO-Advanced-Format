@@ -236,3 +236,18 @@ Il controllo finale dei file ha richiesto un'ulteriore correzione della scheda C
 **Commit finale dati:** `791e8d51e8e16b06d006899c5364a7f9e21fa6a5`.
 
 Queste risorse sono l'outcome teorico da controllare durante il test, non una conferma che la linea sia già stata eseguita correttamente.
+
+
+## Custom Combo 02 — Monkeyboard + Joker + Seer → Vortex + I:P + Butler
+
+- Mano iniziale definita: Performapal Monkeyboard + Performapal Skullcrobat Joker + Performapal Odd-Eyes Seer.
+- Skullcrobat Joker cerca Butler; Monkeyboard in Pendulum Zone cerca Ladyange.
+- Butler si evoca dalla mano bersagliando Monkeyboard nella Pendulum Zone; Monkeyboard viene distrutto e va scoperto nell'Extra Deck.
+- Butler + Joker → Beyond the Pendulum. Beyond cerca Arc; Ladyange + Arc diventano le Scale 1–8.
+- Prima Pendulum Summon: Butler dall'Extra Deck scoperto + Seer dalla mano. Seer + Beyond → Odd-Eyes Override Dragon.
+- Override distrugge Butler e fa pescare 1. Butler distrutto con entrambe le Pendulum Zone occupate va scoperto nell'Extra Deck; la distruzione attiva Arc, che evoca Dissolver dal Deck. La distruzione di Butler Pendulum concede la Pendulum Summon aggiuntiva di Override.
+- Pendulum Summon aggiuntiva: Butler + Seer + Monkeyboard dall'Extra Deck scoperto. Seer + Monkeyboard → I:P Masquerena.
+- Dissolver usa Arc Pendulum + sé stesso dalle Pendulum Zone per Fusion Summon Odd-Eyes Vortex Dragon.
+- End Board attesa: Vortex + I:P + Butler; 1 carta pescata da Override. Arc e Dissolver vanno scoperti nell'Extra Deck come materiali Fusion.
+- Costi noti: 1.200 LP per Beyond. La linea è inserita come **CUSTOM · TESTABILE NEL DUEL LAB · DA VALIDARE IN DUELING NEXUS**. Non segnare VERIFIED prima del test completo.
+- Verifiche prioritarie: legalità della distruzione di Monkeyboard nella Pendulum Zone tramite Butler; destinazione di Butler distrutto da Override con Scale occupate; trigger di Arc; concessione e risoluzione della Pendulum Summon aggiuntiva; materiali Fusion Arc + Dissolver.
