@@ -628,3 +628,13 @@ button:disabled{cursor:not-allowed}
 .duel-combo-option.is-scouting{opacity:.55;cursor:not-allowed}
 .duel-combo-option.is-scouting .duel-combo-option-status{color:var(--muted)}
 @media(max-width:520px){.duel-combo-selector{padding:10px}.duel-combo-selector-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.duel-combo-option{min-height:70px}}
+
+.field-banished{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:0;padding:10px;border:1px solid #53627a;border-radius:10px;background:#111d2e}
+.field-banished>b,.field-extra-faceup>b{font-size:10px;font-weight:900;letter-spacing:.08em;color:#e8c477}
+.field-banished>span,.field-extra-faceup>span{font-size:10px;color:#aab8cb}
+.field-banished .duel-zone-cards,.field-extra-faceup .duel-zone-cards{display:flex;flex:1 1 auto;flex-wrap:wrap;align-items:flex-start;gap:6px;min-width:0;min-height:74px;max-height:180px;overflow:auto;padding:5px 2px}
+.field-banished .duel-card,.field-extra-faceup .duel-card{flex:0 0 58px;min-width:58px;min-height:0}
+.field-banished .duel-card img,.field-banished .duel-card .duel-card-fallback,.field-extra-faceup .duel-card img,.field-extra-faceup .duel-card .duel-card-fallback{width:50px;height:72px}
+.field-banished>button,.field-extra-faceup>button{align-self:flex-start;min-height:36px;padding:7px 10px}
+.duel-card-add-hand{background:#294b39!important;border-color:#789b77!important;color:#f0f7ed!important}
+.duel-card-add-hand[hidden]{display:none!important}
