@@ -694,3 +694,9 @@ button:disabled{cursor:not-allowed}
     font-size:10px;
   }
 }
+
+
+/* Pendulum Zone scale badge: compact circular marker matching the face-up Extra Deck card badges. */
+.field-slot .duel-card.pendulum-zone-card{position:relative;overflow:visible}
+.field-slot .pendulum-scale-badge{position:absolute;top:2px;right:2px;z-index:3;display:grid;place-items:center;width:17px;height:17px;border:1px solid #f0d49a;border-radius:50%;background:linear-gradient(145deg,#e8c477,#a77b35);color:#171717;font-size:9px;font-weight:900;line-height:1;box-shadow:0 1px 4px #000b;pointer-events:none}
+@media(max-width:650px){.field-slot .pendulum-scale-badge{top:1px;right:1px;width:14px;height:14px;font-size:8px}}
