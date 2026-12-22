@@ -261,7 +261,7 @@ function renderRevolutionInteractionTest(root){
   'Sky Iris':[
    ['Odd-Eyes Arc Pendulum Dragon','Sky Iris può distruggere Arc scoperto per cercare Odd-Eyes; la distruzione può attivare Arc.'],
    ['Astrograph Sorcerer','La distruzione di una carta controllata tramite Sky Iris può abilitare Astrograph dalla mano.'],
-   ['Odd-Eyes Revolution Dragon','Sky Iris può cercare Odd-Eyes, ma non Revolution tramite il suo effetto se il testo richiede una carta Odd-Eyes diversa? Verifica il target e la formulazione vigente.']
+   ['Odd-Eyes Revolution Dragon','Sky Iris può cercare una carta Odd-Eyes, quindi Revolution è un target valido se il testo aggiornato e le condizioni di attivazione sono rispettati.']
   ],
   'Primite Lordly Lode':[
    ['Primite Roar','Lode cerca una carta Primite diversa: Roar è un’opzione di protezione/estensione.'],
