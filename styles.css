@@ -775,3 +775,10 @@ button:disabled{cursor:not-allowed}
 .rev-picker-option span{font-size:11px;font-weight:800;line-height:1.3}
 .rev-picker-option small{font-size:9px;color:var(--muted)}
 .rev-picker-empty{margin:0;padding:12px;color:var(--muted);font-size:10px}
+
+
+/* Reliable native card selector for the interaction map (mobile/iOS friendly). */
+.rev-card-picker>select{display:block;width:100%;min-width:0;min-height:48px;padding:11px 38px 11px 12px;border:1px solid #53627a;border-radius:10px;background-color:#111d2e;color:var(--text);font:inherit;font-size:13px;font-weight:750;line-height:1.35;appearance:auto;-webkit-appearance:menulist;}
+.rev-card-picker>select:focus{outline:2px solid #d5b16b;outline-offset:2px;border-color:#d5b16b}
+.rev-card-picker>select optgroup{font-weight:850}
+.rev-card-picker>select option{background:#111d2e;color:#f2f5fb;font-size:13px}
