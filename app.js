@@ -140,41 +140,219 @@ function renderComboTrainingSelector(){
 function renderRevolutionInteractionTest(root){
  const imageFor=name=>(typeof duelImages!=='undefined'&&duelImages?duelImages[name]:null);
  const cardImage=name=>{const src=imageFor(name);return src?'<img src="'+esc(src)+'" alt="'+esc(name)+'">':'<span class="rev-map-card-fallback">'+esc(name.charAt(0))+'</span>'};
- const cardNode=(name,meta,key)=>'<button type="button" class="rev-map-card '+(revolutionExpandedNode===key?'is-expanded':'')+'" data-rev-node="'+key+'" aria-expanded="'+(revolutionExpandedNode===key?'true':'false')+'">'+cardImage(name)+'<span class="rev-map-card-copy"><b>'+esc(name)+'</b><small>'+esc(meta)+'</small><em>'+(revolutionExpandedNode===key?'Chiudi cascata':'Apri cascata')+' ↓</em></span><span class="rev-map-chevron">'+(revolutionExpandedNode===key?'−':'+')+'</span></button>';
- const revBranches={
-  arc:'<div class="rev-branch-detail"><span class="rev-branch-kicker">RAMO · SCALA 8</span><h3>Revolution + Arc Pendulum</h3><ol><li>Revolution Dragon viene cercato e aggiunto alla mano.</li><li>Arc Pendulum può essere attivato in una Pendulum Zone.</li><li>Se Revolution viene successivamente attivato come Pendulum e si distrugge per evocare un Dragon Fusion, Synchro o Xyz dal Cimitero, Arc vede la distruzione della carta Odd-Eyes scoperta che controlli.</li><li>Dopo la risoluzione, Arc può attivarsi e Evocare Specialmente 1 mostro Odd-Eyes dalla mano, Deck o Cimitero.</li></ol><div class="rev-result"><b>Risultato potenziale</b><span>Recupero di una risorsa dall’Extra Deck + una Special Summon Odd-Eyes aggiuntiva.</span></div><small class="rev-caveat">La linea richiede Revolution in Pendulum Zone e un Dragon Fusion/Synchro/Xyz valido nel Cimitero. Non è una combo autonoma: va verificata con le risorse reali del campo.</small></div>',
-  persona:'<div class="rev-branch-detail"><span class="rev-branch-kicker">RAMO · SCALA 1</span><h3>Revolution + Persona Dragon</h3><ol><li>Revolution aggiunge Persona Dragon dal Deck alla mano.</li><li>Persona può essere attivato nella Pendulum Zone come Scala 1 oppure Evocato nella Monster Zone tramite Pendulum Summon.</li><li>Se è nella Monster Zone, il suo Effetto Rapido può scegliere come bersaglio un mostro scoperto sul Terreno Evocato Specialmente dall’Extra Deck.</li><li>Gli effetti di quel mostro vengono annullati fino alla fine del turno.</li></ol><div class="rev-result"><b>Risultato potenziale</b><span>Accesso alla Scala 1 oppure un’interazione di negazione contro un mostro dell’Extra Deck.</span></div><small class="rev-caveat">La negazione richiede Persona nella Monster Zone e un bersaglio scoperto Evocato Specialmente dall’Extra Deck.</small></div>',
-  mirage:'<div class="rev-branch-detail"><span class="rev-branch-kicker">RAMO · SCALA 8</span><h3>Revolution + Mirage Dragon</h3><ol><li>Revolution aggiunge Mirage Dragon dal Deck alla mano.</li><li>Mirage può essere attivato nella Pendulum Zone come Scala 8 oppure Evocato nella Monster Zone.</li><li>Se è nella Monster Zone e hai una carta Odd-Eyes nella Pendulum Zone, il suo Effetto Rapido può proteggere un mostro Odd-Eyes che controlli dalla prima distruzione in battaglia o per effetto in quel turno.</li><li>Come Pendulum Effect, se un Mostro Pendulum Odd-Eyes scoperto che controlli viene distrutto, può sostituire una carta nella Pendulum Zone con un Odd-Eyes Pendulum scoperto dall’Extra Deck.</li></ol><div class="rev-result"><b>Risultato potenziale</b><span>Protezione del campo oppure ricostruzione delle scale usando l’Extra Deck.</span></div><small class="rev-caveat">I due effetti sono distinti: l’effetto di protezione richiede Mirage nella Monster Zone; l’effetto di ricostruzione richiede Mirage nella Pendulum Zone.</small></div>',
-  revolution:'<div class="rev-branch-detail"><span class="rev-branch-kicker">RAMO ALTERNATIVO · SCALA 12</span><h3>Effetto Pendulum di Revolution</h3><ol><li>Attiva Revolution Dragon nella Pendulum Zone.</li><li>Il suo effetto impedisce di Pendulum Evocare mostri che non siano Dragon. Questa restrizione non può essere annullata.</li><li>Scegli come bersaglio 1 Dragon Fusion, Synchro o Xyz nel tuo Cimitero.</li><li>Distruggi Revolution e, se lo fai, Evoca Specialmente il mostro scelto.</li></ol><div class="rev-result"><b>Risultato potenziale</b><span>Recupero di un Dragon dall’Extra Deck tramite il Cimitero e attivazione di eventuali effetti che osservano la distruzione di una carta Odd-Eyes scoperta.</span></div><small class="rev-caveat">La carta evocata deve essere un Dragon Fusion, Synchro o Xyz già presente nel Cimitero e correttamente evocabile.</small></div>'
+ const cards=[
+  ['Performapal Skullcrobat Joker','Starter · Searcher','Main Deck'],
+  ['Performapal Monkeyboard','Starter · Searcher','Main Deck'],
+  ['Performapal Pendulum Sorcerer','Extender · Searcher','Main Deck'],
+  ['Performapal Odd-Eyes Seer','Extender · Recovery','Main Deck'],
+  ['Odd-Eyes Arc Pendulum Dragon','Payoff · Special Summon','Main Deck'],
+  ['Odd-Eyes Revolution Dragon','Searcher · Recovery','Main Deck'],
+  ['Odd-Eyes Persona Dragon','Interazione · Negazione','Main Deck'],
+  ['Odd-Eyes Mirage Dragon','Protezione · Scale','Main Deck'],
+  ['Astrograph Sorcerer','Extender · Searcher','Main Deck'],
+  ['Performapal Odd-Eyes Dissolver','Fusion enabler','Main Deck'],
+  ['Performapal Odd-Eyes Synchron','Tuner · Synchro','Main Deck'],
+  ['Performapal Odd-Eyes Butler','Extender · Recovery','Main Deck'],
+  ['Performapal Odd-Eyes Valet','Setup · Extender','Main Deck'],
+  ['Performapal Gentrude','Scala · Searcher','Main Deck'],
+  ['Performapal Ladyange','Scala · Supporto','Main Deck'],
+  ['Sky Iris','Searcher · Enabler','Spell/Trap'],
+  ['Primite Lordly Lode','Starter · Searcher','Primite'],
+  ['Primite Roar','Protezione · Extender','Primite'],
+  ['Primite Drillbeam','Interazione · Rimozione','Primite'],
+  ['Odd-Eyes Vortex Dragon','Fusion payoff · Negazione','Extra Deck'],
+  ['Chaos Angel','Synchro payoff','Extra Deck'],
+  ['Odd-Eyes Solblaze Dragon','Synchro payoff','Extra Deck'],
+  ['Odd-Eyes Rebellion Dragon','Xyz payoff','Extra Deck'],
+  ['Odd-Eyes Absolute Dragon','Xyz bridge','Extra Deck'],
+  ['Odd-Eyes Raging Dragon','Xyz payoff','Extra Deck'],
+  ['Odd-Eyes Rebellion Dragon Overlord','Xyz payoff','Extra Deck'],
+  ["Raider's Knight",'Xyz bridge','Extra Deck'],
+  ['Arc Rebellion Xyz Dragon','OTK payoff','Extra Deck'],
+  ['I:P Masquerena','Link enabler','Extra Deck'],
+  ['Accesscode Talker','Link payoff','Extra Deck'],
+  ['Beyond the Pendulum','Link · Pendulum enabler','Extra Deck'],
+  ['Exceed the Pendulum','Link · Extender','Extra Deck'],
+  ['S:P Little Knight','Link interaction','Extra Deck'],
+  ['Odd-Eyes Override Dragon','Pendulum payoff','Extra Deck']
+ ];
+ const relations={
+  'Performapal Skullcrobat Joker':[
+   ['Performapal Monkeyboard','Entrambi sono accessi al pacchetto Performapal. Joker richiede la Normal Summon; Monkeyboard richiede l’attivazione nella Pendulum Zone e la condizione di non controllare mostri per la ricerca.'],
+   ['Performapal Odd-Eyes Seer','Target di ricerca flessibile: permette di impostare scale/risorse e sviluppare il ramo di recupero.'],
+   ['Odd-Eyes Revolution Dragon','Target Odd-Eyes che può trasformare Joker in accesso a un secondo search, pagando il costo dell’effetto di Revolution.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Target di ricerca che diventa payoff solo quando una carta Odd-Eyes scoperta che controlli viene effettivamente distrutta.'],
+   ['Performapal Pendulum Sorcerer','Target Performapal che può convertire una Special Summon e la distruzione di carte proprie in ulteriori ricerche.']
+  ],
+  'Performapal Monkeyboard':[
+   ['Performapal Skullcrobat Joker','Monkeyboard può cercare Joker come Performapal di Livello 4 o inferiore; la Normal Summon resta necessaria per il suo search.'],
+   ['Performapal Pendulum Sorcerer','Target Performapal di Livello 4 o inferiore: accesso a un extender dopo aver risolto l’effetto Pendulum di Monkeyboard.'],
+   ['Performapal Gentrude','Pezzo di scala e di accesso al pacchetto Performapal; la scelta dipende dalla scala opposta e dalle risorse già disponibili.'],
+   ['Performapal Ladyange','Pezzo di scala alternativo; valuta il suo effetto dalla mano e la coppia di scale prima della ricerca.']
+  ],
+  'Performapal Pendulum Sorcerer':[
+   ['Odd-Eyes Arc Pendulum Dragon','Se Sorcerer distrugge Arc scoperto, la distruzione può soddisfare il trigger Pendulum di Arc.'],
+   ['Astrograph Sorcerer','Una distruzione effettuata da Sorcerer può soddisfare la condizione di Astrograph; controlla timing, catena e carta distrutta.'],
+   ['Sky Iris','Entrambi convertono carte proprie in vantaggio. Pianifica l’ordine per non consumare la stessa risorsa senza beneficio.'],
+   ['Performapal Odd-Eyes Seer','Seer è un possibile pezzo Performapal da cercare con Sorcerer, se il numero di carte effettivamente distrutte lo consente.']
+  ],
+  'Performapal Odd-Eyes Seer':[
+   ['Odd-Eyes Arc Pendulum Dragon','Seer è un mostro Odd-Eyes: la sua distruzione scoperta può attivare Arc se Arc è nella Pendulum Zone.'],
+   ['Astrograph Sorcerer','La distruzione di Seer può soddisfare la condizione di Astrograph dalla mano.'],
+   ['Performapal Odd-Eyes Butler','Seer può contribuire alla gestione delle risorse Pendulum/Odd-Eyes e al setup del Cimitero.'],
+   ['Odd-Eyes Revolution Dragon','Revolution può cercare Seer come Dragon Pendulum di Livello 8 o inferiore.']
+  ],
+  'Odd-Eyes Arc Pendulum Dragon':[
+   ['Performapal Pendulum Sorcerer','Sorcerer può distruggere Arc come carta controllata; la distruzione effettiva può attivare il suo effetto Pendulum.'],
+   ['Sky Iris','Sky Iris può distruggere una carta controllata per cercare Odd-Eyes; se la carta distrutta è Arc scoperto, può generare anche la sua Special Summon.'],
+   ['Astrograph Sorcerer','La distruzione di Arc può fornire ad Astrograph la condizione per evocarsi e cercare una carta con lo stesso nome di una carta distrutta.'],
+   ['Odd-Eyes Revolution Dragon','Revolution può cercare Arc e, come Pendulum, può distruggersi per evocare un Dragon Fusion/Synchro/Xyz dal Cimitero.']
+  ],
+  'Odd-Eyes Revolution Dragon':[
+   ['Odd-Eyes Arc Pendulum Dragon','Effetto mostro: scartalo e paga 500 LP per cercare un Dragon Pendulum di Livello 8 o inferiore, come Arc.'],
+   ['Odd-Eyes Persona Dragon','Target per accedere alla Scala 1 o a un’interazione di negazione dalla Monster Zone.'],
+   ['Odd-Eyes Mirage Dragon','Target di Scala 8 e protezione/ricostruzione delle scale, a seconda della zona in cui viene usato.'],
+   ['Odd-Eyes Vortex Dragon','Effetto Pendulum: distruggendo Revolution puoi evocare un Dragon Fusion/Synchro/Xyz dal Cimitero; Vortex deve essere già lì ed essere correttamente evocabile.']
+  ],
+  'Odd-Eyes Persona Dragon':[
+   ['Odd-Eyes Revolution Dragon','Revolution può cercare Persona come Dragon Pendulum di Livello 8 o inferiore.'],
+   ['Odd-Eyes Vortex Dragon','Persona e Vortex sono interazioni distinte: Persona annulla gli effetti di un mostro scoperto evocato dall’Extra Deck; Vortex può negare un’attivazione.'],
+   ['I:P Masquerena','Persona può scegliere I:P se è scoperta ed è stata evocata dall’Extra Deck; non impedisce l’attivazione prima che il bersaglio sia scelto.'],
+   ['S:P Little Knight','Persona può annullare gli effetti di S:P se il requisito del bersaglio è soddisfatto.']
+  ],
+  'Odd-Eyes Mirage Dragon':[
+   ['Odd-Eyes Arc Pendulum Dragon','Mirage può proteggere un Odd-Eyes dalla prima distruzione; Arc invece premia una distruzione effettiva. Sono piani diversi.'],
+   ['Odd-Eyes Revolution Dragon','Revolution può cercare Mirage come Dragon Pendulum di Livello 8 o inferiore.'],
+   ['Performapal Gentrude','Mirage offre una scala alta alternativa: confronta la scala disponibile prima di scegliere Gentrude.']
+  ],
+  'Astrograph Sorcerer':[
+   ['Performapal Pendulum Sorcerer','La distruzione di una o più carte controllate tramite Sorcerer può abilitare Astrograph dalla mano.'],
+   ['Odd-Eyes Arc Pendulum Dragon','La stessa distruzione può attivare Arc se la carta distrutta è un Odd-Eyes scoperto che controlli.'],
+   ['Sky Iris','La distruzione effettuata da Sky Iris può soddisfare la condizione di Astrograph, oltre a risolvere la ricerca Odd-Eyes di Sky Iris.']
+  ],
+  'Performapal Odd-Eyes Dissolver':[
+   ['Odd-Eyes Vortex Dragon','Dissolver è un accesso alla Fusion Summon di Vortex; verifica i materiali e le condizioni effettive prima di contare il payoff.'],
+   ['Performapal Odd-Eyes Seer','Seer può contribuire alle risorse Pendulum/Odd-Eyes da preparare prima della linea Fusion.'],
+   ['Odd-Eyes Arc Pendulum Dragon','La gestione di Arc come materiale o carta distrutta va valutata separatamente: la Fusione non attiva Arc se non avviene una distruzione valida.']
+  ],
+  'Performapal Odd-Eyes Synchron':[
+   ['Odd-Eyes Solblaze Dragon','Synchron è il Tuner del pacchetto; Solblaze è un payoff Synchro da valutare con i Livelli/materiali realmente disponibili.'],
+   ['Chaos Angel','Possibile payoff Synchro solo se i materiali e i Livelli soddisfano i requisiti di Chaos Angel.'],
+   ['Performapal Odd-Eyes Valet','Valet e Synchron possono contribuire a una linea Synchro; verifica il setup e i Livelli prima di considerarla valida.']
+  ],
+  'Performapal Odd-Eyes Butler':[
+   ['Performapal Odd-Eyes Seer','Butler e Seer partecipano alla gestione delle risorse Pendulum/Odd-Eyes; la linea dipende da come Butler raggiunge il Cimitero e dai target validi.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Una Special Summon di Odd-Eyes tramite Butler non attiva Arc da sola: serve una distruzione valida mentre Arc è nella Pendulum Zone.']
+  ],
+  'Performapal Odd-Eyes Valet':[
+   ['Performapal Odd-Eyes Synchron','Valet può preparare il setup per una linea Synchro; verifica l’effetto applicabile e i Livelli sul campo.'],
+   ['Odd-Eyes Solblaze Dragon','Payoff Synchro possibile solo dopo aver soddisfatto i requisiti di materiali e Livello.']
+  ],
+  'Performapal Gentrude':[
+   ['Performapal Ladyange','I due mostri possono comporre una coppia di scale; controlla le scale effettive e le condizioni di attivazione.'],
+   ['Performapal Monkeyboard','Monkeyboard può cercare Gentrude se il requisito di Livello è soddisfatto.'],
+   ['Odd-Eyes Mirage Dragon','Mirage è una scala alta alternativa; la scelta dipende dalla scala bassa e dalla linea desiderata.']
+  ],
+  'Performapal Ladyange':[
+   ['Performapal Gentrude','I due mostri possono completare la coppia di scale; valuta anche l’effetto di Ladyange dalla mano.'],
+   ['Performapal Monkeyboard','Monkeyboard può cercare Ladyange come Performapal di Livello 4 o inferiore.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Arc offre una scala alta alternativa e un payoff di distruzione; non è intercambiabile con Ladyange in ogni linea.']
+  ],
+  'Sky Iris':[
+   ['Odd-Eyes Arc Pendulum Dragon','Sky Iris può distruggere Arc scoperto per cercare Odd-Eyes; la distruzione può attivare Arc.'],
+   ['Astrograph Sorcerer','La distruzione di una carta controllata tramite Sky Iris può abilitare Astrograph dalla mano.'],
+   ['Odd-Eyes Revolution Dragon','Sky Iris può cercare Odd-Eyes, ma non Revolution tramite il suo effetto se il testo richiede una carta Odd-Eyes diversa? Verifica il target e la formulazione vigente.']
+  ],
+  'Primite Lordly Lode':[
+   ['Primite Roar','Lode cerca una carta Primite diversa: Roar è un’opzione di protezione/estensione.'],
+   ['Primite Drillbeam','Lode può cercare Drillbeam per preparare un’interazione, nel rispetto delle condizioni di attivazione.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Arc è un Mostro Normale Pendulum e può essere rilevante per gli effetti Primite che richiedono un Mostro Normale; verifica la zona richiesta.']
+  ],
+  'Primite Roar':[
+   ['Primite Lordly Lode','Lode fornisce accesso a Roar come scelta del sub-engine.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Arc è un Mostro Normale e può essere dichiarato/evocato se i requisiti di Roar sono soddisfatti.'],
+   ['Primite Drillbeam','Roar e Drillbeam coprono funzioni diverse: protezione/estensione e interruzione.']
+  ],
+  'Primite Drillbeam':[
+   ['Primite Lordly Lode','Lode può cercare Drillbeam per preparare una risposta.'],
+   ['Primite Roar','Drillbeam offre rimozione/annullamento, mentre Roar offre protezione/estensione.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Arc è un Mostro Normale Pendulum e può essere rilevante per la condizione alternativa di reveal, secondo la zona richiesta dal testo.']
+  ],
+  'Odd-Eyes Vortex Dragon':[
+   ['Performapal Odd-Eyes Dissolver','Dissolver è il principale accesso Fusion presente nella Main Deck V01 per arrivare a Vortex.'],
+   ['Odd-Eyes Absolute Dragon','Absolute può evocare un Odd-Eyes dall’Extra Deck quando lascia il Terreno; Vortex è un possibile target se correttamente evocabile.'],
+   ['I:P Masquerena','Vortex e I:P possono coesistere come interazioni dell’End Board, se la linea produce materiali e risorse sufficienti.']
+  ],
+  'Chaos Angel':[
+   ['Performapal Odd-Eyes Synchron','Synchron è il Tuner della lista; controlla che i materiali e i Livelli soddisfino la procedura di Synchro Summon.'],
+   ['Performapal Odd-Eyes Valet','Valet può contribuire al setup Synchro, ma la linea non è garantita senza verificare i Livelli.']
+  ],
+  'Odd-Eyes Solblaze Dragon':[
+   ['Performapal Odd-Eyes Synchron','Payoff Synchro del pacchetto: la presenza di Synchron non basta da sola, servono materiali/Livelli corretti.'],
+   ['Performapal Odd-Eyes Valet','Valet può contribuire a preparare la Synchro Summon in una linea che soddisfi i requisiti.']
+  ],
+  'Odd-Eyes Rebellion Dragon':[
+   ["Raider's Knight",'Raider’s Knight è il ponte Xyz della linea; verifica i materiali e il Rango richiesto.'],
+   ['Odd-Eyes Rebellion Dragon Overlord','Rebellion può essere una base della linea Xyz di evoluzione se i requisiti di Overlord sono rispettati.']
+  ],
+  'Odd-Eyes Absolute Dragon':[
+   ['Odd-Eyes Vortex Dragon','Quando Absolute lascia il Terreno, può evocare un Odd-Eyes dall’Extra Deck; Vortex è un possibile target se è correttamente evocabile.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Absolute può inserirsi in linee Xyz che trasformano materiali Pendulum in un accesso a Odd-Eyes dall’Extra Deck.']
+  ],
+  'Odd-Eyes Raging Dragon':[
+   ['Odd-Eyes Rebellion Dragon Overlord','Overlord è un possibile ponte/strumento di accesso nella famiglia Rebellion; i requisiti di evocazione vanno verificati.'],
+   ["Raider's Knight",'La linea Xyz deve rispettare Rango, materiali e condizioni di Raider’s Knight.']
+  ],
+  'Odd-Eyes Rebellion Dragon Overlord':[
+   ['Odd-Eyes Rebellion Dragon','Le due carte appartengono alla linea Xyz Rebellion; verifica il metodo di evocazione e i materiali richiesti da Overlord.'],
+   ["Raider's Knight",'Raider’s Knight può fungere da ponte per una linea Xyz, ma non rende automaticamente legale l’evocazione di Overlord.']
+  ],
+  "Raider's Knight":[
+   ['Arc Rebellion Xyz Dragon','Raider’s Knight può trasformarsi in un Xyz DARK di Rango superiore come Arc Rebellion, rispettando il testo e le condizioni.'],
+   ['Odd-Eyes Rebellion Dragon','La famiglia Rebellion è il ramo Xyz di pressione della lista.']
+  ],
+  'Arc Rebellion Xyz Dragon':[
+   ["Raider's Knight",'Raider’s Knight è il ponte diretto verso Arc Rebellion quando sono rispettati i requisiti.'],
+   ['Odd-Eyes Rebellion Dragon','Payoff di chiusura del ramo Xyz Rebellion.']
+  ],
+  'I:P Masquerena':[
+   ['S:P Little Knight','Durante il turno avversario, I:P può usare i materiali disponibili per una Link Summon come S:P, rispettandone i requisiti.'],
+   ['Accesscode Talker','I:P può contribuire a una successiva linea Link, ma Accesscode richiede materiali Link adeguati e una finestra di evocazione valida.']
+  ],
+  'Accesscode Talker':[
+   ['Beyond the Pendulum','Beyond può contribuire al conteggio Link/materiali per Accesscode se la linea produce altri mostri richiesti.'],
+   ['I:P Masquerena','I:P può essere materiale Link, ma la linea deve rispettare i requisiti di Accesscode e la sua procedura.']
+  ],
+  'Beyond the Pendulum':[
+   ['Exceed the Pendulum','Beyond è un Link di setup; Exceed può proseguire il ramo Link/Pendulum con le risorse corrette.'],
+   ['Performapal Odd-Eyes Seer','Beyond può cercare un Mostro Pendulum; Seer è uno dei target Pendulum presenti nella lista.'],
+   ['Accesscode Talker','Beyond può essere materiale/parte del conteggio Link per un payoff Link successivo.']
+  ],
+  'Exceed the Pendulum':[
+   ['Beyond the Pendulum','I due Link Pendulum possono essere sequenziati nella linea di sviluppo, nel rispetto dei materiali.'],
+   ['Odd-Eyes Arc Pendulum Dragon','Exceed supporta il recupero/sviluppo Pendulum; Arc può essere una risorsa del piano Pendulum.']
+  ],
+  'S:P Little Knight':[
+   ['I:P Masquerena','I:P può effettuare la Link Summon di S:P durante il turno avversario se i materiali sono disponibili.'],
+   ['Odd-Eyes Persona Dragon','Persona può annullare gli effetti di S:P se questa è scoperta ed è stata evocata dall’Extra Deck.']
+  ],
+  'Odd-Eyes Override Dragon':[
+   ['Odd-Eyes Arc Pendulum Dragon','Entrambi appartengono al pacchetto Odd-Eyes Pendulum; la loro coesistenza dipende dalle scale e dalla linea.'],
+   ['Performapal Odd-Eyes Seer','Seer contribuisce al setup/riciclo Pendulum che può alimentare ulteriori evocazioni.']
+  ]
  };
- const jokerBranches={
-  seer:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · PERFORMAPAL / ODD-EYES</span><h3>Performapal Odd-Eyes Seer</h3><ol><li>Joker viene Evocato Normalmente e il suo effetto aggiunge Seer dal Deck alla mano.</li><li>Seer è un Mostro Pendulum: può essere usato come carta nella Pendulum Zone oppure come mostro, rispettando le condizioni del suo effetto.</li><li>La sua presenza amplia le opzioni di setup e di recupero delle risorse Pendulum/Odd-Eyes.</li><li>La scelta tra attivarlo come scala o conservarlo come mostro dipende dalla scala opposta e dalla linea che si vuole sviluppare.</li></ol><div class="rev-result"><b>Funzione nel percorso</b><span>Accesso a un pezzo flessibile dell’engine, utile per impostare le scale e proseguire la linea.</span></div><small class="rev-caveat">Non è una combo autonoma: prima di attivare Seer, verifica il testo Pendulum e le risorse già disponibili.</small></div>',
-  revolution:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · ODD-EYES</span><h3>Odd-Eyes Revolution Dragon</h3><ol><li>Joker cerca Revolution Dragon direttamente dal Deck, perché è un mostro “Odd-Eyes”.</li><li>Revolution può essere scartato dalla mano pagando 500 LP per aggiungere un Mostro Pendulum Drago di Livello 8 o inferiore.</li><li>Tra i target presenti nel deck v01 ci sono Odd-Eyes Arc Pendulum Dragon, Odd-Eyes Persona Dragon e Odd-Eyes Mirage Dragon.</li><li>La scelta del target determina il ramo successivo: payoff di distruzione, accesso alla Scala 1 o protezione/ricostruzione delle scale.</li></ol><div class="rev-result"><b>Funzione nel percorso</b><span>Joker diventa accesso indiretto a un secondo search: un target Odd-Eyes scelto in base alla mano.</span></div><small class="rev-caveat">Il costo di 500 LP appartiene all’effetto di Revolution, non a quello di Joker.</small></div>',
-  arc:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · ODD-EYES</span><h3>Odd-Eyes Arc Pendulum Dragon</h3><ol><li>Joker aggiunge Arc Pendulum dal Deck alla mano.</li><li>Arc può essere attivato come Scala 8 nella Pendulum Zone.</li><li>Quando una carta Odd-Eyes scoperta che controlli viene distrutta, il suo effetto Pendulum può Evocare Specialmente un mostro Odd-Eyes dalla mano, Deck o Cimitero.</li><li>La distruzione deve essere effettiva: l’effetto non si attiva semplicemente perché una carta viene rimossa dalla Pendulum Zone senza essere distrutta.</li></ol><div class="rev-result"><b>Funzione nel percorso</b><span>Joker apre l’accesso al payoff di estensione basato sulla distruzione.</span></div><small class="rev-caveat">Arc deve essere nella Pendulum Zone quando si verifica la distruzione della carta Odd-Eyes scoperta che controlli.</small></div>',
-  monkeyboard:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · PERFORMAPAL</span><h3>Performapal Monkeyboard</h3><ol><li>Joker cerca Monkeyboard dal Deck.</li><li>Monkeyboard può essere attivato nella Pendulum Zone e, se non controlli mostri, il suo effetto Pendulum può aggiungere un Performapal di Livello 4 o inferiore dal Deck alla mano.</li><li>La ricerca permette di scegliere un Performapal adatto alla mano e alla scala opposta.</li><li>Nel deck v01 i target Performapal di Livello 4 o inferiore includono Joker, Pendulum Sorcerer e altri membri dell’engine: controlla sempre la legalità del target prima di risolvere.</li></ol><div class="rev-result"><b>Funzione nel percorso</b><span>Joker → Monkeyboard → accesso a un ulteriore Performapal di Livello 4 o inferiore.</span></div><small class="rev-caveat">L’effetto Pendulum di Monkeyboard richiede che tu non controlli mostri al momento della risoluzione.</small></div>',
-  sorcerer:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · PERFORMAPAL</span><h3>Performapal Pendulum Sorcerer</h3><ol><li>Joker può aggiungere Pendulum Sorcerer dal Deck alla mano.</li><li>Sorcerer è un mostro Pendulum di Livello 4 e può contribuire alla Pendulum Summon quando le scale lo consentono.</li><li>Il suo effetto mostro può convertire la distruzione di carte che controlli in accesso ad altri Performapal dal Deck.</li><li>Il timing e il numero di target dipendono da come Sorcerer è stato Evocato e da quante carte vengono effettivamente distrutte dal suo effetto.</li></ol><div class="rev-result"><b>Funzione nel percorso</b><span>Joker cerca un extender che può trasformare la presenza sul campo/scale in ulteriore vantaggio Performapal.</span></div><small class="rev-caveat">Verificare sempre condizioni e risoluzione del testo aggiornato di Sorcerer prima di contare le ricerche.</small></div>',
-  persona:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Odd-Eyes Persona Dragon</h3><p>Interazione difensiva: scegli questo target quando ti serve una risposta agli effetti di un mostro scoperto Evocato dall’Extra Deck. La sua utilità dipende dal matchup e dal modo in cui riesci a metterlo sul Terreno.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  mirage:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Odd-Eyes Mirage Dragon</h3><p>Target di protezione e gestione delle scale. Può proteggere un mostro Odd-Eyes dalla prima distruzione del turno; come carta Pendulum offre una linea di ricostruzione delle scale dopo una distruzione Pendulum.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  dissolver:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Performapal Odd-Eyes Dissolver</h3><p>Target orientato alla Fusione. Cercalo quando hai già accesso a mostri/materiali e alle scale necessarie per convertirlo in Odd-Eyes Vortex Dragon; da solo non costituisce una linea completa.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  synchron:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Performapal Odd-Eyes Synchron</h3><p>Target Tuner per linee Synchro. La scelta è sensata quando la mano e i Livelli disponibili permettono di costruire un Synchro, rispettando le condizioni del suo effetto.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  butler:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Performapal Odd-Eyes Butler</h3><p>Extender/riciclo. È più interessante quando puoi mandarlo al Cimitero e soddisfare la sua condizione di evocazione, spesso in combinazione con una carta Pendulum da bersagliare.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  valet:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Performapal Odd-Eyes Valet</h3><p>Pezzo di setup: può preparare una risorsa Performapal/Odd-Eyes dal Deck e modificare il proprio Livello. Cercalo quando la linea successiva sfrutta quel setup o una Synchro Summon.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  gentrude:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Performapal Gentrude</h3><p>Pezzo di scala e accesso al pacchetto Performapal. È una scelta contestuale quando ti serve una scala alta o vuoi sfruttare il suo effetto dopo che viene distrutto dalla Pendulum Zone.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>',
-  ladyange:'<div class="rev-branch-detail"><span class="rev-branch-kicker">TARGET · SITUAZIONALE</span><h3>Performapal Ladyange</h3><p>Pezzo di scala e risorsa di supporto. È utile quando serve completare la coppia di scale o sfruttare il suo effetto dalla mano; non è normalmente il target da scegliere senza considerare la scala opposta.</p><div class="rev-result"><b>Quando sceglierlo</b><span>Quando la mano iniziale e le risorse già disponibili rendono utile questa funzione specifica.</span></div><small class="rev-caveat">Target valido nella lista V01; la linea concreta va verificata in Dueling Nexus.</small></div>'
- };
- const picker='<div class="rev-card-picker"><span>SELEZIONA CARTA</span><div><button type="button" data-interaction-card="revolution" class="'+(interactionCardView==='revolution'?'active':'')+'">Revolution</button><button type="button" data-interaction-card="joker" class="'+(interactionCardView==='joker'?'active':'')+'">Skullcrobat Joker</button></div></div>';
- let content='';
- if(interactionCardView==='joker'){
-  const branches=jokerBranches;
-  content='<div class="rev-map-root-card">'+cardImage('Performapal Skullcrobat Joker')+'<div><span class="rev-branch-kicker">NODO PRINCIPALE · NORMAL SUMMON</span><h3>Performapal Skullcrobat Joker</h3><p>Se viene Evocato Normalmente: aggiungi dal Deck alla mano 1 mostro “Performapal”, “Magician” o “Odd-Eyes”, eccetto un altro Skullcrobat Joker.</p><span class="rev-map-tag">3 copie · V01 · STARTER</span></div></div><div class="rev-map-connector"><span></span><b>Normal Summon → ricerca 1 target valido</b><span></span></div><h3 class="rev-map-group-title">TARGET PRINCIPALI <small>5 carte · accesso al motore e alle linee</small></h3><div class="rev-map-branches">'+cardNode('Performapal Odd-Eyes Seer','Livello 6 · Scala 1 · 3 copie','seer')+cardNode('Odd-Eyes Revolution Dragon','Livello 7 · Scala 12 · 3 copie','revolution')+cardNode('Odd-Eyes Arc Pendulum Dragon','Livello 7 · Scala 8 · 3 copie','arc')+cardNode('Performapal Monkeyboard','Livello 6 · Scala 1 · 3 copie','monkeyboard')+cardNode('Performapal Pendulum Sorcerer','Livello 4 · Scala 2 · 1 copia','sorcerer')+'</div><h3 class="rev-map-group-title">TARGET SITUAZIONALI <small>8 carte · scelta in base alla mano e al piano</small></h3><div class="rev-map-branches">'+cardNode('Odd-Eyes Persona Dragon','1 copia · interazione','persona')+cardNode('Odd-Eyes Mirage Dragon','1 copia · protezione','mirage')+cardNode('Performapal Odd-Eyes Dissolver','1 copia · Fusione','dissolver')+cardNode('Performapal Odd-Eyes Synchron','1 copia · Synchro','synchron')+cardNode('Performapal Odd-Eyes Butler','1 copia · extender','butler')+cardNode('Performapal Odd-Eyes Valet','1 copia · setup','valet')+cardNode('Performapal Gentrude','1 copia · scala','gentrude')+cardNode('Performapal Ladyange','1 copia · scala/supporto','ladyange')+'</div>'+(revolutionExpandedNode&&branches[revolutionExpandedNode]?branches[revolutionExpandedNode]:'')+'<div class="rev-map-note">Tutti i 13 target presenti nella Main Deck V01 sono inclusi. “Principale” indica un accesso ricorrente al motore; “situazionale” indica una scelta che dipende dalla mano, dalle scale o dal risultato desiderato.</div>';
- }else{
-  const branches=revBranches;
-  content='<div class="rev-map-root-card">'+cardImage('Odd-Eyes Revolution Dragon')+'<div><span class="rev-branch-kicker">NODO PRINCIPALE · MAIN DECK</span><h3>Odd-Eyes Revolution Dragon</h3><p>Scarta questa carta e paga 500 LP: aggiungi dal Deck alla mano 1 Mostro Pendulum Drago di Livello 8 o inferiore.</p><span class="rev-map-tag">3 copie · V01</span></div></div><div class="rev-map-connector"><span></span><b>Ricerca un Dragon Pendulum di Livello 8 o inferiore</b><span></span></div><div class="rev-map-branches">'+cardNode('Odd-Eyes Arc Pendulum Dragon','Livello 7 · Scala 8 · 3 copie','arc')+cardNode('Odd-Eyes Persona Dragon','Livello 5 · Scala 1 · 1 copia','persona')+cardNode('Odd-Eyes Mirage Dragon','Livello 3 · Scala 8 · 1 copia','mirage')+'</div>'+(revolutionExpandedNode&&branches[revolutionExpandedNode]?branches[revolutionExpandedNode]:'')+'<button type="button" class="rev-secondary-node '+(revolutionExpandedNode==='revolution'?'is-expanded':'')+'" data-rev-node="revolution" aria-expanded="'+(revolutionExpandedNode==='revolution'?'true':'false')+'"><span><b>Odd-Eyes Revolution Dragon</b><small>Apri anche il suo effetto Pendulum · Scala 12</small></span><strong>'+(revolutionExpandedNode==='revolution'?'−':'+')+'</strong></button>'+(revolutionExpandedNode==='revolution'?branches.revolution:'');
- }
- root.innerHTML='<div class="duel-lab-tabs"><button type="button" data-duel-panel="field">Campo di duello</button><button type="button" class="active" data-duel-panel="interactions">Interazioni · TEST</button></div><section class="rev-interaction-test"><div class="eyebrow">DUEL LAB · LABORATORIO INTERAZIONI</div><h2>Mappa interazioni</h2><p class="rev-map-intro">Seleziona in alto la carta da esplorare. Ogni nodo può essere aperto per seguire la cascata delle interazioni.</p>'+picker+'<div class="rev-map-root">'+content+'</div><div class="rev-map-legend"><span><i class="rev-dot verified"></i> Effetto riportato dal testo carta</span><span><i class="rev-dot theory"></i> Linea strategica da testare nel simulatore</span></div></section>';
+ const selected=cards.find(c=>c[0]===interactionCardView)||cards[0];
+ const related=relations[selected[0]]||[];
+ const picker='<div class="rev-card-picker"><label for="interactionCardSearch">CERCA E SELEZIONA UNA CARTA</label><input id="interactionCardSearch" type="search" autocomplete="off" placeholder="Cerca per nome carta…" value="'+esc(interactionCardView)+'"><div class="rev-picker-results" id="interactionPickerResults"></div><small>'+cards.length+' carte engine e Extra Deck · staple escluse</small></div>';
+ const rootCard='<div class="rev-map-root-card">'+cardImage(selected[0])+'<div><span class="rev-branch-kicker">'+esc(selected[2].toUpperCase())+'</span><h3>'+esc(selected[0])+'</h3><p>'+esc(selected[1])+'</p><span class="rev-map-tag">ARC-V PENDULUM · V01</span></div></div>';
+ const branches=related.length?'<div class="rev-map-connector"><span></span><b>Relazioni dirette e ruoli nelle linee</b><span></span></div><div class="rev-map-branches">'+related.map((r,i)=>'<button type="button" class="rev-map-card" data-related-card="'+esc(r[0])+'">'+cardImage(r[0])+'<span class="rev-map-card-copy"><b>'+esc(r[0])+'</b><small>'+esc(r[1])+'</small><em>Apri la mappa di questa carta ↓</em></span><span class="rev-map-chevron">›</span></button>').join('')+'</div>':'<p class="rev-map-note">Nessuna relazione diretta documentata in questa versione della mappa.</p>';
+ const caveat='<div class="rev-map-note">La mappa distingue le relazioni tra carte dalle combo complete: una relazione non certifica da sola una linea legale o un End Board. Materiali, Livelli, costi, restrizioni e condizioni vanno verificati in Dueling Nexus. Sono escluse le staple e le handtrap generiche.</div>';
+ root.innerHTML='<div class="duel-lab-tabs"><button type="button" data-duel-panel="field">Campo di duello</button><button type="button" class="active" data-duel-panel="interactions">Interazioni · TEST</button></div><section class="rev-interaction-test"><div class="eyebrow">DUEL LAB · LABORATORIO INTERAZIONI</div><h2>Mappa interazioni</h2><p class="rev-map-intro">Esplora le carte che partecipano direttamente alle linee del deck. Cerca una carta e apri le relazioni per navigare nella cascata.</p>'+picker+'<div class="rev-map-root">'+rootCard+branches+caveat+'</div><div class="rev-map-legend"><span><i class="rev-dot verified"></i> Relazione basata sul ruolo/testo carta</span><span><i class="rev-dot theory"></i> Linea o combinazione da verificare</span></div></section>';
+ const results=root.querySelector('#interactionPickerResults'),search=root.querySelector('#interactionCardSearch');
+ const drawPicker=()=>{const q=search.value.trim().toLocaleLowerCase();const found=cards.filter(c=>(c[0]+' '+c[1]+' '+c[2]).toLocaleLowerCase().includes(q));results.innerHTML=found.length?found.map(c=>'<button type="button" class="rev-picker-option '+(c[0]===selected[0]?'active':'')+'" data-picker-card="'+esc(c[0])+'"><span>'+esc(c[0])+'</span><small>'+esc(c[1])+' · '+esc(c[2])+'</small></button>').join(''):'<p class="rev-picker-empty">Nessuna carta trovata.</p>';results.querySelectorAll('[data-picker-card]').forEach(b=>b.onclick=()=>{interactionCardView=b.dataset.pickerCard;revolutionExpandedNode='';renderRevolutionInteractionTest(root)})};
+ drawPicker();search.addEventListener('focus',()=>results.classList.add('is-open'));search.addEventListener('input',()=>{results.classList.add('is-open');drawPicker()});
+ root.querySelectorAll('[data-related-card]').forEach(b=>b.onclick=()=>{interactionCardView=b.dataset.relatedCard;revolutionExpandedNode='';renderRevolutionInteractionTest(root)});
  root.querySelectorAll('[data-duel-panel]').forEach(b=>b.onclick=()=>{duelPanelView=b.dataset.duelPanel;renderDuelSimulator()});
- root.querySelectorAll('[data-interaction-card]').forEach(b=>b.onclick=()=>{interactionCardView=b.dataset.interactionCard;revolutionExpandedNode='';renderRevolutionInteractionTest(root)});
- root.querySelectorAll('[data-rev-node]').forEach(b=>b.onclick=()=>{const key=b.dataset.revNode;revolutionExpandedNode=revolutionExpandedNode===key?'':key;renderRevolutionInteractionTest(root)});
 }
 function renderDuelSimulator(){
  const root=document.getElementById('duelSimulator')||document.getElementById('chapterContent');if(!root)return;if(duelPanelView==='interactions'){renderRevolutionInteractionTest(root);return}if(!duelState)createDuelState();
