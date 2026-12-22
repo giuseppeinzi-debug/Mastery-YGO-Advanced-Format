@@ -226,11 +226,11 @@
         },
         {
           "id": "v02",
-          "label": "3x",
+          "label": "V02",
           "status": "IN DEVELOPMENT",
-          "title": "Configurazione 3x",
-          "description": "Prossima evoluzione del deck: partire dalla struttura a tre copie e definire la lista completa prima di sostituire la baseline V01.",
-          "focus": "Costruzione e ottimizzazione della versione 3x",
+          "title": "Legendary Decks ARC-V · 3x",
+          "description": "Versione 3x dei Legendary Decks ARC-V.",
+          "focus": "Costruzione e ottimizzazione della configurazione 3x",
           "mainCount": null,
           "extraCount": null,
           "changes": []
