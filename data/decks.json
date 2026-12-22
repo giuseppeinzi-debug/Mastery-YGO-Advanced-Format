@@ -226,11 +226,11 @@
         },
         {
           "id": "v02",
-          "label": "V02",
+          "label": "3x",
           "status": "IN DEVELOPMENT",
-          "title": "Deck Upgrade",
-          "description": "Prossima evoluzione: rivedere la Main Deck, aumentare consistenza e qualità degli starter, ottimizzare engine e interazioni. Le modifiche verranno registrate rispetto alla V01.",
-          "focus": "Upgrade della Main Deck",
+          "title": "Configurazione 3x",
+          "description": "Prossima evoluzione del deck: partire dalla struttura a tre copie e definire la lista completa prima di sostituire la baseline V01.",
+          "focus": "Costruzione e ottimizzazione della versione 3x",
           "mainCount": null,
           "extraCount": null,
           "changes": []
