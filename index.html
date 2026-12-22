@@ -27,6 +27,33 @@
   <footer class="mobile-footer"><span>YGO ADVANCED MASTERY</span><span id="syncStatus">LIBRERIA</span></footer>
   <script>
     (function(){
+      try {
+        var url = new URL(window.location.href);
+        if (url.searchParams.get('repair') !== '1') {
+          url.searchParams.set('repair', '1');
+          var clean = function() {
+            if ('caches' in window) {
+              caches.keys().then(function(keys) {
+                return Promise.all(keys.map(function(key) { return caches.delete(key); }));
+              }).finally(function() { window.location.replace(url.toString()); });
+            } else {
+              window.location.replace(url.toString());
+            }
+          };
+          if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.getRegistrations().then(function(registrations) {
+              return Promise.all(registrations.map(function(registration) { return registration.unregister(); }));
+            }).then(clean).catch(clean);
+          } else {
+            clean();
+          }
+          return;
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <script>
+    (function(){
       var main=document.getElementById('main');
       var status=document.getElementById('syncStatus');
       if(status)status.textContent='HTML OK · AVVIO JS';
@@ -46,6 +73,6 @@
       },8000);
     })();
   </script>
-  <script src="app.js?v=20261223-67" onload="var s=document.getElementById('syncStatus');if(s&&s.textContent==='HTML OK · AVVIO JS')s.textContent='SCRIPT CARICATO'" onerror="var s=document.getElementById('syncStatus');if(s)s.textContent='SCRIPT NON CARICATO';document.getElementById('main').innerHTML='<section class=&quot;content-panel&quot;><h2>Impossibile caricare app.js</h2><p>Il browser non ha scaricato lo script dell’app.</p></section>'"></script>
+  <script src="app.js?v=20261223-68" onload="var s=document.getElementById('syncStatus');if(s&&s.textContent==='HTML OK · AVVIO JS')s.textContent='SCRIPT CARICATO'" onerror="var s=document.getElementById('syncStatus');if(s)s.textContent='SCRIPT NON CARICATO';document.getElementById('main').innerHTML='<section class=&quot;content-panel&quot;><h2>Impossibile caricare app.js</h2><p>Il browser non ha scaricato lo script dell’app.</p></section>'"></script>
 </body>
 </html>
