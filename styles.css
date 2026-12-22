@@ -782,3 +782,27 @@ button:disabled{cursor:not-allowed}
 .rev-card-picker>select:focus{outline:2px solid #d5b16b;outline-offset:2px;border-color:#d5b16b}
 .rev-card-picker>select optgroup{font-weight:850}
 .rev-card-picker>select option{background:#111d2e;color:#f2f5fb;font-size:13px}
+
+
+/* Strategic interaction guide: group cards by control, OTK and recovery plans. */
+.strategy-tabs{display:grid;grid-template-columns:1fr;gap:7px;margin:14px 0}
+.strategy-tabs button{padding:12px 13px;border:1px solid var(--line);border-radius:10px;background:var(--panel,#172338);color:var(--text);font-size:11px;font-weight:850;text-align:left}
+.strategy-tabs button.active{border-color:#d5b16b;background:#3a3427;color:#f5e8c8;box-shadow:inset 3px 0 #d5b16b}
+.strategy-intro{margin:0 0 18px;padding:13px;border:1px solid #8b7651;border-radius:11px;background:linear-gradient(145deg,#28344a,#182438)}
+.strategy-intro p{margin:9px 0 0;color:#e1e7ef;font-size:12px;line-height:1.55}
+.strategy-group{margin:18px 0 22px}
+.strategy-group-heading h3{margin:0 0 4px;font-size:15px}
+.strategy-group-heading p{margin:0 0 10px;color:var(--muted);font-size:10px;line-height:1.45}
+.strategy-card-list{display:flex;flex-direction:column;gap:8px}
+.strategy-card{display:flex;align-items:flex-start;gap:10px;min-width:0;padding:9px;border:1px solid var(--line);border-radius:11px;background:var(--panel,#172338)}
+.strategy-card>img,.strategy-card>.rev-map-card-fallback{width:46px;height:67px;flex:0 0 46px;object-fit:cover;border-radius:5px}
+.strategy-card-copy{display:flex;flex:1;flex-direction:column;gap:5px;min-width:0}
+.strategy-card-copy>b{font-size:11px;line-height:1.35;overflow-wrap:anywhere}
+.strategy-card-copy>small{color:var(--muted);font-size:9px}
+.strategy-card-copy details{margin-top:3px;border-top:1px solid var(--line);padding-top:7px}
+.strategy-card-copy summary{color:#d7b878;font-size:10px;font-weight:800;cursor:pointer}
+.strategy-card-copy ul{margin:8px 0 0;padding-left:16px;color:var(--text);font-size:10px;line-height:1.5}
+.strategy-card-copy li{margin:0 0 8px}
+.strategy-card-copy li b{color:#e5c986}
+.strategy-card-copy details p{font-size:10px;color:var(--muted)}
+@media(min-width:620px){.strategy-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}.strategy-tabs button{min-height:64px}.strategy-card-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}}
