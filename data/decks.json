@@ -460,7 +460,8 @@
               "description": "Da sviluppare · linee V02 non ancora ereditate dalla V01",
               "content": "<p class=\"note\"><strong>Sezione volutamente non compilata con le combo V01.</strong> La V02 ha una composizione diversa e non si assume che le sequenze precedenti restino valide o ottimali.</p><h3>Protocollo di sviluppo V02</h3><ol><li>Identificare gli starter e le mani iniziali autonome della nuova lista.</li><li>Verificare le linee con e senza Normal Summon.</li><li>Testare la resilienza alle handtrap più comuni.</li><li>Registrare materiali, zone, LP, carte residue e restrizioni.</li><li>Solo dopo la verifica, documentare outcome going first, going second e linee di recovery.</li></ol><h3>Stato</h3><p>Combo V02: da costruire.</p><p>End Board V02: da definire.</p><p>Linee Synchro: da sviluppare, inclusi Clear Wing Synchro Dragon e Chaos Angel.</p><p class=\"note\">Nessuna combo o End Board della V01 viene trasferita automaticamente come verificata nella V02.</p>"
             }
-          ]
+          ],
+          "trainingAvailable": false
         }
       ],
       "deckEvolution": {
