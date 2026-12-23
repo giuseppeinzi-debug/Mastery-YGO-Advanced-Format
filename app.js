@@ -35,11 +35,38 @@ function renderKnowledge(view){
   search.addEventListener('input',paint);status.addEventListener('change',paint);paint();
  }
 }
-function openDeck(id){currentView=null;currentDeck=library.decks.find(d=>d.id===id);currentChapter=null;selectedDeckVersion=selectedDeckVersions[id]||selectedDeckVersion||currentDeck?.versions?.find(v=>v.status==='CURRENT')?.id||currentDeck?.versions?.[0]?.id||null;renderNav();renderDeck()}function getActiveDeckChapters(d){return d?.versions?.find(v=>v.id===selectedDeckVersion)?.chapters||d?.chapters||[]}function renderDeck(){const base=library.decks.find(x=>x.id===currentDeck?.id)||currentDeck;const version=base?.versions?.find(v=>v.id===selectedDeckVersion);const d=version?.decklist?{...base,decklist:version.decklist,mainCount:version.mainCount??version.decklist.main.reduce((n,r)=>n+Number(r[1]||0),0),extraCount:version.extraCount??version.decklist.extra.reduce((n,r)=>n+Number(r[1]||0),0)}:base;currentDeck=d;const chapters=getActiveDeckChapters(base);main.innerHTML='<button class="back" id="homeBack">← Torna alla libreria</button><div class="deck-header '+(d.id==='arc-v-pendulum'?'deck-header-arcv':'')+'"><div><div class="eyebrow">'+esc(d.format)+' / DECK TOOL</div><h1>'+esc(d.name)+'</h1><p class="lead">'+esc(version?.description||d.subtitle)+'</p></div></div><div class="stats"><div class="stat"><strong>'+d.mainCount+'</strong><span>Main Deck</span></div><div class="stat"><strong>'+d.extraCount+'</strong><span>Extra Deck</span></div><div class="stat"><strong>'+(d.decklist?.side||[]).reduce((n,row)=>n+Number(row[1]||0),0)+' / 15</strong><span>Side Deck</span></div></div>'+'<div class="chapter-nav-wrap"><div class="chapter-nav-label">NAVIGA TRA I CAPITOLI</div><nav class="chapter-nav" aria-label="Navigazione capitoli">'+chapters.filter(c=>c.id!=='duel-simulator').map((c,i)=>'<button class="chapter-nav-button" type="button" data-chapter="'+c.id+'" aria-pressed="false"><span>'+String(i+1).padStart(2,'0')+'</span><b>'+esc(c.title)+'</b></button>').join('')+'</nav></div><div id="chapterContent" aria-live="polite"></div>';document.getElementById('homeBack').onclick=renderOverview;main.querySelectorAll('[data-chapter]').forEach(b=>b.onclick=()=>showChapter(b.dataset.chapter));if(d.id==='arc-v-pendulum'){fetch('data/card-images.json').then(r=>r.ok?r.json():{}).then(images=>{const src=images['Odd-Eyes Rebellion Dragon Overlord'];const hero=main.querySelector('.deck-header-arcv');if(src&&hero)hero.style.setProperty('--deck-cover-image','url("'+src+'")')}).catch(()=>{})}}async function enhanceCardEntries(root){
+function openDeck(id){currentView=null;currentDeck=library.decks.find(d=>d.id===id);currentChapter=null;selectedDeckVersion=selectedDeckVersions[id]||selectedDeckVersion||currentDeck?.versions?.find(v=>v.status==='CURRENT')?.id||currentDeck?.versions?.[0]?.id||null;renderNav();renderDeck()}function getActiveDeckChapters(d){return d?.versions?.find(v=>v.id===selectedDeckVersion)?.chapters||d?.chapters||[]}function renderDeck(){const base=library.decks.find(x=>x.id===currentDeck?.id)||currentDeck;const version=base?.versions?.find(v=>v.id===selectedDeckVersion);const d=version?.decklist?{...base,decklist:version.decklist,mainCount:version.mainCount??version.decklist.main.reduce((n,r)=>n+Number(r[1]||0),0),extraCount:version.extraCount??version.decklist.extra.reduce((n,r)=>n+Number(r[1]||0),0)}:base;currentDeck=d;const chapters=getActiveDeckChapters(base);main.innerHTML='<button class="back" id="homeBack">← Torna alla libreria</button><div class="deck-header '+(d.id==='arc-v-pendulum'?'deck-header-arcv':'')+'"><div><div class="eyebrow">'+esc(d.format)+' / DECK TOOL</div><h1>'+esc(d.name)+'</h1><p class="lead">'+esc(version?.description||d.subtitle)+'</p></div></div><div class="stats"><div class="stat"><strong>'+d.mainCount+'</strong><span>Main Deck</span></div><div class="stat"><strong>'+d.extraCount+'</strong><span>Extra Deck</span></div><div class="stat"><strong>'+(d.decklist?.side||[]).reduce((n,row)=>n+Number(row[1]||0),0)+' / 15</strong><span>Side Deck</span></div></div>'+'<div class="chapter-nav-wrap"><div class="chapter-nav-label">NAVIGA TRA I CAPITOLI</div><nav class="chapter-nav" aria-label="Navigazione capitoli">'+chapters.filter(c=>c.id!=='duel-simulator').map((c,i)=>'<button class="chapter-nav-button" type="button" data-chapter="'+c.id+'" aria-pressed="false"><span>'+String(i+1).padStart(2,'0')+'</span><b>'+esc(c.title)+'</b></button>').join('')+'</nav></div><div id="chapterContent" aria-live="polite"></div>';document.getElementById('homeBack').onclick=renderOverview;main.querySelectorAll('[data-chapter]').forEach(b=>b.onclick=()=>showChapter(b.dataset.chapter));if(d.id==='arc-v-pendulum'){fetch('data/card-images.json').then(r=>r.ok?r.json():{}).then(images=>{const src=images['Odd-Eyes Rebellion Dragon Overlord'];const hero=main.querySelector('.deck-header-arcv');if(src&&hero)hero.style.setProperty('--deck-cover-image','url("'+src+'")')}).catch(()=>{})}}const duelImageLookupPromises={};
+async function resolveCardImage(name){
+ if(duelImages?.[name])return duelImages[name];
+ if(duelImageLookupPromises[name])return duelImageLookupPromises[name];
+ duelImageLookupPromises[name]=(async()=>{
+  const cacheKey='ygo-card-image-v1:'+name;
+  try{const saved=localStorage.getItem(cacheKey);if(saved){const parsed=JSON.parse(saved);if(parsed?.url){duelImages=duelImages||{};duelImages[name]=parsed.url;return parsed.url}}}catch(e){}
+  try{
+   let response=await fetch('https://db.ygoprodeck.com/api/v7/cardinfo.php?name='+encodeURIComponent(name));
+   if(!response.ok)response=await fetch('https://db.ygoprodeck.com/api/v7/cardinfo.php?fname='+encodeURIComponent(name));
+   if(!response.ok)return null;
+   const json=await response.json();
+   const card=(json.data||[]).find(x=>x.name.toLowerCase()===name.toLowerCase())||(json.data||[])[0];
+   const url=card?.card_images?.[0]?.image_url_small||card?.card_images?.[0]?.image_url||null;
+   if(url){duelImages=duelImages||{};duelImages[name]=url;try{localStorage.setItem(cacheKey,JSON.stringify({url}))}catch(e){}}
+   return url;
+  }catch(error){console.warn('Card image lookup failed:',name,error);return null}
+ })();
+ return duelImageLookupPromises[name];
+}
+async function resolveMissingCardImages(names){
+ const unique=[...new Set(names)].filter(name=>!duelImages?.[name]);
+ let cursor=0;
+ const workers=Array.from({length:Math.min(4,unique.length)},async()=>{while(cursor<unique.length){const name=unique[cursor++];await resolveCardImage(name)}});
+ await Promise.all(workers);
+}
+async function enhanceCardEntries(root){
  const entries=[...root.querySelectorAll('.card-entry')];if(!entries.length)return;
  if(!root.querySelector('.card-role-legend')){const legend=document.createElement('p');legend.className='card-role-legend';legend.textContent='RUOLO NEL DECK · Le label descrivono la funzione strategica della carta in questa lista e nelle linee ARC-V Pendulum; non sono classificazioni assolute della carta.';root.prepend(legend)}
  let imageMap={},details={};
  try{const [ir,dr]=await Promise.all([fetch('data/card-images.json'),fetch('data/card-details.json')]);if(ir.ok)imageMap=await ir.json();if(dr.ok)details=await dr.json()}catch(e){console.warn('Dati carta non disponibili',e)}
+ const entryNames=entries.map(entry=>entry.querySelector('.card-entry-head h3')?.textContent.trim()).filter(Boolean);await resolveMissingCardImages(entryNames.filter(name=>!imageMap[name]));Object.assign(imageMap,duelImages||{});
  entries.forEach(entry=>{
   const heading=entry.querySelector('.card-entry-head h3');if(!heading)return;
   const name=heading.textContent.trim(),src=imageMap[name],detail=details[name],role=CARD_ROLE_LABELS[name];
@@ -445,9 +472,11 @@ async function openDuelSimulator(trainingIndex=null){
   renderDuelSimulator();
   if(!root.querySelector('.duel-toolbar'))throw new Error('Il simulatore non ha generato i suoi controlli.');
   // Card artwork is optional: never block the simulator while waiting for the image database.
-  fetch('data/card-images.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(images=>{
+  fetch('data/card-images.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(async images=>{
    if(!images||typeof images!=='object')return;
    duelImages=images;
+   const names=[...(currentDeck.decklist.main||[]),...(currentDeck.decklist.extra||[]),...(currentDeck.decklist.side||[])].map(row=>row[0]);
+   await resolveMissingCardImages(names);
    if(document.getElementById('duelSimulator')===root&&duelState)renderDuelSimulator();
   }).catch(error=>console.warn('Card images unavailable; simulator remains usable:',error));
  }catch(error){
