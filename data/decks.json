@@ -462,7 +462,22 @@
             }
           ]
         }
-      ]
+      ],
+      "deckEvolution": {
+        "summary": "Il deck evolve da una configurazione Pendulum di riferimento, costruita attorno al pacchetto Odd-Eyes / Performapal e alle sue linee di controllo e OTK, verso una struttura più densa e consistente. L'obiettivo delle nuove versioni è aumentare l'accesso al motore, liberare spazio per interazioni non-engine e adattare l'Extra Deck, senza trasferire automaticamente combo o End Board tra liste diverse.",
+        "steps": [
+          {
+            "version": "V01",
+            "title": "Baseline · Engine e identità",
+            "description": "La prima configurazione definisce il piano originale Odd-Eyes / Performapal, con pacchetto Primite e rami Xyz Rebellion. È la base di confronto per ogni evoluzione."
+          },
+          {
+            "version": "V02",
+            "title": "3x · Consistenza e interazione",
+            "description": "Il pacchetto Primite viene rimosso; aumenta la densità degli starter e dei pezzi centrali del motore, mentre Main e Side dedicano più spazio a handtrap e staple. L'Extra Deck si apre a nuove opzioni Link e Synchro. Combo ed End Board vengono sviluppate separatamente."
+          }
+        ]
+      }
     },
     {
       "id": "new-deck-template",
