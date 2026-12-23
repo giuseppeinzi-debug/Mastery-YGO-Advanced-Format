@@ -229,11 +229,238 @@
           "label": "V02",
           "status": "IN DEVELOPMENT",
           "title": "Legendary Decks ARC-V · 3x",
-          "description": "Versione 3x dei Legendary Decks ARC-V.",
-          "focus": "Costruzione e ottimizzazione della configurazione 3x",
-          "mainCount": null,
-          "extraCount": null,
-          "changes": []
+          "description": "Configurazione 3x con engine Odd-Eyes / Performapal più denso, pacchetto Primite rimosso e maggiore spazio dedicato a staple e handtrap.",
+          "focus": "Consistency · Engine density · Meta interaction",
+          "mainCount": 40,
+          "extraCount": 15,
+          "changes": [
+            "3x core Odd-Eyes / Performapal: Skullcrobat Joker, Monkeyboard, Arc Pendulum Dragon, Revolution Dragon e Seer.",
+            "Pacchetto Primite completamente rimosso: Lordly Lode, Roar e Drillbeam.",
+            "Non-engine ampliato: Ash Blossom x3, Mulcharmy Fuwalos x3, Purulia x2, Droll x2, Crossout Designator, Called by the Grave e Triple Tactics Talent.",
+            "Extra Deck aggiornato: Beyond the Pendulum x2, Cross-Sheep e Clear Wing Synchro Dragon; rimossi i tre payoff Odd-Eyes Rebellion/Raging della V01.",
+            "Combo Library ed End Board V02 da sviluppare separatamente."
+          ],
+          "sideCount": 15,
+          "decklist": {
+            "main": [
+              [
+                "Performapal Skullcrobat Joker",
+                3
+              ],
+              [
+                "Performapal Monkeyboard",
+                3
+              ],
+              [
+                "Odd-Eyes Arc Pendulum Dragon",
+                3
+              ],
+              [
+                "Odd-Eyes Revolution Dragon",
+                3
+              ],
+              [
+                "Performapal Odd-Eyes Seer",
+                3
+              ],
+              [
+                "Astrograph Sorcerer",
+                1
+              ],
+              [
+                "Performapal Odd-Eyes Valet",
+                1
+              ],
+              [
+                "Performapal Odd-Eyes Dissolver",
+                1
+              ],
+              [
+                "Performapal Odd-Eyes Butler",
+                1
+              ],
+              [
+                "Odd-Eyes Persona Dragon",
+                1
+              ],
+              [
+                "Performapal Pendulum Sorcerer",
+                1
+              ],
+              [
+                "Performapal Gentrude",
+                1
+              ],
+              [
+                "Performapal Ladyange",
+                1
+              ],
+              [
+                "Performapal Odd-Eyes Synchron",
+                1
+              ],
+              [
+                "Sky Iris",
+                3
+              ],
+              [
+                "Mulcharmy Fuwalos",
+                3
+              ],
+              [
+                "Mulcharmy Purulia",
+                2
+              ],
+              [
+                "Droll & Lock Bird",
+                2
+              ],
+              [
+                "Ash Blossom & Joyous Spring",
+                3
+              ],
+              [
+                "Crossout Designator",
+                1
+              ],
+              [
+                "Called by the Grave",
+                1
+              ],
+              [
+                "Triple Tactics Talent",
+                1
+              ]
+            ],
+            "extra": [
+              [
+                "Beyond the Pendulum",
+                2
+              ],
+              [
+                "I:P Masquerena",
+                1
+              ],
+              [
+                "S:P Little Knight",
+                1
+              ],
+              [
+                "Cross-Sheep",
+                1
+              ],
+              [
+                "Exceed the Pendulum",
+                1
+              ],
+              [
+                "Odd-Eyes Override Dragon",
+                1
+              ],
+              [
+                "Accesscode Talker",
+                1
+              ],
+              [
+                "Raider's Knight",
+                1
+              ],
+              [
+                "Arc Rebellion Xyz Dragon",
+                1
+              ],
+              [
+                "Odd-Eyes Absolute Dragon",
+                1
+              ],
+              [
+                "Clear Wing Synchro Dragon",
+                1
+              ],
+              [
+                "Odd-Eyes Solblaze Dragon",
+                1
+              ],
+              [
+                "Chaos Angel",
+                1
+              ],
+              [
+                "Odd-Eyes Vortex Dragon",
+                1
+              ]
+            ],
+            "side": [
+              [
+                "Mulcharmy Purulia",
+                1
+              ],
+              [
+                "Nibiru, the Primal Being",
+                3
+              ],
+              [
+                "Effect Veiler",
+                3
+              ],
+              [
+                "Triple Tactics Thrust",
+                3
+              ],
+              [
+                "Infinite Impermanence",
+                3
+              ],
+              [
+                "The Black Goat Laughs",
+                2
+              ]
+            ]
+          },
+          "chapters": [
+            {
+              "id": "anatomy",
+              "title": "Deck Anatomy",
+              "description": "Identità V02 · lista Main, Extra e Side",
+              "content": "<p class=\"note\"><strong>V02 · Legendary Decks ARC-V 3x.</strong> Evoluzione della V01: mantiene il nucleo Odd-Eyes / Performapal, aumenta la densità dei pezzi principali e rimuove interamente il pacchetto Primite per dedicare più slot a handtrap e staple. La V02 non eredita automaticamente combo o End Board della V01.</p><h3>Identità strategica</h3><p>Engine Pendulum ad alta densità, con accessi ripetuti a Skullcrobat Joker, Monkeyboard, Seer, Revolution Dragon e Arc Pendulum Dragon. Il piano è sviluppare il motore con maggiore affidabilità e conservare spazio per interazioni generiche, protezione e risposte al meta.</p><h3>Main Deck · 40 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr><tr><td>Performapal Skullcrobat Joker</td><td>3</td></tr><tr><td>Performapal Monkeyboard</td><td>3</td></tr><tr><td>Odd-Eyes Arc Pendulum Dragon</td><td>3</td></tr><tr><td>Odd-Eyes Revolution Dragon</td><td>3</td></tr><tr><td>Performapal Odd-Eyes Seer</td><td>3</td></tr><tr><td>Astrograph Sorcerer</td><td>1</td></tr><tr><td>Performapal Odd-Eyes Valet</td><td>1</td></tr><tr><td>Performapal Odd-Eyes Dissolver</td><td>1</td></tr><tr><td>Performapal Odd-Eyes Butler</td><td>1</td></tr><tr><td>Odd-Eyes Persona Dragon</td><td>1</td></tr><tr><td>Performapal Pendulum Sorcerer</td><td>1</td></tr><tr><td>Performapal Gentrude</td><td>1</td></tr><tr><td>Performapal Ladyange</td><td>1</td></tr><tr><td>Performapal Odd-Eyes Synchron</td><td>1</td></tr><tr><td>Sky Iris</td><td>3</td></tr><tr><td>Mulcharmy Fuwalos</td><td>3</td></tr><tr><td>Mulcharmy Purulia</td><td>2</td></tr><tr><td>Droll & Lock Bird</td><td>2</td></tr><tr><td>Ash Blossom & Joyous Spring</td><td>3</td></tr><tr><td>Crossout Designator</td><td>1</td></tr><tr><td>Called by the Grave</td><td>1</td></tr><tr><td>Triple Tactics Talent</td><td>1</td></tr></table><h3>Extra Deck · 15 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr><tr><td>Beyond the Pendulum</td><td>2</td></tr><tr><td>I:P Masquerena</td><td>1</td></tr><tr><td>S:P Little Knight</td><td>1</td></tr><tr><td>Cross-Sheep</td><td>1</td></tr><tr><td>Exceed the Pendulum</td><td>1</td></tr><tr><td>Odd-Eyes Override Dragon</td><td>1</td></tr><tr><td>Accesscode Talker</td><td>1</td></tr><tr><td>Raider's Knight</td><td>1</td></tr><tr><td>Arc Rebellion Xyz Dragon</td><td>1</td></tr><tr><td>Odd-Eyes Absolute Dragon</td><td>1</td></tr><tr><td>Clear Wing Synchro Dragon</td><td>1</td></tr><tr><td>Odd-Eyes Solblaze Dragon</td><td>1</td></tr><tr><td>Chaos Angel</td><td>1</td></tr><tr><td>Odd-Eyes Vortex Dragon</td><td>1</td></tr></table><h3>Side Deck · 15 carte</h3><table><tr><th>Carta</th><th>Copie</th></tr><tr><td>Mulcharmy Purulia</td><td>1</td></tr><tr><td>Nibiru, the Primal Being</td><td>3</td></tr><tr><td>Effect Veiler</td><td>3</td></tr><tr><td>Triple Tactics Thrust</td><td>3</td></tr><tr><td>Infinite Impermanence</td><td>3</td></tr><tr><td>The Black Goat Laughs</td><td>2</td></tr></table><h3>V02 rispetto a V01</h3><ul><li>Rimossi 3 Primite Lordly Lode, 2 Primite Roar e 2 Primite Drillbeam.</li><li>Aumentati gli starter e i pezzi centrali del motore; Ash Blossom passa da 1 a 3 copie.</li><li>Nuovo pacchetto non-engine: Mulcharmy Fuwalos, seconda Purulia, Crossout Designator e Triple Tactics Talent.</li><li>Extra Deck: seconda Beyond the Pendulum e Cross-Sheep; inserito Clear Wing Synchro Dragon. Rimossi Odd-Eyes Rebellion Dragon, Odd-Eyes Raging Dragon e Odd-Eyes Rebellion Dragon Overlord.</li></ul><p class=\"note\">La lista è quella comunicata dall'utente come configurazione 3x dei Legendary Decks ARC-V. Le combo e le End Board V02 saranno definite e documentate separatamente dopo lo studio della lista.</p>"
+            },
+            {
+              "id": "engines",
+              "title": "Engine & Sub-engine",
+              "description": "Core Performapal e Odd-Eyes · senza Primite",
+              "content": "<p class=\"note\">Questa sezione descrive il ruolo delle carte nella lista V02. Le relazioni sono concettuali e non equivalgono a combo complete già verificate.</p><h3>Performapal Engine</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Skullcrobat Joker</h3><span class=\"card-role\">Starter · Normal Summon · Searcher</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 4 · Scala 8</p><p>Quando viene Evocato Normalmente, aggiunge dal Deck alla mano un Performapal, Magician Pendulum o Odd-Eyes diverso da sé.</p><h4>Interazioni e note</h4><ul><li>È uno degli accessi principali al motore; la sua ricerca è legata alla Normal Summon.</li><li>La scelta del target dipende dalla mano: Seer per risorse e setup, Pendulum Sorcerer per conversione, o un pezzo Performapal necessario a completare le scale.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Monkeyboard</h3><span class=\"card-role\">Searcher · Scala bassa · Setup</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 6 · Scala 1</p><p>Come carta Pendulum cerca un Performapal di Livello 4 o inferiore. Il suo effetto mostro modifica i Livelli dei Performapal/Odd-Eyes secondo il testo della carta.</p><h4>Interazioni e note</h4><ul><li>Fornisce accesso a Joker e ad altri Performapal di Livello 4 o inferiore.</li><li>La sua Scala 1 contribuisce alla configurazione Pendulum; valuta l'ordine delle ricerche prima di impegnare la Normal Summon.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Odd-Eyes Seer</h3><span class=\"card-role\">Riciclo · Extender · Setup</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 6 · Scala 1</p><p>Il suo effetto Pendulum recupera un Performapal/Odd-Eyes dal Cimitero e poi distrugge Seer. Come mostro, dopo Pendulum Summon, offre effetti distinti in base alla posizione di battaglia.</p><h4>Interazioni e note</h4><ul><li>La sua distruzione può interagire con Odd-Eyes Arc Pendulum Dragon se è scoperto e controllato.</li><li>La sua funzione precisa dipende dal modo in cui viene evocato e dalla posizione di battaglia: non considerare intercambiabili i suoi effetti.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Pendulum Sorcerer</h3><span class=\"card-role\">Extender · Conversione risorse</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 4 · Scala 2</p><p>Se Evocato Specialmente, può distruggere fino a 2 carte che controlli e aggiungere dal Deck Performapal con nomi diversi da Sorcerer in numero pari alle carte effettivamente distrutte.</p><h4>Interazioni e note</h4><ul><li>La distruzione di Arc Pendulum può attivarne l'effetto se i requisiti sono soddisfatti.</li><li>Il numero di ricerche dipende dalle carte effettivamente distrutte. Pianifica le risorse prima di attivarlo.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Odd-Eyes Valet</h3><span class=\"card-role\">Setup · Mandare al Cimitero</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello  valet · Scala da verificare</p><p>Quando viene Evocato Normalmente o Specialmente, può mandare un Performapal/Odd-Eyes dal Deck al Cimitero e assumere il Livello del mostro mandato fino alla fine del turno.</p><h4>Interazioni e note</h4><ul><li>Può preparare un bersaglio per gli effetti di recupero o estensione del motore.</li><li>La scelta del mostro mandato al Cimitero va valutata rispetto alla mano e alla linea che si vuole sviluppare.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Odd-Eyes Butler</h3><span class=\"card-role\">Extender · Riciclo · Pendulum</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello e Scala da verificare</p><p>Può essere evocato dal Cimitero tramite il proprio effetto, distruggendo la carta Pendulum scelta come bersaglio; il suo effetto opzionale quando viene distrutto può contribuire al recupero come carta Pendulum.</p><h4>Interazioni e note</h4><ul><li>La carta bersagliata e la sua posizione sono importanti: non trattare Butler come un extender senza costo.</li><li>La destinazione dopo la distruzione va gestita in base alle zone Pendulum disponibili.</li></ul></section>\n<h3>Odd-Eyes Engine</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Arc Pendulum Dragon</h3><span class=\"card-role\">Payoff · Generatore di Special Summon</span></div><p class=\"card-meta\">Mostro Pendulum Normale · Livello 7 · Scala 8</p><p>Quando una o più carte Odd-Eyes scoperte che controlli vengono distrutte in battaglia o da un effetto, può Evocare Specialmente un mostro Odd-Eyes dalla mano, Deck o Cimitero.</p><h4>Interazioni e note</h4><ul><li>Le distruzioni di carte Odd-Eyes scoperte tramite Sky Iris, Pendulum Sorcerer o altri effetti possono diventare estensioni, se la condizione è soddisfatta.</li><li>La distruzione deve riguardare una carta Odd-Eyes scoperta che controlli: non basta distruggere una carta qualsiasi.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Revolution Dragon</h3><span class=\"card-role\">Searcher · Recupero · Estensione</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 12 · Scala 12</p><p>Può essere scartato pagando LP per aggiungere alla mano un Drago Pendulum di Livello 8 o inferiore dal Deck; dispone inoltre di un effetto di recupero/evocazione condizionato.</p><h4>Interazioni e note</h4><ul><li>È uno degli accessi al pacchetto Odd-Eyes e può aiutare a trovare Arc Pendulum Dragon.</li><li>Le attivazioni multiple hanno un costo in LP: registra il costo reale nelle linee future.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Astrograph Sorcerer</h3><span class=\"card-role\">Extender · Ricerca condizionata alla distruzione</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 7 · Scala 1</p><p>Se una carta che controlli viene distrutta, può Evocarsi dalla mano; il suo effetto successivo può cercare una copia del mostro distrutto, se la condizione è soddisfatta.</p><h4>Interazioni e note</h4><ul><li>Le distruzioni generate dal motore possono abilitare Astrograph, ma bisogna rispettare la finestra e il requisito del nome.</li><li>Non considerare la ricerca automatica: deve essere identificabile un mostro distrutto nel turno.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Persona Dragon</h3><span class=\"card-role\">Interazione reattiva · Annullamento effetti</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 5 · Scala 1</p><p>Come Effetto Rapido, annulla fino alla fine del turno gli effetti di un mostro scoperto Evocato dall'Extra Deck.</p><h4>Interazioni e note</h4><ul><li>È una delle interazioni del motore che può restare sul campo andando primo.</li><li>Annulla gli effetti, non l'attivazione; il bersaglio deve essere un mostro scoperto Evocato dall'Extra Deck.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Gentrude / Performapal Ladyange</h3><span class=\"card-role\">Pacchetto scale · Ricerca Odd-Eyes</span></div><p class=\"card-meta\">Mostri Pendulum / Effetto</p><p>Gentrude e Ladyange costituiscono il pacchetto Performapal che contribuisce a impostare le scale e ad accedere a un Odd-Eyes.</p><h4>Interazioni e note</h4><ul><li>La ricerca di Gentrude richiede le condizioni previste dal suo effetto e Ladyange nell'altra Pendulum Zone.</li><li>Le due carte non sono semplicemente due scale intercambiabili: considera i rispettivi effetti Pendulum e gli effetti quando vengono distrutte.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Odd-Eyes Dissolver</h3><span class=\"card-role\">Extender · Fusione</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Livello 8 · Scala 4</p><p>Come carta Pendulum può effettuare una Fusion Summon di un Drago Fusione usando mostri dalla mano o dal Terreno; come mostro può usare anche carte nelle Pendulum Zone secondo il testo.</p><h4>Interazioni e note</h4><ul><li>È un accesso al ramo Fusion e a Odd-Eyes Vortex Dragon.</li><li>I materiali effettivamente disponibili e la posizione delle carte vanno verificati in ogni sequenza.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Performapal Odd-Eyes Synchron</h3><span class=\"card-role\">Supporto Synchro · Tuner</span></div><p class=\"card-meta\">Mostro Pendulum / Effetto · Tuner</p><p>Il suo effetto Pendulum può modificare un mostro controllato rendendolo Tuner e cambiandone il Livello; come mostro offre linee di rianimazione e Synchro Summon condizionate.</p><h4>Interazioni e note</h4><ul><li>La presenza in V02 mantiene aperto il ramo Synchro, ma non dimostra da sola una linea stabile.</li><li>Le linee Synchro saranno sviluppate dopo la verifica delle mani iniziali e dei requisiti di Livello.</li></ul></section>\n<h3>Pacchetti rimossi</h3><p>La V02 non contiene più Primite Lordly Lode, Primite Roar o Primite Drillbeam. Le relative sinergie, restrizioni e interazioni appartengono alla V01 e non vanno riportate come parte dell'engine V02.</p>"
+            },
+            {
+              "id": "support",
+              "title": "Support & Extender",
+              "description": "Starter, accessi e conversione delle risorse",
+              "content": "<p>Questa sezione raccoglie le carte che trasformano l'accesso iniziale in sviluppo del campo, conversione di materiali e accesso all'Extra Deck. I ruoli indicati sono contestuali alla V02.</p>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Sky Iris</h3><span class=\"card-role\">Field Spell · Protezione · Conversione</span></div><p class=\"card-meta\">Magia Terreno</p><p>Protegge le carte nelle Pendulum Zone da effetti di targeting avversari e può distruggere una carta Pendulum che controlli per cercare un Odd-Eyes dal Deck.</p><h4>Interazioni e note</h4><ul><li>Può trasformare una carta Pendulum in accesso a un Odd-Eyes.</li><li>Se la carta distrutta è Odd-Eyes Arc Pendulum Dragon scoperto, la distruzione può abilitare il suo effetto.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Beyond the Pendulum</h3><span class=\"card-role\">Link-2 · Searcher · Accesso al motore</span></div><p class=\"card-meta\">Mostro Link / Incantatore / OSCURITÀ</p><p>Se Evocato Link nella Extra Monster Zone, può pagare 1200 LP per aggiungere un mostro Pendulum dal Deck alla mano. Dopo la ricerca, occorre effettuare una Pendulum Summon nel turno per evitare le restrizioni previste.</p><h4>Interazioni e note</h4><ul><li>La seconda copia aumenta la disponibilità del Link-2 nel corso della partita, ma non rimuove i requisiti di evocazione e di zona.</li><li>L'effetto aggiuntivo di distruzione richiede i requisiti indicati dal testo della carta.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Exceed the Pendulum</h3><span class=\"card-role\">Link-3 · Recupero · Extender rapido</span></div><p class=\"card-meta\">Mostro Link / Incantatore / LUCE</p><p>Quando viene Evocato Link, può aggiungere alla mano un mostro Pendulum scoperto nell'Extra Deck; come Effetto Rapido può Evocare un Pendulum dalla mano o Cimitero con Livello compreso tra le scale.</p><h4>Interazioni e note</h4><ul><li>È un ponte tra risorse Pendulum e sviluppo Link.</li><li>Il Livello deve essere compreso tra le scale presenti al momento della risoluzione.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Override Dragon</h3><span class=\"card-role\">Link-3 · Pescata · Pressione</span></div><p class=\"card-meta\">Mostro Link / Drago</p><p>Può distruggere una propria carta per pescare 1 carta; durante il proprio turno può scartare 1 carta per annullare un'attivazione avversaria. Se distrugge un Pendulum, concede una Pendulum Summon aggiuntiva.</p><h4>Interazioni e note</h4><ul><li>La sua negazione è utilizzabile durante il proprio turno, non come interruzione generica nel turno avversario.</li><li>La Pendulum Summon aggiuntiva può essere rilevante quando distrugge un Pendulum Monster.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Cross-Sheep</h3><span class=\"card-role\">Link-2 · Supporto Fusion</span></div><p class=\"card-meta\">Mostro Link / Bestia</p><p>Fornisce effetti aggiuntivi quando un mostro viene Evocato Specialmente in una zona a cui punta, in base al tipo del mostro evocato; il ramo Fusion può recuperare un mostro dal Cimitero.</p><h4>Interazioni e note</h4><ul><li>È una nuova opzione dell'Extra Deck V02, da valutare soprattutto insieme a Dissolver e alle Fusion Summon.</li><li>Non considerare il recupero automatico: dipende dal tipo di mostro evocato e dalle zone coinvolte.</li></ul></section>\n<p class=\"note\">Le sequenze che usano questi supporti saranno documentate nella Combo Library solo dopo averne controllato requisiti, materiali, zone e risorse residue.</p>"
+            },
+            {
+              "id": "nonengine",
+              "title": "Non-engine & Interaction",
+              "description": "Handtrap, protezione e risposte al meta",
+              "content": "<p class=\"note\">La V02 dedica più spazio alle carte non-engine rispetto alla V01. Questa sezione distingue le carte che interrompono l'avversario da quelle che proteggono o fanno proseguire il nostro turno. Le quantità sono quelle della lista principale e del Side Deck.</p><h3>Main Deck · Handtrap e staple</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Ash Blossom & Joyous Spring</h3><span class=\"card-role\">Handtrap · Interruzione</span></div><p class=\"card-meta\">3 Main</p><p>Può essere scartata per annullare un effetto che include l'aggiunta dal Deck alla mano, l'Evocazione Speciale dal Deck o l'invio dal Deck al Cimitero.</p><h4>Interazioni e note</h4><ul><li>Interazione generica contro numerosi motori; il timing dipende dall'effetto attivato.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Mulcharmy Fuwalos</h3><span class=\"card-role\">Handtrap · Vantaggio condizionato</span></div><p class=\"card-meta\">3 Main</p><p>Durante il turno avversario può attivarsi dalla mano e generare pescate quando l'avversario Evoca Specialmente dal Deck o dall'Extra Deck, secondo le condizioni della carta.</p><h4>Interazioni e note</h4><ul><li>È una delle principali aggiunte alla suite non-engine V02; il suo impiego va valutato rispetto alla strategia avversaria e alle restrizioni applicabili.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Mulcharmy Purulia</h3><span class=\"card-role\">Handtrap · Vantaggio condizionato</span></div><p class=\"card-meta\">2 Main + 1 Side</p><p>Durante il turno avversario può generare pescate in risposta alle Evocazioni dalla mano sul Terreno avversario, secondo il testo della carta.</p><h4>Interazioni e note</h4><ul><li>La copia di Side consente di aumentare la densità del pacchetto quando il matchup lo richiede.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Droll & Lock Bird</h3><span class=\"card-role\">Handtrap · Blocco aggiunte</span></div><p class=\"card-meta\">2 Main</p><p>Dopo che una carta è stata aggiunta dal Main Deck alla mano avversaria, può essere scartato per impedire ulteriori aggiunte dal Deck alla mano per il resto del turno.</p><h4>Interazioni e note</h4><ul><li>Va attivato nella finestra corretta: non annulla la prima ricerca già risolta.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Crossout Designator</h3><span class=\"card-role\">Protezione · Risposta alle handtrap</span></div><p class=\"card-meta\">1 Main</p><p>Dichiara una carta e bandisce una copia dal proprio Deck; gli effetti delle carte con quel nome sono annullati per il resto del turno.</p><h4>Interazioni e note</h4><ul><li>Richiede che la carta dichiarata sia presente nel proprio Deck.</li><li>La lista V02 contiene diverse staple in una sola copia o in più copie: verificare sempre il nome dichiarato e le copie effettivamente disponibili.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Called by the Grave</h3><span class=\"card-role\">Protezione · Interazione con il Cimitero</span></div><p class=\"card-meta\">1 Main</p><p>Bandisce un mostro dal Cimitero e ne annulla gli effetti, oltre a quelli dei mostri con lo stesso nome fino alla fine del turno successivo.</p><h4>Interazioni e note</h4><ul><li>Può proteggere una linea da alcune handtrap che finiscono nel Cimitero, se il bersaglio è disponibile.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Triple Tactics Talent</h3><span class=\"card-role\">Punizione · Vantaggio</span></div><p class=\"card-meta\">1 Main</p><p>Può attivarsi se l'avversario ha attivato un effetto mostro durante la Main Phase; consente di scegliere tra pescare, prendere il controllo di un mostro o guardare la mano avversaria e rimettere una carta nel Deck.</p><h4>Interazioni e note</h4><ul><li>È una carta flessibile, ma non una handtrap: richiede la condizione di attivazione.</li></ul></section>\n<h3>Side Deck · 15 carte</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Nibiru, the Primal Being</h3><span class=\"card-role\">Handtrap · Punizione per molte evocazioni</span></div><p class=\"card-meta\">3 Side</p><p>Durante la Main Phase, dopo che l'avversario ha Evocato 5 o più mostri in quel turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.</p><h4>Interazioni e note</h4><ul><li>Valutare il momento di attivazione e le risposte che l'avversario può avere.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Effect Veiler</h3><span class=\"card-role\">Handtrap · Annullamento effetti</span></div><p class=\"card-meta\">3 Side</p><p>Durante la Main Phase avversaria può essere scartato per scegliere un mostro Effetto scoperto controllato dall'avversario e annullarne gli effetti fino alla fine del turno.</p><h4>Interazioni e note</h4><ul><li>È una risposta mirata ai mostri scoperti; non annulla l'attivazione dell'effetto.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Triple Tactics Thrust</h3><span class=\"card-role\">Ricerca Magia/Trappola · Side tool</span></div><p class=\"card-meta\">3 Side</p><p>Se l'avversario ha attivato un effetto mostro durante la Main Phase, può aggiungere dal Deck una Magia/Trappola Normale oppure, se l'avversario controlla un mostro, può Settare quella carta.</p><h4>Interazioni e note</h4><ul><li>La scelta del target dipende dal matchup e dal piano post-side; non assumere che la carta trovata sia sempre la stessa.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Infinite Impermanence</h3><span class=\"card-role\">Trappola · Annullamento effetti</span></div><p class=\"card-meta\">3 Side</p><p>Sceglie un mostro Effetto scoperto e ne annulla gli effetti fino alla fine del turno; può essere attivata dalla mano se non si controllano carte.</p><h4>Interazioni e note</h4><ul><li>Se Settata, può anche annullare gli effetti delle Magie/Trappole nella sua colonna per il resto del turno.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>The Black Goat Laughs</h3><span class=\"card-role\">Trappola Normale · Interazione nominativa</span></div><p class=\"card-meta\">2 Side</p><p>Dichiara un nome di carta mostro; per il resto del turno la carta dichiarata non può attivare i suoi effetti sul Terreno. Dal Cimitero può offrire una seconda modalità di interazione secondo il testo.</p><h4>Interazioni e note</h4><ul><li>Richiede conoscenza del matchup e scelta accurata del nome da dichiarare.</li></ul></section>\n<p class=\"note\">Side Deck totale: 15 carte. Le scelte di ingresso/uscita saranno documentate per matchup solo dopo aver definito i principali avversari del formato.</p>"
+            },
+            {
+              "id": "extra",
+              "title": "Extra Deck Mastery",
+              "description": "15 carte · ruoli, requisiti e rami strategici",
+              "content": "<p class=\"note\">L'Extra Deck V02 mantiene payoff di controllo e OTK, riduce il pacchetto Xyz Rebellion e introduce una seconda Beyond the Pendulum, Cross-Sheep e Clear Wing Synchro Dragon. La presenza di una carta nell'Extra Deck non implica che la relativa linea sia già verificata.</p>\n<h3>Link Monsters</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Beyond the Pendulum</h3><span class=\"card-role\">Link-2 · Searcher</span></div><p class=\"card-meta\">2 copie</p><p>Link-2 che cerca un Pendulum quando viene Evocato Link nella Extra Monster Zone, pagando 1200 LP e rispettando le condizioni del suo effetto.</p><h4>Interazioni e note</h4><ul><li>La seconda copia offre ridondanza per le partite più lunghe o quando la prima viene rimossa/usata.</li><li>Dopo la ricerca è necessario effettuare una Pendulum Summon nel turno per rimuovere le restrizioni previste.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>I:P Masquerena</h3><span class=\"card-role\">Link-2 · Interazione nel turno avversario</span></div><p class=\"card-meta\">1 copia</p><p>Durante la Main Phase avversaria può effettuare una Link Summon usando mostri che controlli, inclusa sé stessa.</p><h4>Interazioni e note</h4><ul><li>Il Link Summoned usando I:P come materiale non può essere distrutto dagli effetti delle carte avversarie.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>S:P Little Knight</h3><span class=\"card-role\">Link-2 · Rimozione</span></div><p class=\"card-meta\">1 copia</p><p>Se Evocata Link usando Fusion/Synchro/Xyz/Link come materiale, può bandire una carta dal Terreno o da uno dei Cimiteri. Ha inoltre un effetto rapido di bandimento temporaneo con requisiti specifici.</p><h4>Interazioni e note</h4><ul><li>È una rimozione flessibile, ma l'accesso alla prima modalità dipende dai materiali usati.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Cross-Sheep</h3><span class=\"card-role\">Link-2 · Supporto Fusion</span></div><p class=\"card-meta\">1 copia</p><p>Link-2 che genera effetti quando un mostro viene Evocato Specialmente in una zona a cui punta; l'effetto varia in base alla tipologia del mostro.</p><h4>Interazioni e note</h4><ul><li>Nuova carta rispetto alla V01. Da studiare come ponte del ramo Fusion, senza attribuirle ancora una combo V02 completa.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Exceed the Pendulum</h3><span class=\"card-role\">Link-3 · Recupero e Special Summon</span></div><p class=\"card-meta\">1 copia</p><p>Recupera un Pendulum scoperto nell'Extra Deck all'Evocazione Link e può Evocare come Effetto Rapido un Pendulum dalla mano o Cimitero con Livello compreso tra le scale.</p><h4>Interazioni e note</h4><ul><li>Converte risorse Pendulum in estensione e accesso a ulteriori Link.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Override Dragon</h3><span class=\"card-role\">Link-3 · Pescata e pressione</span></div><p class=\"card-meta\">1 copia</p><p>Distrugge una propria carta per pescare 1; durante il proprio turno può scartare per annullare un'attivazione avversaria. Se distrugge un Pendulum, concede una Pendulum Summon aggiuntiva.</p><h4>Interazioni e note</h4><ul><li>La sua negazione è limitata al proprio turno.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Accesscode Talker</h3><span class=\"card-role\">Link-4 · Chiusura OTK</span></div><p class=\"card-meta\">1 copia</p><p>Guadagna ATK in base a un Link usato come materiale e può bandire Link dal Terreno/Cimitero per distruggere carte avversarie, senza riutilizzare lo stesso Attributo nel turno.</p><h4>Interazioni e note</h4><ul><li>Payoff offensivo principale del ramo Link.</li></ul></section>\n<h3>Xyz Monsters</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Raider's Knight</h3><span class=\"card-role\">Xyz Rank 4 · Ponte offensivo</span></div><p class=\"card-meta\">1 copia</p><p>Richiede 2 mostri DARK di Livello 4; staccando un materiale può usare sé stesso per Evocare un Xyz “The Phantom Knights”, “Raidraptor” o “Xyz Dragon” di Rango superiore o inferiore.</p><h4>Interazioni e note</h4><ul><li>È il ponte verso Arc Rebellion Xyz Dragon.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Arc Rebellion Xyz Dragon</h3><span class=\"card-role\">Xyz Rank 5 · OTK</span></div><p class=\"card-meta\">1 copia</p><p>Aumenta il proprio ATK e, se ha un Xyz DARK come materiale, annulla gli effetti degli altri mostri scoperti; gli altri mostri controllati non possono attaccare in quel turno.</p><h4>Interazioni e note</h4><ul><li>Rimane il payoff Xyz offensivo della V02.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Absolute Dragon</h3><span class=\"card-role\">Xyz Rank 7 · Difesa e ponte</span></div><p class=\"card-meta\">1 copia</p><p>Può annullare un attacco e poi Evocare un Odd-Eyes dalla mano o dal Cimitero. Se questa carta Evocata Xyz viene mandata al Cimitero, può Evocare un Odd-Eyes dall'Extra Deck.</p><h4>Interazioni e note</h4><ul><li>L'effetto di evocazione dall'Extra Deck richiede che sia mandata al Cimitero, non semplicemente che lasci il Terreno.</li></ul></section>\n<h3>Synchro Monsters</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Clear Wing Synchro Dragon</h3><span class=\"card-role\">Synchro Level 7 · Interazione</span></div><p class=\"card-meta\">1 copia</p><p>Synchro di Livello 7 con effetti di annullamento legati agli effetti di mostri di Livello 5 o superiore e agli effetti che bersagliano mostri di Livello 5 o superiore.</p><h4>Interazioni e note</h4><ul><li>Nuovo ramo dell'Extra Deck V02. I requisiti di Tuner, Livelli e accessibilità devono essere sviluppati nelle future linee Synchro.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Solblaze Dragon</h3><span class=\"card-role\">Synchro Tuner · Estensione e riciclo</span></div><p class=\"card-meta\">1 copia</p><p>Quando viene Evocato Specialmente può Evocare un Pendulum scoperto dall'Extra Deck; dal Cimitero può rievocarsi bandendo altri due mostri idonei.</p><h4>Interazioni e note</h4><ul><li>È un extender/risorsa di riciclo, non una negazione.</li></ul></section>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Chaos Angel</h3><span class=\"card-role\">Synchro Level 10 · Rimozione e protezione</span></div><p class=\"card-meta\">1 copia</p><p>Quando viene Synchro Evocato può rimuovere una carta avversaria; ottiene protezioni in base agli Attributi dei materiali usati.</p><h4>Interazioni e note</h4><ul><li>Payoff Synchro con ruolo di controllo. Non è un'interruzione rapida generica.</li></ul></section>\n<h3>Fusion Monster</h3>\n<section class=\"card-entry\"><div class=\"card-entry-head\"><h3>Odd-Eyes Vortex Dragon</h3><span class=\"card-role\">Fusion · Negazione</span></div><p class=\"card-meta\">1 copia</p><p>Quando viene Evocato Specialmente può far tornare in mano un mostro avversario in Posizione di Attacco. Può annullare l'attivazione di una Magia/Trappola o di un altro effetto mostro rimandando nel Deck un Pendulum scoperto nell'Extra Deck.</p><h4>Interazioni e note</h4><ul><li>È una delle interazioni più importanti del piano di controllo; richiede una risorsa Pendulum scoperta nell'Extra Deck per il costo dell'effetto.</li></ul></section>\n<p class=\"note\">L'Extra Deck è censito e descritto. Le linee per raggiungere ciascun payoff, in particolare Clear Wing e Chaos Angel, restano da costruire e verificare nella fase successiva.</p>"
+            },
+            {
+              "id": "interactions",
+              "title": "Interactions",
+              "description": "Relazioni tra carte e principi operativi V02",
+              "content": "<p class=\"note\">Mappa concettuale delle interazioni della V02. Le relazioni indicano perché le carte lavorano insieme; non sono sequenze complete, né garantiscono una specifica End Board.</p><h3>Linea A · Controllo</h3><p>Andare primo · sviluppare il motore e conservare risposte per il turno avversario.</p><ul><li><strong>Odd-Eyes Vortex Dragon:</strong> negazione di attivazione Magia/Trappola o effetto mostro, con risorsa Pendulum scoperta nell'Extra Deck.</li><li><strong>Odd-Eyes Persona Dragon:</strong> annullamento degli effetti di un mostro scoperto Evocato dall'Extra Deck.</li><li><strong>I:P Masquerena → S:P Little Knight:</strong> Link Summon durante la Main Phase avversaria e potenziale rimozione.</li><li><strong>Handtrap:</strong> Ash Blossom, Droll, Fuwalos e Purulia offrono interazioni indipendenti dall'engine.</li></ul><h3>Linea B · OTK</h3><p>Andare secondo · rimuovere risorse avversarie e convertire il vantaggio in danno.</p><ul><li><strong>Raider's Knight → Arc Rebellion Xyz Dragon:</strong> ponte Xyz verso il payoff offensivo.</li><li><strong>Accesscode Talker:</strong> Link climb e rimozione di carte avversarie tramite Attributi distinti.</li><li><strong>Odd-Eyes Arc Pendulum Dragon:</strong> genera estensione quando un Odd-Eyes scoperto che controlli viene distrutto.</li><li><strong>Beyond / Exceed:</strong> accesso, recupero e sviluppo delle risorse Pendulum.</li></ul><h3>Linea C · Recovery</h3><p>Quando la prima linea viene interrotta o l'OTK non è disponibile.</p><ul><li><strong>Odd-Eyes Revolution Dragon:</strong> accesso/recupero del pacchetto Odd-Eyes.</li><li><strong>Performapal Odd-Eyes Seer:</strong> recupero dal Cimitero e setup Pendulum.</li><li><strong>Exceed the Pendulum:</strong> recupero di Pendulum scoperti nell'Extra Deck e Special Summon.</li><li><strong>Odd-Eyes Solblaze Dragon:</strong> riciclo dal Cimitero e recupero di un Pendulum scoperto dall'Extra Deck quando Evocato Specialmente.</li></ul><h3>Non-engine e protezione</h3><ul><li><strong>Crossout Designator / Called by the Grave:</strong> protezione e risposta a interazioni mirate, quando i requisiti sono disponibili.</li><li><strong>Triple Tactics Talent:</strong> vantaggio o rimozione condizionata all'attivazione di un effetto mostro avversario durante la Main Phase.</li><li><strong>Side Deck:</strong> Nibiru, Effect Veiler, Triple Tactics Thrust, Infinite Impermanence e The Black Goat Laughs ampliano le risposte in funzione del matchup.</li></ul><p class=\"note\">Il pacchetto Primite è assente: nessuna relazione Primite della V01 deve essere considerata parte della mappa V02.</p>"
+            },
+            {
+              "id": "combo-library",
+              "title": "Combo Library",
+              "description": "Da sviluppare · linee V02 non ancora ereditate dalla V01",
+              "content": "<p class=\"note\"><strong>Sezione volutamente non compilata con le combo V01.</strong> La V02 ha una composizione diversa e non si assume che le sequenze precedenti restino valide o ottimali.</p><h3>Protocollo di sviluppo V02</h3><ol><li>Identificare gli starter e le mani iniziali autonome della nuova lista.</li><li>Verificare le linee con e senza Normal Summon.</li><li>Testare la resilienza alle handtrap più comuni.</li><li>Registrare materiali, zone, LP, carte residue e restrizioni.</li><li>Solo dopo la verifica, documentare outcome going first, going second e linee di recovery.</li></ol><h3>Stato</h3><p>Combo V02: da costruire.</p><p>End Board V02: da definire.</p><p>Linee Synchro: da sviluppare, inclusi Clear Wing Synchro Dragon e Chaos Angel.</p><p class=\"note\">Nessuna combo o End Board della V01 viene trasferita automaticamente come verificata nella V02.</p>"
+            }
+          ]
         }
       ]
     },
