@@ -137,11 +137,36 @@ function prepareComboTraining(index){
  while(chosen.length<5&&duelState.deck.length){const protectedNames=[...(config.keepInDeck||[]),...(config.opening||[])];const at=duelState.deck.findIndex(c=>!protectedNames.includes(c.name));if(at<0)break;chosen.push(duelState.deck.splice(at,1)[0])}
  chosen.forEach(card=>card.zone='hand');duelState.hand=chosen;duelHistory=[];window.comboTraining={index,step:0};
 }
+function comboCoachActionLabel(){const i=window.comboTraining?.index,step=window.comboTraining?.step;if(selectedDeckVersion==='v02'&&i===0)return ['Evoca Joker','Aggiungi Seer alla mano','Posiziona le due Pendulum Scale','Evoca Seer e manda Butler al Cimitero','Evoca Butler, distruggi Seer e attiva Arc'][step]||'Conferma';return 'Conferma mossa';}
+function moveComboCard(name,from,to,slotIndex=null,position='attack'){
+ const source=duelState[from],at=source.findIndex(c=>c.name===name);if(at<0)throw new Error('Carta non trovata: '+name+' in '+from);
+ const card=source.splice(at,1)[0];card.zone=to;card.slotIndex=slotIndex;card.position=position;
+ if(to==='extraFaceUp')duelState.extraFaceUp.push(card);else if(to==='graveyard')duelState.graveyard.push(card);else if(to==='hand')duelState.hand.push(card);else if(to==='monster'||to==='spelltrap'){if(to==='monster')duelState.monster.push(card);else duelState.spelltrap.push(card)}else throw new Error('Destinazione non supportata: '+to);
+}
+function applyComboCoachAction(){
+ if(!window.comboTraining)return;
+ const i=window.comboTraining.index,step=window.comboTraining.step;
+ if(selectedDeckVersion!=='v02'||i!==0){window.comboTraining.awaitingInput=true;renderDuelSimulator();return}
+ saveDuelSnapshot();
+ try{
+  if(step===0){moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack')}
+  else if(step===1){moveComboCard('Performapal Odd-Eyes Seer','deck','hand')}
+  else if(step===2){moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')}
+  else if(step===3){moveComboCard('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup')}
+  else if(step===4){moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',2,'attack')}
+  window.comboTraining.completedSteps= Math.max(window.comboTraining.completedSteps||0,step+1);
+  window.comboTraining.step=Math.min(activeComboTrainingData()[i].steps.length-1,step+1);
+  window.comboTraining.awaitingInput=false;
+ }catch(error){duelState=duelHistory.pop()||duelState;window.comboTraining.awaitingInput=true;window.comboTraining.actionError=error.message}
+ renderDuelSimulator();
+}
 function renderComboCoachHTML(){
  const cfg=activeComboTrainingData()[window.comboTraining.index],step=window.comboTraining.step,total=cfg.steps.length;
- return '<section class="duel-combo-coach"><div class="duel-coach-head"><span>COMBO COACH · ALLENAMENTO GUIDATO</span><b>PASSO '+(step+1)+' / '+total+'</b></div><h3>'+esc(cfg.title)+'</h3><div class="duel-coach-progress"><i style="width:'+((step+1)/total*100)+'%"></i></div><p class="duel-coach-step">'+esc(cfg.steps[step])+'</p><p class="duel-coach-note">'+esc(cfg.note)+'</p><div class="duel-coach-controls"><button type="button" id="comboCoachPrev" '+(step===0?'disabled':'')+'>← Indietro</button><button type="button" id="comboCoachNext">'+(step===total-1?'Fine sequenza':'Mossa eseguita · Avanti')+' →</button></div><div class="duel-coach-outcome"><b>Outcome atteso</b><span>'+esc(cfg.outcome)+'</span></div><p class="duel-coach-warning">Allenamento guidato su linea teorica: il simulatore non convalida automaticamente effetti, costi, target o legalità. Verifica la sequenza in analisi teorica.</p><button type="button" id="comboCoachExit" class="duel-coach-exit">Esci dall’allenamento</button></section>';
+ const isAutomated=selectedDeckVersion==='v02'&&window.comboTraining.index===0;
+ const completed=window.comboTraining.completedSteps||0;
+ return '<section class="duel-combo-coach"><div class="duel-coach-head"><span>COMBO ASSISTANT · '+(isAutomated?'ESECUZIONE GUIDATA':'GUIDA PASSO-PASSO')+'</span><b>PASSO '+Math.min(step+1,total)+' / '+total+'</b></div><h3>'+esc(cfg.title)+'</h3><div class="duel-coach-progress"><i style="width:'+(completed/total*100)+'%"></i></div><p class="duel-coach-step">'+esc(cfg.steps[step])+'</p><p class="duel-coach-note">'+esc(cfg.note)+'</p>'+(window.comboTraining.actionError?'<p class="duel-coach-warning">'+esc(window.comboTraining.actionError)+'</p>':'')+'<div class="duel-coach-controls"><button type="button" id="comboCoachPrev" '+(step===0?'disabled':'')+'>← Indietro</button><button type="button" id="comboCoachNext">'+esc(comboCoachActionLabel())+' ✓</button></div><div class="duel-coach-outcome"><b>Outcome atteso</b><span>'+esc(cfg.outcome)+'</span></div><p class="duel-coach-warning">'+(isAutomated?'Confermando, il simulatore sposta le carte indicate e registra il passaggio. Le regole e le risposte avversarie restano sotto il tuo controllo.':'Questa linea mostra ancora istruzioni guidate: l’esecuzione automatica delle mosse verrà aggiunta progressivamente.')+'</p><button type="button" id="comboCoachExit" class="duel-coach-exit">Esci dall’allenamento</button></section>';
 }
-function moveComboCoach(delta){if(!window.comboTraining)return;const cfg=activeComboTrainingData()[window.comboTraining.index];window.comboTraining.step=Math.max(0,Math.min(cfg.steps.length-1,window.comboTraining.step+delta));renderDuelSimulator()}
+function moveComboCoach(delta){if(!window.comboTraining)return;const cfg=activeComboTrainingData()[window.comboTraining.index];window.comboTraining.step=Math.max(0,Math.min(cfg.steps.length-1,window.comboTraining.step+delta));window.comboTraining.actionError=null;renderDuelSimulator()}
 function openDuelCardBrowser(zone){
  const isMain=zone==='deck',isGrave=zone==='graveyard',isExtraFaceUp=zone==='extraFaceUp',title=isMain?'Sfoglia Main Deck':isGrave?'Sfoglia Cimitero':isExtraFaceUp?'Pendulum scoperte · Extra Deck':'Sfoglia Extra Deck';
  const cards=duelState[zone]||[];
@@ -412,7 +437,7 @@ function renderDuelSimulator(){
  root.querySelectorAll('[data-duel-card]').forEach(b=>b.onclick=e=>{e.stopPropagation();const card=findDuelCard(b.dataset.duelCard);if(card)openDuelCardDetails(card)});
  root.querySelectorAll('[data-slot-target]').forEach(zone=>{const place=()=>{if(duelState.selected)moveDuelCard(duelState.selected,zone.dataset.slotTarget,Number(zone.dataset.slotIndex),duelState.selectedPosition)};zone.addEventListener('click',e=>{if(e.target.closest('[data-duel-card]'))return;place()});zone.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();place()}})});root.querySelectorAll('[data-card-position]').forEach(b=>b.onclick=()=>{duelState.selectedPosition=b.dataset.cardPosition;renderDuelSimulator()});
  root.querySelectorAll('[data-duel-destination]').forEach(b=>b.onclick=()=>moveDuelCard(duelState.selected,b.dataset.duelDestination));
-document.getElementById('duelLifePlus').onclick=()=>adjustDuelLifePoints(1);document.getElementById('duelLifeMinus').onclick=()=>adjustDuelLifePoints(-1);document.getElementById('duelDraw5').onclick=()=>startDuelHand(5);document.getElementById('duelDraw6').onclick=()=>startDuelHand(6);document.getElementById('duelUndo').onclick=undoDuelMove;document.getElementById('duelReset').onclick=resetDuelState;document.getElementById('duelDraw1').onclick=()=>{if(!duelState.turnDrawn&&duelState.deck.length){saveDuelSnapshot();const drawn=duelState.deck.pop();drawn.zone='hand';duelState.hand.push(drawn);duelState.turnDrawn=true;renderDuelSimulator()}};if(window.comboTraining){document.getElementById('comboCoachPrev').onclick=()=>moveComboCoach(-1);document.getElementById('comboCoachNext').onclick=()=>moveComboCoach(1);document.getElementById('comboCoachExit').onclick=()=>{window.comboTraining=null;renderDuelSimulator()}}
+document.getElementById('duelLifePlus').onclick=()=>adjustDuelLifePoints(1);document.getElementById('duelLifeMinus').onclick=()=>adjustDuelLifePoints(-1);document.getElementById('duelDraw5').onclick=()=>startDuelHand(5);document.getElementById('duelDraw6').onclick=()=>startDuelHand(6);document.getElementById('duelUndo').onclick=undoDuelMove;document.getElementById('duelReset').onclick=resetDuelState;document.getElementById('duelDraw1').onclick=()=>{if(!duelState.turnDrawn&&duelState.deck.length){saveDuelSnapshot();const drawn=duelState.deck.pop();drawn.zone='hand';duelState.hand.push(drawn);duelState.turnDrawn=true;renderDuelSimulator()}};if(window.comboTraining){document.getElementById('comboCoachPrev').onclick=()=>moveComboCoach(-1);document.getElementById('comboCoachNext').onclick=applyComboCoachAction;document.getElementById('comboCoachExit').onclick=()=>{window.comboTraining=null;renderDuelSimulator()}}
 }
 async function fetchDuelCardText(card){
  const key=card.name;
