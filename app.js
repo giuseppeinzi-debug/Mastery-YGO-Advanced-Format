@@ -144,7 +144,60 @@ function moveComboCard(name,from,to,slotIndex=null,position='attack'){
  if(to==='extraFaceUp')duelState.extraFaceUp.push(card);else if(to==='graveyard')duelState.graveyard.push(card);else if(to==='hand')duelState.hand.push(card);else if(to==='monster')duelState.monster.push(card);else if(to==='spelltrap')duelState.spelltrap.push(card);else if(to==='extraMonster')duelState.extraMonster.push(card);else if(to==='field')duelState.field.push(card);else if(to==='banished')duelState.banished.push(card);else throw new Error('Destinazione non supportata: '+to);
 }
 function moveIfPresent(name,from,to,slotIndex=null,position='attack'){if(duelState[from]?.some(c=>c.name===name))moveComboCard(name,from,to,slotIndex,position)}
+function applyV01ComboPlan(index,step){
+ if(index===0){const actions=[
+ ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack'),
+ ()=>{moveComboCard('Odd-Eyes Revolution Dragon','hand','graveyard');duelState.lifePoints-=500;moveComboCard('Odd-Eyes Arc Pendulum Dragon','deck','hand')},
+ ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
+ ()=>{moveComboCard('Odd-Eyes Revolution Dragon','graveyard','hand');moveComboCard('Performapal Odd-Eyes Seer','spelltrap','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',3,'attack')},
+ ()=>{},
+ ()=>{moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',0,'pendulum');moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Odd-Eyes Persona Dragon','monster','extraFaceUp');moveComboCard('Odd-Eyes Vortex Dragon','extra','extraMonster',1,'defense')}
+ ];actions[step]();return}
+ if(index===1){const actions=[
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack');moveComboCard('Performapal Odd-Eyes Seer','deck','hand')},
+ ()=>{moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
+ ()=>moveComboCard('Performapal Odd-Eyes Seer','hand','monster',1,'defense'),
+ ()=>{moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard');},
+ ()=>{moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp')},
+ ()=>moveComboCard('Odd-Eyes Persona Dragon','deck','monster',4,'attack')
+ ];actions[step]();return}
+ if(index===2){const actions=[
+ ()=>{moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',4,'pendulum')},
+ ()=>moveComboCard('Performapal Odd-Eyes Synchron','hand','monster',2,'attack'),
+ ()=>moveComboCard('Performapal Odd-Eyes Dissolver','spelltrap','monster',3,'attack'),
+ ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','graveyard');moveComboCard('Performapal Odd-Eyes Dissolver','monster','extraFaceUp');moveComboCard('Chaos Angel','extra','extraMonster',1,'attack')}
+ ];actions[step]();return}
+ if(index===3){const actions=[
+ ()=>{moveComboCard('Odd-Eyes Revolution Dragon','hand','graveyard');duelState.lifePoints-=500;moveComboCard('Odd-Eyes Arc Pendulum Dragon','deck','hand')},
+ ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
+ ()=>{moveComboCard('Odd-Eyes Revolution Dragon','graveyard','hand');moveComboCard('Performapal Odd-Eyes Seer','spelltrap','extraFaceUp')},
+ ()=>moveComboCard('Odd-Eyes Persona Dragon','deck','monster',2,'attack'),
+ ()=>{}
+ ];actions[step]();return}
+ if(index===4){const actions=[
+ ()=>{moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',4,'pendulum')},
+ ()=>moveComboCard('Performapal Odd-Eyes Synchron','hand','monster',2,'attack'),
+ ()=>{moveComboCard('Performapal Odd-Eyes Valet','hand','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','deck','graveyard')},
+ ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','extraFaceUp');moveComboCard('Performapal Odd-Eyes Valet','monster','extraFaceUp');moveComboCard('Odd-Eyes Solblaze Dragon','extra','extraMonster',1,'attack')},
+ ()=>moveComboCard('Performapal Odd-Eyes Valet','extraFaceUp','monster',2,'defense'),
+ ()=>{}
+ ];actions[step]();return}
+ if(index===5){const actions=[
+ ()=>{moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','hand','monster',1,'attack');moveComboCard('Performapal Odd-Eyes Seer','hand','monster',2,'defense')},
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','monster','extraFaceUp');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Beyond the Pendulum','extra','extraMonster',1,'attack')},
+ ()=>{duelState.lifePoints-=1200;moveComboCard('Performapal Pendulum Sorcerer','deck','hand')},
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','extraFaceUp','monster',1,'attack');moveComboCard('Performapal Odd-Eyes Seer','extraFaceUp','monster',2,'defense')},
+ ()=>{moveComboCard('Beyond the Pendulum','extraMonster','graveyard');moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Exceed the Pendulum','extra','extraMonster',1,'attack')},
+ ()=>moveComboCard('Performapal Skullcrobat Joker','graveyard','hand'),
+ ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'defense'),
+ ()=>{moveComboCard('Exceed the Pendulum','extraMonster','graveyard');moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Accesscode Talker','extra','extraMonster',1,'attack')},
+ ()=>{moveComboCard('Exceed the Pendulum','graveyard','banished');moveComboCard('Beyond the Pendulum','graveyard','banished')}
+ ];actions[step]();return}
+ throw new Error('Questa combo V01 richiede una preparazione o una verifica aggiuntiva prima dell’esecuzione automatica.');
+}
 function applyComboPlan(index,step){
+ if(selectedDeckVersion!=='v02')return applyV01ComboPlan(index,step);
  const commonA1=()=>{moveIfPresent('Performapal Skullcrobat Joker','hand','monster',2,'attack');moveIfPresent('Performapal Odd-Eyes Seer','deck','hand');moveIfPresent('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveIfPresent('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum');moveIfPresent('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveIfPresent('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup');moveIfPresent('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveIfPresent('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveIfPresent('Odd-Eyes Persona Dragon','deck','monster',4,'attack')};
  if(index===0){const actions=[
  ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack'),
@@ -209,7 +262,7 @@ function applyComboCoachAction(){
 }
 function renderComboCoachHTML(){
  const cfg=activeComboTrainingData()[window.comboTraining.index],step=window.comboTraining.step,total=cfg.steps.length;
- const isAutomated=selectedDeckVersion==='v02'&&[0,1,2,3,5,6,8,9].includes(window.comboTraining.index),completed=window.comboTraining.completedSteps||0,finished=!!window.comboTraining.finished;
+ const isAutomated=selectedDeckVersion==='v02'?[0,1,2,3,5,6,8,9].includes(window.comboTraining.index):[0,1,2,3,4,5].includes(window.comboTraining.index),completed=window.comboTraining.completedSteps||0,finished=!!window.comboTraining.finished;
  return '<section class="duel-combo-coach"><div class="duel-coach-head"><span>COMBO ASSISTANT · '+(isAutomated?'ESECUZIONE GUIDATA':'GUIDA PASSO-PASSO')+'</span><b>'+(finished?'COMPLETATA':('PASSO '+(step+1)+' / '+total))+'</b></div><h3>'+esc(cfg.title)+'</h3><div class="duel-coach-progress"><i style="width:'+(completed/total*100)+'%"></i></div><p class="duel-coach-step">'+esc(finished?'Sequenza completata. Il campo è stato aggiornato e le mosse sono registrate.':cfg.steps[step])+'</p><p class="duel-coach-note">'+esc(cfg.note)+'</p>'+(window.comboTraining.actionError?'<p class="duel-coach-warning">'+esc(window.comboTraining.actionError)+'</p>':'')+'<div class="duel-coach-controls"><button type="button" id="comboCoachPrev" '+(completed===0?'disabled':'')+'>← Indietro</button><button type="button" id="comboCoachNext" '+(finished?'disabled':'')+'>'+(finished?'Completata ✓':esc(comboCoachActionLabel())+' ✓')+'</button></div><div class="duel-coach-outcome"><b>Outcome atteso</b><span>'+esc(cfg.outcome)+'</span></div><p class="duel-coach-warning">'+(isAutomated?'Confermando, il simulatore sposta le carte indicate e registra il passaggio. Le regole e le risposte avversarie restano sotto il tuo controllo.':'Questa linea mostra ancora istruzioni guidate: l’esecuzione automatica delle mosse verrà aggiunta progressivamente.')+'</p><button type="button" id="comboCoachExit" class="duel-coach-exit">Esci dall’allenamento</button></section>';
 }
 function moveComboCoach(delta){if(!window.comboTraining)return;const cfg=activeComboTrainingData()[window.comboTraining.index];if(delta<0&&(window.comboTraining.completedSteps||0)>0){const snapshots=window.comboTraining.snapshots||[];const previous=snapshots.pop();if(previous){duelState=previous;window.comboTraining.completedSteps--;window.comboTraining.finished=false;window.comboTraining.step=Math.max(0,window.comboTraining.completedSteps)}}else if(delta>0)window.comboTraining.step=Math.max(0,Math.min(cfg.steps.length-1,window.comboTraining.step+delta));window.comboTraining.actionError=null;renderDuelSimulator()}
@@ -233,8 +286,8 @@ function renderComboTrainingSelector(){
  const isV02=selectedDeckVersion==='v02';
  const choices=isV02?[
  'A-1 · Persona Control','A-2 · I:P → S:P','A-3 · Vortex Control','B-1 · Arc Rebellion','B-2 · Accesscode','B-3 · Chaos Angel','C-1 · Butler / Arc','C-2 · Exceed Recovery','C-3 · Solblaze','C-4 · Clear Wing'
- ].map((short,i)=>({short,status:[4,6,7].includes(i)?'CONDITIONAL':'READY'})):[
- {short:'Vortex Dragon',status:'READY'},{short:'Butler + Persona',status:'READY'},{short:'Chaos Angel',status:'READY'},{short:'Revolution + Seer',status:'READY'},{short:'Valet + Synchron',status:'READY'},{short:'Beyond → Exceed → Accesscode',status:'READY'},{short:'Custom 01 · Vortex + I:P',status:'READY'},{short:'Custom 02 · Vortex + I:P',status:'READY'},{short:'Custom 03 · Sky Iris + Monkey',status:'READY'}
+ ].map((short,i)=>({short,status:[4,7].includes(i)?'CONDITIONAL':'READY'})):[
+ {short:'Vortex Dragon',status:'READY'},{short:'Butler + Persona',status:'READY'},{short:'Chaos Angel',status:'READY'},{short:'Revolution + Seer',status:'READY'},{short:'Valet + Synchron',status:'READY'},{short:'Beyond → Exceed → Accesscode',status:'READY'},{short:'Custom 01 · Vortex + I:P',status:'CONDITIONAL'},{short:'Custom 02 · Vortex + I:P',status:'CONDITIONAL'},{short:'Custom 03 · Sky Iris + Monkey',status:'CONDITIONAL'}
  ];
  const active=window.comboTraining?.index??0;
  return '<section class="duel-combo-selector"><div class="duel-combo-selector-heading"><div><span class="eyebrow">ALLENAMENTO COMBO</span><h2>Scegli la linea</h2></div><span>'+(isV02?'10 destinazioni V02':'Combo V01')+'</span></div><div class="duel-combo-selector-grid">'+choices.map((c,i)=>'<button type="button" class="duel-combo-option '+(i===active?'active ':'')+(c.status==='CONDITIONAL'?'is-scouting':'')+'" data-select-combo="'+i+'"><span class="duel-combo-option-number">'+String(i+1).padStart(2,'0')+'</span><span class="duel-combo-option-name">'+esc(c.short)+'</span><span class="duel-combo-option-status">'+(c.status==='READY'?'LINEA GUIDATA':'SETUP CONDIZIONALE')+'</span></button>').join('')+'</div></section>';
