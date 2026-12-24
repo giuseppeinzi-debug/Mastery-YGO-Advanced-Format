@@ -141,26 +141,63 @@ function comboCoachActionLabel(){const i=window.comboTraining?.index,step=window
 function moveComboCard(name,from,to,slotIndex=null,position='attack'){
  const source=duelState[from],at=source.findIndex(c=>c.name===name);if(at<0)throw new Error('Carta non trovata: '+name+' in '+from);
  const card=source.splice(at,1)[0];card.zone=to;card.slotIndex=slotIndex;card.position=position;
- if(to==='extraFaceUp')duelState.extraFaceUp.push(card);else if(to==='graveyard')duelState.graveyard.push(card);else if(to==='hand')duelState.hand.push(card);else if(to==='monster'||to==='spelltrap'){if(to==='monster')duelState.monster.push(card);else duelState.spelltrap.push(card)}else throw new Error('Destinazione non supportata: '+to);
+ if(to==='extraFaceUp')duelState.extraFaceUp.push(card);else if(to==='graveyard')duelState.graveyard.push(card);else if(to==='hand')duelState.hand.push(card);else if(to==='monster')duelState.monster.push(card);else if(to==='spelltrap')duelState.spelltrap.push(card);else if(to==='extraMonster')duelState.extraMonster.push(card);else if(to==='field')duelState.field.push(card);else if(to==='banished')duelState.banished.push(card);else throw new Error('Destinazione non supportata: '+to);
+}
+function moveIfPresent(name,from,to,slotIndex=null,position='attack'){if(duelState[from]?.some(c=>c.name===name))moveComboCard(name,from,to,slotIndex,position)}
+function applyComboPlan(index,step){
+ const commonA1=()=>{moveIfPresent('Performapal Skullcrobat Joker','hand','monster',2,'attack');moveIfPresent('Performapal Odd-Eyes Seer','deck','hand');moveIfPresent('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveIfPresent('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum');moveIfPresent('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveIfPresent('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup');moveIfPresent('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveIfPresent('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveIfPresent('Odd-Eyes Persona Dragon','deck','monster',4,'attack')};
+ if(index===0){const actions=[
+ ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack'),
+ ()=>moveComboCard('Performapal Odd-Eyes Seer','deck','hand'),
+ ()=>{moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
+ ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup')},
+ ()=>{moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',4,'attack')}
+ ];actions[step]();return}
+ if(index===1){if(step===0){commonA1();moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Performapal Odd-Eyes Butler','monster','graveyard');moveComboCard("I:P Masquerena",'extra','extraMonster',1,'attack')}else if(step===1){moveComboCard('Odd-Eyes Persona Dragon','monster','graveyard');moveComboCard("I:P Masquerena",'extraMonster','graveyard');moveComboCard('S:P Little Knight','extra','extraMonster',1,'attack')}return}
+ if(index===2){if(step===0){commonA1();moveComboCard('Performapal Ladyange','spelltrap','graveyard');moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Persona Dragon','monster','extraFaceUp');moveComboCard('Performapal Odd-Eyes Butler','monster','extraFaceUp');moveComboCard('Odd-Eyes Vortex Dragon','extra','monster',3,'defense')}return}
+ if(index===3){const actions=[
+ ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack'),
+ ()=>{moveComboCard('Performapal Gentrude','deck','hand');moveComboCard('Performapal Monkeyboard','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
+ ()=>moveComboCard('Performapal Gentrude','hand','monster',3,'attack'),
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Performapal Gentrude','monster','graveyard');moveComboCard("Raider's Knight",'extra','extraMonster',1,'attack')},
+ ()=>{moveComboCard("Raider's Knight",'extraMonster','graveyard');moveComboCard('Arc Rebellion Xyz Dragon','extra','extraMonster',1,'attack')}
+ ];actions[step]();return}
+ if(index===5){const actions=[
+ ()=>moveComboCard('Performapal Odd-Eyes Synchron','hand','monster',2,'attack'),
+ ()=>moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',0,'pendulum'),
+ ()=>moveComboCard('Performapal Odd-Eyes Dissolver','spelltrap','monster',3,'attack'),
+ ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','graveyard');moveComboCard('Performapal Odd-Eyes Dissolver','monster','graveyard');moveComboCard('Chaos Angel','extra','extraMonster',1,'attack')},
+ ()=>moveComboCard('Chaos Angel','extraMonster','extraMonster',1,'attack')
+ ];actions[step]();return}
+ if(index===8){const actions=[
+ ()=>moveComboCard('Performapal Odd-Eyes Seer','hand','spelltrap',0,'pendulum'),
+ ()=>moveComboCard('Performapal Odd-Eyes Synchron','hand','monster',2,'attack'),
+ ()=>moveComboCard('Performapal Odd-Eyes Seer','spelltrap','monster',3,'attack'),
+ ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','graveyard');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Solblaze Dragon','extra','extraMonster',1,'attack')},
+ ()=>moveComboCard('Performapal Odd-Eyes Seer','extraFaceUp','monster',3,'defense')
+ ];actions[step]();return}
+ if(index===9){const actions=[
+ ()=>moveComboCard('Performapal Odd-Eyes Butler','hand','spelltrap',0,'pendulum'),
+ ()=>moveComboCard('Performapal Odd-Eyes Synchron','hand','monster',2,'attack'),
+ ()=>moveComboCard('Performapal Odd-Eyes Butler','spelltrap','monster',3,'attack'),
+ ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','graveyard');moveComboCard('Performapal Odd-Eyes Butler','monster','graveyard');moveComboCard('Clear Wing Synchro Dragon','extra','extraMonster',1,'attack')},
+ ()=>moveComboCard('Clear Wing Synchro Dragon','extraMonster','extraMonster',1,'attack')
+ ];actions[step]();return}
+ throw new Error('Questa destinazione richiede ancora una preparazione manuale del campo o non ha un piano automatico disponibile.');
 }
 function applyComboCoachAction(){
- if(!window.comboTraining)return;
+ if(!window.comboTraining||window.comboTraining.finished)return;
  const i=window.comboTraining.index,step=window.comboTraining.step;
- if(selectedDeckVersion!=='v02'||i!==0){window.comboTraining.awaitingInput=true;renderDuelSimulator();return}
- if(window.comboTraining.finished)return;
  window.comboTraining.snapshots=window.comboTraining.snapshots||[];
  window.comboTraining.snapshots.push(JSON.parse(JSON.stringify(duelState)));
+ saveDuelSnapshot();
  try{
-  if(step===0){moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack')}
-  else if(step===1){moveComboCard('Performapal Odd-Eyes Seer','deck','hand')}
-  else if(step===2){moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')}
-  else if(step===3){moveComboCard('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup')}
-  else if(step===4){moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',4,'attack')}
-  window.comboTraining.completedSteps= Math.max(window.comboTraining.completedSteps||0,step+1);
+  applyComboPlan(i,step);
+  window.comboTraining.completedSteps=Math.max(window.comboTraining.completedSteps||0,step+1);
   if(step===activeComboTrainingData()[i].steps.length-1)window.comboTraining.finished=true;
   else window.comboTraining.step=step+1;
-  window.comboTraining.awaitingInput=false;
- }catch(error){duelState=duelHistory.pop()||duelState;window.comboTraining.awaitingInput=true;window.comboTraining.actionError=error.message}
+  window.comboTraining.awaitingInput=false;window.comboTraining.actionError=null;
+ }catch(error){duelState=window.comboTraining.snapshots.pop()||duelState;if(duelHistory.length)duelHistory.pop();window.comboTraining.awaitingInput=true;window.comboTraining.actionError=error.message}
  renderDuelSimulator();
 }
 function renderComboCoachHTML(){
