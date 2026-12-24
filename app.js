@@ -147,15 +147,18 @@ function applyComboCoachAction(){
  if(!window.comboTraining)return;
  const i=window.comboTraining.index,step=window.comboTraining.step;
  if(selectedDeckVersion!=='v02'||i!==0){window.comboTraining.awaitingInput=true;renderDuelSimulator();return}
- saveDuelSnapshot();
+ if(window.comboTraining.finished)return;
+ window.comboTraining.snapshots=window.comboTraining.snapshots||[];
+ window.comboTraining.snapshots.push(JSON.parse(JSON.stringify(duelState)));
  try{
   if(step===0){moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack')}
   else if(step===1){moveComboCard('Performapal Odd-Eyes Seer','deck','hand')}
   else if(step===2){moveComboCard('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')}
   else if(step===3){moveComboCard('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup')}
-  else if(step===4){moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',2,'attack')}
+  else if(step===4){moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',4,'attack')}
   window.comboTraining.completedSteps= Math.max(window.comboTraining.completedSteps||0,step+1);
-  window.comboTraining.step=Math.min(activeComboTrainingData()[i].steps.length-1,step+1);
+  if(step===activeComboTrainingData()[i].steps.length-1)window.comboTraining.finished=true;
+  else window.comboTraining.step=step+1;
   window.comboTraining.awaitingInput=false;
  }catch(error){duelState=duelHistory.pop()||duelState;window.comboTraining.awaitingInput=true;window.comboTraining.actionError=error.message}
  renderDuelSimulator();
@@ -166,7 +169,7 @@ function renderComboCoachHTML(){
  const completed=window.comboTraining.completedSteps||0;
  return '<section class="duel-combo-coach"><div class="duel-coach-head"><span>COMBO ASSISTANT · '+(isAutomated?'ESECUZIONE GUIDATA':'GUIDA PASSO-PASSO')+'</span><b>PASSO '+Math.min(step+1,total)+' / '+total+'</b></div><h3>'+esc(cfg.title)+'</h3><div class="duel-coach-progress"><i style="width:'+(completed/total*100)+'%"></i></div><p class="duel-coach-step">'+esc(cfg.steps[step])+'</p><p class="duel-coach-note">'+esc(cfg.note)+'</p>'+(window.comboTraining.actionError?'<p class="duel-coach-warning">'+esc(window.comboTraining.actionError)+'</p>':'')+'<div class="duel-coach-controls"><button type="button" id="comboCoachPrev" '+(step===0?'disabled':'')+'>← Indietro</button><button type="button" id="comboCoachNext">'+esc(comboCoachActionLabel())+' ✓</button></div><div class="duel-coach-outcome"><b>Outcome atteso</b><span>'+esc(cfg.outcome)+'</span></div><p class="duel-coach-warning">'+(isAutomated?'Confermando, il simulatore sposta le carte indicate e registra il passaggio. Le regole e le risposte avversarie restano sotto il tuo controllo.':'Questa linea mostra ancora istruzioni guidate: l’esecuzione automatica delle mosse verrà aggiunta progressivamente.')+'</p><button type="button" id="comboCoachExit" class="duel-coach-exit">Esci dall’allenamento</button></section>';
 }
-function moveComboCoach(delta){if(!window.comboTraining)return;const cfg=activeComboTrainingData()[window.comboTraining.index];window.comboTraining.step=Math.max(0,Math.min(cfg.steps.length-1,window.comboTraining.step+delta));window.comboTraining.actionError=null;renderDuelSimulator()}
+function moveComboCoach(delta){if(!window.comboTraining)return;const cfg=activeComboTrainingData()[window.comboTraining.index];if(delta<0&&(window.comboTraining.completedSteps||0)>0){const snapshots=window.comboTraining.snapshots||[];const previous=snapshots.pop();if(previous){duelState=previous;window.comboTraining.completedSteps--;window.comboTraining.finished=false;window.comboTraining.step=Math.max(0,window.comboTraining.completedSteps)}}else if(delta>0)window.comboTraining.step=Math.max(0,Math.min(cfg.steps.length-1,window.comboTraining.step+delta));window.comboTraining.actionError=null;renderDuelSimulator()}
 function openDuelCardBrowser(zone){
  const isMain=zone==='deck',isGrave=zone==='graveyard',isExtraFaceUp=zone==='extraFaceUp',title=isMain?'Sfoglia Main Deck':isGrave?'Sfoglia Cimitero':isExtraFaceUp?'Pendulum scoperte · Extra Deck':'Sfoglia Extra Deck';
  const cards=duelState[zone]||[];
