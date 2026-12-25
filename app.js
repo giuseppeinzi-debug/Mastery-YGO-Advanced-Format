@@ -146,7 +146,7 @@ function moveComboCard(name,from,to,slotIndex=null,position='attack'){
 function moveIfPresent(name,from,to,slotIndex=null,position='attack'){if(duelState[from]?.some(c=>c.name===name))moveComboCard(name,from,to,slotIndex,position)}
 function applyV01ComboPlan(index,step){
  if(index===0){const actions=[
- ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack'),
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack');moveComboCard('Performapal Odd-Eyes Seer','deck','hand')},
  ()=>{moveComboCard('Odd-Eyes Revolution Dragon','hand','graveyard');duelState.lifePoints-=500;moveComboCard('Odd-Eyes Arc Pendulum Dragon','deck','hand')},
  ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
  ()=>{moveComboCard('Odd-Eyes Revolution Dragon','graveyard','hand');moveComboCard('Performapal Odd-Eyes Seer','spelltrap','extraFaceUp')},
@@ -206,8 +206,20 @@ function applyComboPlan(index,step){
  ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup')},
  ()=>{moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveComboCard('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveComboCard('Odd-Eyes Persona Dragon','deck','monster',4,'attack')}
  ];actions[step]();return}
- if(index===1){if(step===0){commonA1();moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Performapal Odd-Eyes Butler','monster','graveyard');moveComboCard("I:P Masquerena",'extra','extraMonster',1,'attack')}else if(step===1){moveComboCard('Odd-Eyes Persona Dragon','monster','graveyard');moveComboCard("I:P Masquerena",'extraMonster','graveyard');moveComboCard('S:P Little Knight','extra','extraMonster',1,'attack')}return}
- if(index===2){if(step===0){commonA1();moveComboCard('Performapal Ladyange','spelltrap','graveyard');moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Persona Dragon','monster','extraFaceUp');moveComboCard('Performapal Odd-Eyes Butler','monster','extraFaceUp');moveComboCard('Odd-Eyes Vortex Dragon','extra','monster',3,'defense')}return}
+ if(index===1){const actions=[
+ ()=>commonA1(),
+ ()=>{moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Performapal Odd-Eyes Butler','monster','graveyard');moveComboCard("I:P Masquerena",'extra','extraMonster',1,'attack')},
+ ()=>{},
+ ()=>{moveComboCard('Odd-Eyes Persona Dragon','monster','graveyard');moveComboCard("I:P Masquerena",'extraMonster','graveyard');moveComboCard('S:P Little Knight','extra','extraMonster',1,'attack')},
+ ()=>{}
+ ];actions[step]();return}
+ if(index===2){const actions=[
+ ()=>commonA1(),
+ ()=>{moveComboCard('Performapal Ladyange','spelltrap','graveyard');moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',0,'pendulum')},
+ ()=>{},
+ ()=>{moveComboCard('Odd-Eyes Persona Dragon','monster','graveyard');moveComboCard('Performapal Odd-Eyes Butler','monster','graveyard');moveComboCard('Odd-Eyes Vortex Dragon','extra','monster',3,'defense')},
+ ()=>{}
+ ];actions[step]();return}
  if(index===3){const actions=[
  ()=>moveComboCard('Performapal Skullcrobat Joker','hand','monster',2,'attack'),
  ()=>{moveComboCard('Performapal Gentrude','deck','hand');moveComboCard('Performapal Monkeyboard','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
@@ -220,10 +232,10 @@ function applyComboPlan(index,step){
  ()=>moveComboCard('Performapal Odd-Eyes Dissolver','hand','spelltrap',0,'pendulum'),
  ()=>moveComboCard('Performapal Odd-Eyes Dissolver','spelltrap','monster',3,'attack'),
  ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','graveyard');moveComboCard('Performapal Odd-Eyes Dissolver','monster','graveyard');moveComboCard('Chaos Angel','extra','extraMonster',1,'attack')},
- ()=>moveComboCard('Chaos Angel','extraMonster','extraMonster',1,'attack')
+ ()=>{}
  ];actions[step]();return}
  if(index===6){const actions=[
- ()=>{}, 
+ ()=>moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard'), 
  ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
  ()=>{moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',2,'attack');moveComboCard('Performapal Odd-Eyes Seer','spelltrap','extraFaceUp')},
  ()=>{},
@@ -243,7 +255,7 @@ function applyComboPlan(index,step){
  ()=>{moveComboCard('Performapal Odd-Eyes Synchron','monster','graveyard');moveComboCard('Performapal Odd-Eyes Butler','monster','graveyard');moveComboCard('Clear Wing Synchro Dragon','extra','extraMonster',1,'attack')},
  ()=>moveComboCard('Clear Wing Synchro Dragon','extraMonster','extraMonster',1,'attack')
  ];actions[step]();return}
- throw new Error('Questa destinazione richiede ancora una preparazione manuale del campo o non ha un piano automatico disponibile.');
+ return; // Le linee condizionali/manuali avanzano solo dopo la conferma dell'utente.
 }
 function applyComboCoachAction(){
  if(!window.comboTraining||window.comboTraining.finished)return;
