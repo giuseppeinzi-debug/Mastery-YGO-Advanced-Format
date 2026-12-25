@@ -211,7 +211,7 @@ function applyV01ComboPlan(index,step){
  ()=>{moveComboCard('Exceed the Pendulum','extraMonster','graveyard');moveComboCard('Performapal Skullcrobat Joker','monster','graveyard');moveComboCard('Accesscode Talker','extra','extraMonster',1,'attack')},
  ()=>{moveComboCard('Exceed the Pendulum','graveyard','banished');moveComboCard('Beyond the Pendulum','graveyard','banished')}
  ];actions[step]();return}
- throw new Error('Questa combo V01 richiede una preparazione o una verifica aggiuntiva prima dell’esecuzione automatica.');
+ return; // Linea custom: conferma manuale del passaggio, senza simulare spostamenti non verificati.
 }
 function applyComboPlan(index,step){
  if(selectedDeckVersion!=='v02')return applyV01ComboPlan(index,step);
@@ -252,10 +252,10 @@ function applyComboPlan(index,step){
  ()=>{}
  ];actions[step]();return}
  if(index===6){const actions=[
- ()=>moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard'), 
+ ()=>moveComboCard('Performapal Odd-Eyes Butler','deck','graveyard'),
  ()=>{moveComboCard('Performapal Odd-Eyes Seer','hand','spelltrap',0,'pendulum');moveComboCard('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum')},
- ()=>{moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',2,'attack');moveComboCard('Performapal Odd-Eyes Seer','spelltrap','extraFaceUp')},
  ()=>{},
+ ()=>{moveComboCard('Performapal Odd-Eyes Butler','graveyard','monster',2,'attack');moveComboCard('Performapal Odd-Eyes Seer','spelltrap','extraFaceUp')},
  ()=>moveComboCard('Odd-Eyes Persona Dragon','deck','monster',3,'attack')
  ];actions[step]();return}
  if(index===8){const actions=[
