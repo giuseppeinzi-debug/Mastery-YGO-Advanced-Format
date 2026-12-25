@@ -954,3 +954,5 @@ body.combo-training-fullscreen #duelSimulator .field-banished>button{min-height:
  body.combo-training-fullscreen #duelSimulator .duel-combo-coach h3{font-size:9px}
  body.combo-training-fullscreen #duelSimulator .duel-coach-step{font-size:8px}
 }
+
+body.combo-training-fullscreen #duelSimulator .duel-coach-exit{display:block!important;min-height:22px;margin-top:2px;padding:2px 7px;border:1px solid #53627a;border-radius:6px;background:#172238;color:#cbd6e6;font-size:8px}
