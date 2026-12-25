@@ -1168,3 +1168,60 @@ body.combo-training-fullscreen #duelSimulator .duel-coach-exit{min-height:27px!i
 body.combo-training-fullscreen #duelSimulator .duel-training-history{margin:3px 0 0!important;gap:5px!important}
 body.combo-training-fullscreen #duelSimulator .duel-training-history button{min-height:27px!important;padding:3px 7px!important}
 @media(max-height:760px){body.combo-training-fullscreen #duelSimulator{grid-template-rows:32px minmax(100px,18vh) minmax(0,1fr) auto!important;gap:5px!important}body.combo-training-fullscreen #duelSimulator .official-field{grid-template-rows:minmax(0,1fr) 42px 42px!important;gap:3px!important}body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup,body.combo-training-fullscreen #duelSimulator .official-field .field-banished{height:42px!important;min-height:42px!important;max-height:42px!important}}
+
+/* Final field geometry: EMZ, Monster Zones and Spell/Trap Zones share equal cells. */
+body.combo-training-fullscreen #duelSimulator .official-field .field-main{
+ grid-template-columns:minmax(0,.72fr) minmax(0,4fr) minmax(0,.72fr)!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-center{
+ display:grid!important;grid-template-rows:repeat(3,minmax(0,1fr))!important;
+ grid-template-columns:minmax(0,1fr)!important;gap:4px!important;
+ min-width:0!important;min-height:0!important;height:100%!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots{
+ display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;
+ grid-template-rows:minmax(0,1fr)!important;gap:4px!important;
+ width:100%!important;max-width:none!important;min-width:0!important;
+ min-height:0!important;height:100%!important;margin:0!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .emz-slots{
+ grid-template-columns:repeat(5,minmax(0,1fr))!important;
+ max-width:none!important;margin:0!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .emz-slots .field-slot:nth-child(1){grid-column:2}
+body.combo-training-fullscreen #duelSimulator .official-field .emz-slots .field-slot:nth-child(2){grid-column:4}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot{
+ width:100%!important;height:100%!important;min-width:0!important;min-height:0!important;
+ box-sizing:border-box!important;overflow:hidden!important;padding:3px 1px!important;
+ display:flex!important;flex-direction:column!important;align-items:center!important;
+ justify-content:space-between!important;gap:2px!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .slot-label{
+ flex:0 0 auto!important;font-size:clamp(5px,1.35vw,7px)!important;
+ line-height:1.05!important;white-space:nowrap!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card{
+ flex:1 1 auto!important;min-width:0!important;min-height:0!important;
+ width:100%!important;max-width:100%!important;height:auto!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ overflow:visible!important;padding:0!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card img,
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card .duel-card-fallback{
+ width:auto!important;height:auto!important;max-width:92%!important;max-height:calc(100% - 2px)!important;
+ aspect-ratio:2/2.9!important;object-fit:contain!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card.card-defense img{
+ width:auto!important;height:auto!important;max-width:92%!important;max-height:calc(100% - 2px)!important;
+ transform:rotate(90deg)!important;object-fit:contain!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card.card-defense{
+ overflow:visible!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .slot-empty{
+ flex:1 1 auto!important;min-height:0!important;height:auto!important;
+ display:grid!important;place-items:center!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-coach-exit{
+ order:99!important;margin-top:5px!important;
+}
