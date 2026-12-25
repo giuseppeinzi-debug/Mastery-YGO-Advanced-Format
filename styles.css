@@ -1225,3 +1225,81 @@ body.combo-training-fullscreen #duelSimulator .official-field .field-slot .slot-
 body.combo-training-fullscreen #duelSimulator .duel-coach-exit{
  order:99!important;margin-top:5px!important;
 }
+
+/* V109: exact 7-column TCG board. Every field cell has identical dimensions. */
+body.combo-training-fullscreen #duelSimulator .official-field .field-main{
+ display:grid!important;
+ grid-template-columns:repeat(7,minmax(0,1fr))!important;
+ grid-template-rows:repeat(3,minmax(0,1fr))!important;
+ gap:4px!important;width:100%!important;height:100%!important;
+ min-width:0!important;min-height:0!important;margin:0!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-side,
+body.combo-training-fullscreen #duelSimulator .official-field .field-center{
+ display:contents!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .emz-slots{
+ display:contents!important;max-width:none!important;margin:0!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .emz-slots .field-slot:nth-child(1){
+ grid-column:3!important;grid-row:1!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .emz-slots .field-slot:nth-child(2){
+ grid-column:5!important;grid-row:1!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots{
+ display:contents!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots .field-slot{
+ grid-row:2!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots .field-slot:nth-child(1){grid-column:2!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots .field-slot:nth-child(2){grid-column:3!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots .field-slot:nth-child(3){grid-column:4!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots .field-slot:nth-child(4){grid-column:5!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.five-slots .field-slot:nth-child(5){grid-column:6!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slots.spell-slots .field-slot{grid-row:3!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile{
+ box-sizing:border-box!important;width:100%!important;height:100%!important;
+ min-width:0!important;min-height:0!important;max-height:none!important;
+ padding:3px 2px!important;display:flex!important;flex-direction:column!important;
+ align-items:center!important;justify-content:space-between!important;gap:2px!important;
+ overflow:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-zone-pile{grid-column:1!important;grid-row:2!important}
+body.combo-training-fullscreen #duelSimulator .official-field .graveyard-pile{grid-column:7!important;grid-row:2!important}
+body.combo-training-fullscreen #duelSimulator .official-field .extra-deck-pile{grid-column:1!important;grid-row:3!important}
+body.combo-training-fullscreen #duelSimulator .official-field .deck-zone-pile{grid-column:7!important;grid-row:3!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot,
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile{
+ border-radius:6px!important;border:1px solid #78927a!important;
+ background:#1b3d31!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot.occupied{background:#315642!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile>b,
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .slot-label{
+ font-size:clamp(5px,1.35vw,7px)!important;line-height:1.05!important;
+ text-align:center!important;white-space:normal!important;overflow-wrap:anywhere!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile>span{font-size:clamp(6px,1.5vw,8px)!important;text-align:center!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile .field-pile-preview{
+ flex:1 1 auto!important;min-height:0!important;width:100%!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;overflow:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile .field-pile-preview .duel-card{
+ width:100%!important;max-width:100%!important;max-height:100%!important;
+ min-height:0!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile .field-pile-preview .duel-card img{
+ width:auto!important;height:auto!important;max-width:90%!important;max-height:100%!important;object-fit:contain!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-pile .deck-stack{
+ font-size:clamp(18px,5vw,28px)!important;line-height:1!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card.card-defense img{
+ transform:rotate(90deg)!important;width:auto!important;height:auto!important;
+ max-width:100%!important;max-height:calc(100% - 2px)!important;object-fit:contain!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card{
+ max-width:100%!important;overflow:visible!important;
+}
