@@ -1346,3 +1346,32 @@ body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceu
 body.combo-training-fullscreen #duelSimulator .official-field .field-banished>button{
  min-width:0!important;min-height:20px!important;padding:2px 4px!important;font-size:6px!important;
 }
+
+/* Compact training header: selected combo on the left, Life Points on the right. */
+body.combo-training-fullscreen #duelSimulator .duel-top-status{
+ grid-row:1!important;grid-column:1!important;display:flex!important;align-items:center!important;
+ justify-content:space-between!important;gap:8px!important;min-width:0!important;height:34px!important;
+ box-sizing:border-box!important;padding:2px 7px!important;margin:0!important;
+ border:1px solid rgba(133,157,193,.28)!important;border-radius:8px!important;
+ background:rgba(22,34,55,.92)!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-top-combo{
+ flex:1 1 auto!important;min-width:0!important;overflow:hidden!important;text-overflow:ellipsis!important;
+ white-space:nowrap!important;text-align:left!important;font-size:clamp(10px,2.7vw,13px)!important;
+ line-height:1.2!important;font-weight:750!important;color:#edf3ff!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-top-lp{
+ flex:0 0 auto!important;display:flex!important;align-items:baseline!important;justify-content:flex-end!important;
+ gap:5px!important;white-space:nowrap!important;padding-left:8px!important;
+ border-left:1px solid rgba(133,157,193,.35)!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-top-lp span{
+ font-size:10px!important;font-weight:800!important;letter-spacing:.08em!important;color:#9eb4d4!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-top-lp strong{
+ font-size:19px!important;line-height:1!important;font-variant-numeric:tabular-nums!important;color:#fff!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-life-points{display:none!important}
+body.combo-training-fullscreen #duelSimulator .duel-lab-tabs,
+body.combo-training-fullscreen #duelSimulator .duel-version-indicator,
+body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!important}
