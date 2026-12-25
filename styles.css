@@ -876,3 +876,81 @@ button:disabled{cursor:not-allowed}
  #duelSimulator.combo-training-active .duel-hand .duel-card-fallback{width:38px;height:56px}
  #duelSimulator.combo-training-active .duel-combo-coach{padding:6px 7px}
 }
+
+
+/* Dedicated portrait training workspace: use the whole iPhone viewport.
+   Keep the actual TCG field geometry unchanged; only surrounding chrome is removed. */
+body.combo-training-fullscreen{overflow:hidden!important}
+body.combo-training-fullscreen .topbar,
+body.combo-training-fullscreen .sidebar,
+body.combo-training-fullscreen .mobile-footer{display:none!important}
+body.combo-training-fullscreen .app-shell{display:block!important;min-height:0!important;height:100dvh!important}
+body.combo-training-fullscreen .main-content{display:block!important;width:100%!important;height:100dvh!important;max-width:none!important;margin:0!important;padding:0!important;overflow:hidden!important}
+body.combo-training-fullscreen #duelSimulator{position:fixed!important;inset:0!important;z-index:50!important;width:100vw!important;height:100vh!important;height:100dvh!important;max-height:100vh!important;max-height:100dvh!important;margin:0!important;padding:env(safe-area-inset-top,0px) 7px env(safe-area-inset-bottom,0px)!important;overflow:hidden!important;overscroll-behavior:none!important;display:flex!important;flex-direction:column!important;gap:3px!important;background:#0b1020!important}
+body.combo-training-fullscreen #duelSimulator .duel-lab-tabs,
+body.combo-training-fullscreen #duelSimulator .duel-version-indicator,
+body.combo-training-fullscreen #duelSimulator .duel-combo-selector,
+body.combo-training-fullscreen #duelSimulator .duel-counters{display:none!important}
+body.combo-training-fullscreen #duelSimulator .duel-toolbar{order:0;flex:0 0 25px;min-height:25px;margin:0;padding:0;border:0;background:transparent}
+body.combo-training-fullscreen #duelSimulator .duel-toolbar>div:first-child,
+body.combo-training-fullscreen #duelSimulator .duel-actions{display:none!important}
+body.combo-training-fullscreen #duelSimulator .duel-history-actions{display:flex;justify-content:flex-end;gap:5px;width:100%;margin:0}
+body.combo-training-fullscreen #duelSimulator .duel-history-actions button{min-height:24px;padding:2px 8px;font-size:9px}
+body.combo-training-fullscreen #duelSimulator .duel-life-points{order:1;flex:0 0 34px;min-height:34px;margin:0;padding:3px 8px}
+body.combo-training-fullscreen #duelSimulator .duel-life-total{flex-direction:row;align-items:center;gap:7px}
+body.combo-training-fullscreen #duelSimulator .duel-life-total span{font-size:8px}
+body.combo-training-fullscreen #duelSimulator .duel-life-total strong{font-size:17px}
+body.combo-training-fullscreen #duelSimulator .duel-life-controls{gap:3px}
+body.combo-training-fullscreen #duelSimulator .duel-life-controls input{width:45px;min-height:25px;padding:2px;font-size:10px}
+body.combo-training-fullscreen #duelSimulator .duel-life-controls button{width:26px;height:25px;font-size:15px}
+body.combo-training-fullscreen #duelSimulator .duel-hand{order:2;flex:0 0 auto;margin:0;padding:4px 6px}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-zone-head{margin:0 0 2px}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-zone-head small{display:none}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-zone-head>span{min-width:18px;height:18px;font-size:9px}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-zone-cards{min-height:0;max-height:67px;gap:3px;padding:0;overflow-x:auto;overflow-y:hidden}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-card{flex:0 0 43px;padding:2px;gap:1px}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-card img,
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-card-fallback{width:37px;height:54px}
+body.combo-training-fullscreen #duelSimulator .duel-hand .duel-card>span:last-child{font-size:6px;line-height:1}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach{order:3;flex:0 0 auto;margin:0;padding:5px 7px}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach h3{margin:1px 0 2px;font-size:10px}
+body.combo-training-fullscreen #duelSimulator .duel-coach-head{font-size:7px}
+body.combo-training-fullscreen #duelSimulator .duel-coach-progress{height:2px;margin:2px 0}
+body.combo-training-fullscreen #duelSimulator .duel-coach-step{margin:2px 0;font-size:9px;line-height:1.15}
+body.combo-training-fullscreen #duelSimulator .duel-coach-note,
+body.combo-training-fullscreen #duelSimulator .duel-coach-outcome,
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach>p.duel-coach-warning,
+body.combo-training-fullscreen #duelSimulator .duel-coach-exit{display:none!important}
+body.combo-training-fullscreen #duelSimulator .duel-coach-controls{gap:5px;margin:3px 0 0}
+body.combo-training-fullscreen #duelSimulator .duel-coach-controls button{min-height:29px;padding:4px 8px;font-size:9px}
+body.combo-training-fullscreen #duelSimulator #comboCoachNext{flex:1;background:linear-gradient(135deg,#d9b66f,#9d7737);border-color:#e4c47f;color:#171717;font-size:10px;font-weight:900}
+body.combo-training-fullscreen #duelSimulator #comboCoachPrev{flex:0 0 auto}
+body.combo-training-fullscreen #duelSimulator .duel-position-picker{order:4;flex:0 0 auto;margin:0;padding:3px;gap:3px}
+body.combo-training-fullscreen #duelSimulator .duel-position-picker span{font-size:7px}
+body.combo-training-fullscreen #duelSimulator .duel-position-picker button{min-height:22px;padding:2px 4px;font-size:7px}
+body.combo-training-fullscreen #duelSimulator .official-field{order:5;flex:1 1 auto;min-height:0;margin:0;padding:8px;display:flex;flex-direction:column;justify-content:center;gap:4px;overflow:hidden}
+/* Keep .field-main, .field-slot and their dimensions untouched. Compact only auxiliary card areas. */
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup,
+body.combo-training-fullscreen #duelSimulator .field-banished{flex:0 0 auto;display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:4px 7px;margin:0;padding:3px 5px;min-width:0}
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup>b,
+body.combo-training-fullscreen #duelSimulator .field-banished>b{font-size:7px;white-space:nowrap}
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup>span,
+body.combo-training-fullscreen #duelSimulator .field-banished>span{font-size:7px;white-space:nowrap}
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup .duel-zone-cards,
+body.combo-training-fullscreen #duelSimulator .field-banished .duel-zone-cards{min-height:0;height:35px;max-height:35px;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;padding:0;gap:3px}
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup .duel-card,
+body.combo-training-fullscreen #duelSimulator .field-banished .duel-card{flex:0 0 24px;min-width:24px;padding:1px}
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup .duel-card img,
+body.combo-training-fullscreen #duelSimulator .field-banished .duel-card img,
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup .duel-card-fallback,
+body.combo-training-fullscreen #duelSimulator .field-banished .duel-card-fallback{width:20px;height:29px}
+body.combo-training-fullscreen #duelSimulator .field-extra-faceup>button,
+body.combo-training-fullscreen #duelSimulator .field-banished>button{min-height:22px;padding:2px 5px;font-size:7px}
+@media(max-height:760px){
+ body.combo-training-fullscreen #duelSimulator .duel-hand .duel-zone-cards{max-height:54px}
+ body.combo-training-fullscreen #duelSimulator .duel-hand .duel-card img,
+ body.combo-training-fullscreen #duelSimulator .duel-hand .duel-card-fallback{height:45px;width:31px}
+ body.combo-training-fullscreen #duelSimulator .duel-combo-coach{padding:3px 6px}
+ body.combo-training-fullscreen #duelSimulator .duel-combo-coach h3{font-size:9px}
+ body.combo-training-fullscreen #duelSimulator .duel-coach-step{font-size:8px}
+}
