@@ -147,7 +147,7 @@ function comboCoachActionLabel(){
    2:['Completa A-1','Sostituisci Ladyange con Dissolver','Attiva la Fusione di Dissolver','Usa Persona e Butler come materiali; Evoca Vortex','Risolvi l’effetto di Vortex: scegli la carta da rimettere nel Deck'],
    3:['Evoca Joker','Cerca Gentrude e attiva le scale','Pendulum Summon Gentrude','Evoca Raider’s Knight','Evoca Arc Rebellion'],
    5:['Normal Summon Synchron','Attiva Dissolver come scala','Evoca Dissolver con Synchron','Synchro Summon Chaos Angel','Risolvi l’effetto: scegli la carta da bandire'],
-   6:['Prepara Butler nel Cimitero','Attiva Seer e Arc nelle scale','Risolvi Butler e distruggi Seer','Conferma la risoluzione di Arc','Evoca Persona dal Deck'],
+   6:['Prepara Butler nel Cimitero','Attiva Seer e Arc nelle scale','Attiva Butler e scegli Seer come bersaglio','Risolvi Butler e distruggi Seer','Evoca Persona dal Deck'],
    8:['Attiva Seer come scala','Normal Summon Synchron','Evoca Seer con Synchron','Synchro Summon Solblaze','Evoca Seer dall’Extra Deck'],
    9:['Attiva Butler come scala','Normal Summon Synchron','Evoca Butler con Synchron','Synchro Summon Clear Wing','Risolvi l’effetto: conferma l’interazione']
   };
