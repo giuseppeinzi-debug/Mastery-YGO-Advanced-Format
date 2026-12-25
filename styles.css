@@ -956,3 +956,53 @@ body.combo-training-fullscreen #duelSimulator .field-banished>button{min-height:
 }
 
 body.combo-training-fullscreen #duelSimulator .duel-coach-exit{display:block!important;min-height:22px;margin-top:2px;padding:2px 7px;border:1px solid #53627a;border-radius:6px;background:#172238;color:#cbd6e6;font-size:8px}
+
+
+/* Combo practice: compress the duel field slightly and place the live move card below it. */
+body.combo-training-fullscreen #duelSimulator .official-field{
+ order:5;flex:1 1 0!important;min-height:0!important;
+ padding:5px!important;justify-content:center;gap:3px;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach{
+ order:6;flex:0 0 auto!important;min-height:0!important;
+ margin:0 0 2px!important;padding:7px 9px!important;
+ border:1px solid #8e7547;border-radius:10px;
+ background:linear-gradient(145deg,#1b2a40,#101a2b);
+ box-shadow:0 -4px 18px #0005;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-head{
+ display:flex;align-items:center;justify-content:space-between;gap:8px;
+ color:#e7c780;font-size:8px;font-weight:850;letter-spacing:.7px;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach h3{
+ margin:2px 0 3px!important;font-size:10px!important;line-height:1.15;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-progress{margin:3px 0;height:2px}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-step{
+ margin:3px 0 5px!important;font-size:10px!important;line-height:1.25;
+ color:#f1f4fa;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-controls{
+ display:flex;align-items:center;gap:6px;margin:4px 0 0;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-controls button{
+ min-height:31px;padding:5px 9px;font-size:9px;
+}
+body.combo-training-fullscreen #duelSimulator #comboCoachNext{
+ flex:1;background:linear-gradient(135deg,#d9b66f,#9d7737);
+ border-color:#e4c47f;color:#171717;font-size:10px;font-weight:900;
+}
+body.combo-training-fullscreen #duelSimulator #comboCoachPrev{flex:0 0 auto}
+body.combo-training-fullscreen #duelSimulator .duel-coach-exit{
+ display:block!important;width:100%;min-height:24px;margin:5px 0 0!important;
+ padding:3px 7px;border:0;border-radius:6px;background:#25344a;
+ color:#d5dfed;font-size:8px;font-weight:750;
+}
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-note,
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-outcome,
+body.combo-training-fullscreen #duelSimulator .duel-combo-coach>p.duel-coach-warning{display:none!important}
+@media(max-height:760px){
+ body.combo-training-fullscreen #duelSimulator .duel-combo-coach{padding:5px 7px!important}
+ body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-step{font-size:9px!important}
+ body.combo-training-fullscreen #duelSimulator .duel-coach-exit{min-height:21px;margin-top:3px!important}
+}
