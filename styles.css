@@ -1303,3 +1303,27 @@ body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-
 body.combo-training-fullscreen #duelSimulator .official-field .field-slot .duel-card{
  max-width:100%!important;overflow:visible!important;
 }
+
+/* Face-up Extra Deck and banished cards use the same legible miniature treatment as field piles. */
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-zone-cards,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-zone-cards{
+ height:40px!important;min-height:40px!important;max-height:40px!important;
+ display:flex!important;flex-wrap:nowrap!important;align-items:center!important;
+ justify-content:flex-start!important;gap:4px!important;overflow-x:auto!important;overflow-y:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-card,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-card{
+ flex:0 0 30px!important;width:30px!important;min-width:30px!important;max-width:30px!important;
+ height:39px!important;min-height:39px!important;max-height:39px!important;
+ display:flex!important;align-items:center!important;justify-content:center!important;
+ padding:1px!important;overflow:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-card img,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-card img,
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-card .duel-card-fallback,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-card .duel-card-fallback{
+ display:block!important;width:27px!important;height:37px!important;max-width:27px!important;max-height:37px!important;
+ object-fit:cover!important;border-radius:2px!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-card>span:not(.duel-card-fallback),
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-card>span:not(.duel-card-fallback){display:none!important}
