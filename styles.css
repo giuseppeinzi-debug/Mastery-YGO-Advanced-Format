@@ -1054,3 +1054,41 @@ body.combo-training-fullscreen #duelSimulator .duel-life-total strong{
   width:151.5%!important;transform:scale(.66)!important;margin:0 -25.75%!important;
  }
 }
+
+/* Final fit: contain the complete three-row field inside its frame.
+   The field frame remains fixed-height; scale only the inner board artwork. */
+body.combo-training-fullscreen #duelSimulator .official-field{
+ flex:0 0 34vh!important;height:34vh!important;max-height:34vh!important;
+ min-height:0!important;display:flex!important;flex-direction:column!important;
+ justify-content:space-between!important;gap:2px!important;
+ padding:3px!important;overflow:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-main{
+ flex:1 1 auto!important;min-height:0!important;height:0!important;
+ width:100%!important;margin:0!important;
+ transform:scale(.62)!important;transform-origin:center center!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished{
+ flex:0 0 24px!important;min-height:24px!important;height:24px!important;
+ max-height:24px!important;overflow:hidden!important;padding:1px 4px!important;
+ gap:3px!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-zone-cards,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-zone-cards{
+ height:20px!important;max-height:20px!important;min-height:20px!important;
+ overflow:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-card,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-card{flex:0 0 14px!important;min-width:14px!important}
+body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup .duel-card img,
+body.combo-training-fullscreen #duelSimulator .official-field .field-banished .duel-card img{width:12px!important;height:18px!important}
+body.combo-training-fullscreen #duelSimulator .duel-life-controls{display:none!important}
+body.combo-training-fullscreen #duelSimulator .duel-life-points{justify-content:flex-start!important}
+body.combo-training-fullscreen #duelSimulator .duel-life-total{width:100%;justify-content:flex-start!important}
+@media(max-height:760px){
+ body.combo-training-fullscreen #duelSimulator .official-field{flex-basis:31vh!important;height:31vh!important;max-height:31vh!important}
+ body.combo-training-fullscreen #duelSimulator .official-field .field-main{transform:scale(.56)!important}
+ body.combo-training-fullscreen #duelSimulator .official-field .field-extra-faceup,
+ body.combo-training-fullscreen #duelSimulator .official-field .field-banished{flex-basis:21px!important;height:21px!important;min-height:21px!important}
+}
