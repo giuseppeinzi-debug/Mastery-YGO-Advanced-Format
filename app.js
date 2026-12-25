@@ -137,7 +137,24 @@ function prepareComboTraining(index){
  while(chosen.length<5&&duelState.deck.length){const protectedNames=[...(config.keepInDeck||[]),...(config.opening||[])];const at=duelState.deck.findIndex(c=>!protectedNames.includes(c.name));if(at<0)break;chosen.push(duelState.deck.splice(at,1)[0])}
  chosen.forEach(card=>card.zone='hand');duelState.hand=chosen;duelHistory=[];window.comboTraining={index,step:0};
 }
-function comboCoachActionLabel(){const i=window.comboTraining?.index,step=window.comboTraining?.step;if(selectedDeckVersion==='v02'){const labels={6:['Prepara Butler nel Cimitero','Attiva Seer e Arc nelle scale','Risolvi Butler e distruggi Seer','Conferma la risoluzione di Arc','Evoca Persona dal Deck'],0:['Evoca Joker','Cerca Seer','Attiva le scale','Pendulum Summon Seer','Risolvi Butler e Arc'],1:['Completa A-1 e Link Summon I:P','Evoca S:P durante la Main Phase avversaria'],2:['Completa A-1 e Fusion Summon Vortex'],3:['Evoca Joker','Cerca Gentrude e attiva le scale','Pendulum Summon Gentrude','Evoca Raider’s Knight','Evoca Arc Rebellion'],5:['Normal Summon Synchron','Attiva Dissolver come scala','Evoca Dissolver con Synchron','Synchro Summon Chaos Angel','Conferma il risultato'],8:['Attiva Seer come scala','Normal Summon Synchron','Evoca Seer con Synchron','Synchro Summon Solblaze','Evoca Seer dall’Extra Deck'],9:['Attiva Butler come scala','Normal Summon Synchron','Evoca Butler con Synchron','Synchro Summon Clear Wing','Conferma il risultato']};if(labels[i])return labels[i][step]||'Conferma mossa'}return 'Conferma mossa';}
+function isComboTrainingAutomated(index){return selectedDeckVersion==='v02'?[0,1,2,3,5,6,8,9].includes(index):[0,1,2,3,4,5].includes(index)}
+function comboCoachActionLabel(){
+ const i=window.comboTraining?.index,step=window.comboTraining?.step;
+ if(selectedDeckVersion==='v02'){
+  const labels={
+   0:['Evoca Joker','Cerca Seer','Attiva le scale','Pendulum Summon Seer','Risolvi Butler e Arc'],
+   1:['Completa A-1','Link Summon I:P','Verifica board e scale','Link Summon S:P','Risolvi l’effetto di S:P: scegli la carta da bandire'],
+   2:['Completa A-1','Sostituisci Ladyange con Dissolver','Attiva la Fusione di Dissolver','Usa Persona e Butler come materiali; Evoca Vortex','Risolvi l’effetto di Vortex: scegli la carta da rimettere nel Deck'],
+   3:['Evoca Joker','Cerca Gentrude e attiva le scale','Pendulum Summon Gentrude','Evoca Raider’s Knight','Evoca Arc Rebellion'],
+   5:['Normal Summon Synchron','Attiva Dissolver come scala','Evoca Dissolver con Synchron','Synchro Summon Chaos Angel','Risolvi l’effetto: scegli la carta da bandire'],
+   6:['Prepara Butler nel Cimitero','Attiva Seer e Arc nelle scale','Risolvi Butler e distruggi Seer','Conferma la risoluzione di Arc','Evoca Persona dal Deck'],
+   8:['Attiva Seer come scala','Normal Summon Synchron','Evoca Seer con Synchron','Synchro Summon Solblaze','Evoca Seer dall’Extra Deck'],
+   9:['Attiva Butler come scala','Normal Summon Synchron','Evoca Butler con Synchron','Synchro Summon Clear Wing','Risolvi l’effetto: conferma l’interazione']
+  };
+  if(labels[i])return labels[i][step]||'Conferma mossa';
+ }
+ return isComboTrainingAutomated(i)?'Conferma mossa':'Conferma passaggio manuale';
+}
 function moveComboCard(name,from,to,slotIndex=null,position='attack'){
  const source=duelState[from],at=source.findIndex(c=>c.name===name);if(at<0)throw new Error('Carta non trovata: '+name+' in '+from);
  const card=source.splice(at,1)[0];card.zone=to;card.slotIndex=slotIndex;card.position=position;
@@ -274,7 +291,7 @@ function applyComboCoachAction(){
 }
 function renderComboCoachHTML(){
  const cfg=activeComboTrainingData()[window.comboTraining.index],step=window.comboTraining.step,total=cfg.steps.length;
- const isAutomated=selectedDeckVersion==='v02'?[0,1,2,3,5,6,8,9].includes(window.comboTraining.index):[0,1,2,3,4,5].includes(window.comboTraining.index),completed=window.comboTraining.completedSteps||0,finished=!!window.comboTraining.finished;
+ const isAutomated=isComboTrainingAutomated(window.comboTraining.index),completed=window.comboTraining.completedSteps||0,finished=!!window.comboTraining.finished;
  return '<section class="duel-combo-coach"><div class="duel-coach-head"><span>COMBO ASSISTANT · '+(isAutomated?'ESECUZIONE GUIDATA':'GUIDA PASSO-PASSO')+'</span><b>'+(finished?'COMPLETATA':('PASSO '+(step+1)+' / '+total))+'</b></div><h3>'+esc(cfg.title)+'</h3><div class="duel-coach-progress"><i style="width:'+(completed/total*100)+'%"></i></div><div class="duel-coach-move-label">MOSSA · '+(finished?'RISULTATO':('PASSO '+(step+1)))+'</div><p class="duel-coach-step">'+esc(finished?'Sequenza completata. Il campo è stato aggiornato e le mosse sono registrate.':cfg.steps[step])+'</p><div class="duel-coach-context"><b>LOGICA DELLA LINEA</b><span>'+esc(cfg.note)+'</span></div>'+(window.comboTraining.actionError?'<p class="duel-coach-warning">'+esc(window.comboTraining.actionError)+'</p>':'')+'<div class="duel-coach-controls"><button type="button" id="comboCoachPrev" '+(completed===0?'disabled':'')+'>← Indietro</button><button type="button" id="comboCoachNext" '+(finished?'disabled':'')+'>'+(finished?'Completata ✓':esc(comboCoachActionLabel())+' ✓')+'</button></div><div class="duel-coach-outcome"><b>Outcome atteso</b><span>'+esc(cfg.outcome)+'</span></div><p class="duel-coach-warning">'+(isAutomated?'Confermando, il simulatore sposta le carte indicate e registra il passaggio. Le regole e le risposte avversarie restano sotto il tuo controllo.':'Questa linea mostra ancora istruzioni guidate: l’esecuzione automatica delle mosse verrà aggiunta progressivamente.')+'</p><div class="duel-training-history"><button type="button" id="duelUndoTraining">↶ Annulla mossa</button><button type="button" id="duelResetTraining">⟲ Reset duello</button></div><button type="button" id="comboCoachExit" class="duel-coach-exit">← Torna alla scelta combo</button></section>';
 }
 function moveComboCoach(delta){if(!window.comboTraining)return;const cfg=activeComboTrainingData()[window.comboTraining.index];if(delta<0&&(window.comboTraining.completedSteps||0)>0){const snapshots=window.comboTraining.snapshots||[];const previous=snapshots.pop();if(previous){duelState=previous;window.comboTraining.completedSteps--;window.comboTraining.finished=false;window.comboTraining.step=Math.max(0,window.comboTraining.completedSteps)}}else if(delta>0)window.comboTraining.step=Math.max(0,Math.min(cfg.steps.length-1,window.comboTraining.step+delta));window.comboTraining.actionError=null;renderDuelSimulator()}
