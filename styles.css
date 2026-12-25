@@ -1029,3 +1029,28 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-cont
  body.combo-training-fullscreen #duelSimulator .duel-combo-coach{min-height:130px!important;max-height:38vh}
  body.combo-training-fullscreen #duelSimulator .duel-combo-coach .duel-coach-step{font-size:11px!important}
 }
+
+/* Final field containment: scale the whole board inside its own box, centered. */
+body.combo-training-fullscreen #duelSimulator .official-field{
+ width:100%!important;min-width:0!important;align-items:center!important;
+ justify-content:center!important;overflow:hidden!important;
+}
+body.combo-training-fullscreen #duelSimulator .official-field .field-main{
+ display:grid!important;flex:0 0 auto!important;
+ width:138.9%!important;max-width:none!important;
+ transform:scale(.72)!important;transform-origin:center center!important;
+ margin:0 -19.45%!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-life-points{
+ justify-content:center!important;gap:8px!important;
+}
+body.combo-training-fullscreen #duelSimulator .duel-life-controls{display:none!important}
+body.combo-training-fullscreen #duelSimulator .duel-life-total{width:100%;justify-content:center!important}
+body.combo-training-fullscreen #duelSimulator .duel-life-total strong{
+ font-variant-numeric:tabular-nums;min-width:4.5em;text-align:center;
+}
+@media(max-height:760px){
+ body.combo-training-fullscreen #duelSimulator .official-field .field-main{
+  width:151.5%!important;transform:scale(.66)!important;margin:0 -25.75%!important;
+ }
+}
