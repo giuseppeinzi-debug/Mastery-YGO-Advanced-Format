@@ -555,17 +555,6 @@
         "role": "Ricerca generica per strategie Ritual che utilizzano mostri Ritual entro il requisito di Livello."
       },
       {
-        "name": "Called by the Grave",
-        "category": "spells",
-        "type": "Spell · Quick-Play",
-        "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · 0 copie",
-        "effectSummary": "Bandisce un mostro dal Cimitero e nega gli effetti dei mostri con lo stesso nome fino alla fine del turno.",
-        "role": "Esempio di staple difensiva storica ora Forbidden."
-      },
-      {
         "name": "Cosmic Cyclone",
         "category": "spells",
         "type": "Spell · Quick-Play",
@@ -661,17 +650,6 @@
         "status": "Limited · massimo 1 copia totale",
         "effectSummary": "Aggiunge una Magia Terreno dal Deck alla mano.",
         "role": "Accesso a Field Spell chiave; la qualità dipende dal motore."
-      },
-      {
-        "name": "Triple Tactics Talent",
-        "category": "spells",
-        "type": "Spell · Normal",
-        "tags": [
-          "Generic"
-        ],
-        "status": "Forbidden · 0 copie",
-        "effectSummary": "Magia che offre scelta tra pesca, controllo mano o rimozione, se l'avversario ha attivato un effetto mostro durante la Main Phase.",
-        "role": "Esempio di staple generica storica ora Forbidden; non proporla per deck attuali."
       },
       {
         "name": "Typhoon",
