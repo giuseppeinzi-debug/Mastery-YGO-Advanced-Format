@@ -59,7 +59,10 @@ function renderKnowledge(view){
  }
 }
 function openDeck(id){currentView=null;currentDeck=library.decks.find(d=>d.id===id);currentChapter=null;selectedDeckVersion=selectedDeckVersions[id]||selectedDeckVersion||currentDeck?.versions?.find(v=>v.status==='CURRENT')?.id||currentDeck?.versions?.[0]?.id||null;renderNav();renderDeck()}function getActiveDeckChapters(d){return d?.versions?.find(v=>v.id===selectedDeckVersion)?.chapters||d?.chapters||[]}function renderDeck(){const base=library.decks.find(x=>x.id===currentDeck?.id)||currentDeck;const version=base?.versions?.find(v=>v.id===selectedDeckVersion);const d=version?.decklist?{...base,decklist:version.decklist,mainCount:version.mainCount??version.decklist.main.reduce((n,r)=>n+Number(r[1]||0),0),extraCount:version.extraCount??version.decklist.extra.reduce((n,r)=>n+Number(r[1]||0),0)}:base;currentDeck=d;const chapters=getActiveDeckChapters(base);main.innerHTML='<button class="back" id="homeBack">← Torna alla libreria</button><div class="deck-header '+(d.id==='arc-v-pendulum'?'deck-header-arcv':'')+'"><div><div class="eyebrow">'+esc(d.format)+' / DECK TOOL</div><h1>'+esc(d.name)+'</h1><p class="lead">'+esc(version?.description||d.subtitle)+'</p></div></div><div class="stats"><div class="stat"><strong>'+d.mainCount+'</strong><span>Main Deck</span></div><div class="stat"><strong>'+d.extraCount+'</strong><span>Extra Deck</span></div><div class="stat"><strong>'+(d.decklist?.side||[]).reduce((n,row)=>n+Number(row[1]||0),0)+' / 15</strong><span>Side Deck</span></div></div>'+'<div class="chapter-nav-wrap"><div class="chapter-nav-label">NAVIGA TRA I CAPITOLI</div><nav class="chapter-nav" aria-label="Navigazione capitoli">'+chapters.filter(c=>c.id!=='duel-simulator').map((c,i)=>'<button class="chapter-nav-button" type="button" data-chapter="'+c.id+'" aria-pressed="false"><span>'+String(i+1).padStart(2,'0')+'</span><b>'+esc(c.title)+'</b></button>').join('')+'</nav></div><div id="chapterContent" aria-live="polite"></div>';document.getElementById('homeBack').onclick=renderOverview;main.querySelectorAll('[data-chapter]').forEach(b=>b.onclick=()=>showChapter(b.dataset.chapter));if(d.id==='arc-v-pendulum'){fetch('data/card-images.json').then(r=>r.ok?r.json():{}).then(images=>{const src=images['Odd-Eyes Rebellion Dragon Overlord'];const hero=main.querySelector('.deck-header-arcv');if(src&&hero)hero.style.setProperty('--deck-cover-image','url("'+src+'")')}).catch(()=>{})}}const duelImageLookupPromises={};
-async function resolveCardImage(name){
+function canonicalCardImageName(name){return String(name||'').trim().replace(/\\s*[×xX]\\s*\\d+\\s*$/,'').trim()}
+async function resolveCardImage(rawName){
+ const name=canonicalCardImageName(rawName);
+ if(!name)return null;
  if(duelImages?.[name])return duelImages[name];
  if(duelImageLookupPromises[name])return duelImageLookupPromises[name];
  duelImageLookupPromises[name]=(async()=>{
@@ -79,7 +82,7 @@ async function resolveCardImage(name){
  return duelImageLookupPromises[name];
 }
 async function resolveMissingCardImages(names){
- const unique=[...new Set(names)].filter(name=>!duelImages?.[name]);
+ const unique=[...new Set(names.map(canonicalCardImageName).filter(Boolean))].filter(name=>!duelImages?.[name]);
  let cursor=0;
  const workers=Array.from({length:Math.min(4,unique.length)},async()=>{while(cursor<unique.length){const name=unique[cursor++];await resolveCardImage(name)}});
  await Promise.all(workers);
@@ -89,10 +92,10 @@ async function enhanceCardEntries(root){
  if(!root.querySelector('.card-role-legend')){const legend=document.createElement('p');legend.className='card-role-legend';legend.textContent='RUOLO NEL DECK · Le label descrivono la funzione strategica della carta in questa lista e nelle linee ARC-V Pendulum; non sono classificazioni assolute della carta.';root.prepend(legend)}
  let imageMap={},details={};
  try{const [ir,dr]=await Promise.all([fetch('data/card-images.json'),fetch('data/card-details.json')]);if(ir.ok)imageMap=await ir.json();if(dr.ok)details=await dr.json()}catch(e){console.warn('Dati carta non disponibili',e)}
- const entryNames=entries.map(entry=>entry.querySelector('.card-entry-head h3,.card-entry-head h4')?.textContent.trim()).filter(Boolean);await resolveMissingCardImages(entryNames.filter(name=>!imageMap[name]));Object.assign(imageMap,duelImages||{});
+ const entryNames=entries.map(entry=>canonicalCardImageName(entry.querySelector('.card-entry-head h3,.card-entry-head h4')?.textContent)).filter(Boolean);await resolveMissingCardImages(entryNames.filter(name=>!imageMap[name]));Object.assign(imageMap,duelImages||{});
  entries.forEach(entry=>{
   const heading=entry.querySelector('.card-entry-head h3,.card-entry-head h4');if(!heading)return;
-  const name=heading.textContent.trim(),src=imageMap[name],detail=details[name],role=CARD_ROLE_LABELS[name];
+  const name=canonicalCardImageName(heading.textContent),src=imageMap[name],detail=details[name],role=CARD_ROLE_LABELS[name];
   const roleChip=entry.querySelector('.card-role');if(roleChip&&role){roleChip.textContent=role.slice(0,2).join(' · ');roleChip.title=role[2]+' Ruolo contestuale alla strategia ARC-V '+(selectedDeckVersion==='v02'?'V02':'V01')+'.';roleChip.setAttribute('aria-label','Ruolo nel deck: '+role.slice(0,2).join(', ')+'. '+role[2]);}
   const body=document.createElement('div');body.className='card-entry-body';
   while(entry.firstChild)body.appendChild(entry.firstChild);entry.appendChild(body);
@@ -110,9 +113,9 @@ async function enhanceCardEntries(root){
 async function enhanceInteractionMaps(root){
  const nodes=[...root.querySelectorAll('.interaction-card[data-card]')];if(!nodes.length)return;
  let imageMap={};try{const res=await fetch('data/card-images.json');if(res.ok)imageMap=await res.json()}catch(e){console.warn('Miniature interazioni non disponibili',e)}
- const names=nodes.map(node=>node.dataset.card).filter(Boolean);await resolveMissingCardImages(names.filter(name=>!imageMap[name]));Object.assign(imageMap,duelImages||{});
+ const names=nodes.map(node=>canonicalCardImageName(node.dataset.card)).filter(Boolean);await resolveMissingCardImages(names.filter(name=>!imageMap[name]));Object.assign(imageMap,duelImages||{});
  nodes.forEach(node=>{
-  const name=node.dataset.card;if(!name)return;let img=node.querySelector('img');
+  const name=canonicalCardImageName(node.dataset.card);if(!name)return;let img=node.querySelector('img');
   if(!img){img=document.createElement('img');img.loading='lazy';img.decoding='async';node.prepend(img)}
   const fallback=()=>{const mark=document.createElement('span');mark.className='interaction-card-fallback';mark.textContent=name.slice(0,1);img.replaceWith(mark)};
   const src=imageMap[name];
