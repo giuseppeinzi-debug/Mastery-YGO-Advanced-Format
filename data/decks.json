@@ -540,6 +540,231 @@
           "content": "<p>Da compilare.</p>"
         }
       ]
+    },
+    {
+      "id": "speedroid",
+      "name": "Speedroid",
+      "subtitle": "Deck personale · Versione 01 · Legendary ARC-V Decks",
+      "format": "ADVANCED",
+      "mainCount": 40,
+      "extraCount": 15,
+      "objective": "Motore Synchro WIND: sviluppare materiali, modulare i Livelli e convertire le risorse in Synchro di livello crescente.",
+      "decklist": {
+        "main": [
+          [
+            "Effect Veiler",
+            1
+          ],
+          [
+            "Droll & Lock Bird",
+            2
+          ],
+          [
+            "Speedroid Terrortop",
+            3
+          ],
+          [
+            "Speedroid Double Yoyo",
+            1
+          ],
+          [
+            "Speedroid Taketomborg",
+            3
+          ],
+          [
+            "Speedroid Red-Eyed Dice",
+            1
+          ],
+          [
+            "Speedroid Den-Den Daiko Duke",
+            1
+          ],
+          [
+            "Ash Blossom & Joyous Spring",
+            1
+          ],
+          [
+            "Speedroid Marble Machine",
+            3
+          ],
+          [
+            "Nibiru, the Primal Being",
+            2
+          ],
+          [
+            "Speedroid CarTurbo",
+            2
+          ],
+          [
+            "Speedroid Ultra Hound",
+            1
+          ],
+          [
+            "Mulcharmy Fuwalos",
+            1
+          ],
+          [
+            "Speedroid Wing Synchron",
+            2
+          ],
+          [
+            "Speedroid Darumaknocker",
+            2
+          ],
+          [
+            "Speed Recovery",
+            2
+          ],
+          [
+            "Called by the Grave",
+            1
+          ],
+          [
+            "Triple Tactics Talent",
+            1
+          ],
+          [
+            "Speedroid Wheel",
+            3
+          ],
+          [
+            "Speedroid Scratch",
+            3
+          ],
+          [
+            "Infinite Impermanence",
+            2
+          ],
+          [
+            "Speedroid Dupligate",
+            1
+          ],
+          [
+            "Speedroid Clear Wing Wonder",
+            1
+          ]
+        ],
+        "extra": [
+          [
+            "Clear Wing Synchro Dragon",
+            1
+          ],
+          [
+            "Hi-Speedroid Chanbara",
+            1
+          ],
+          [
+            "Hi-Speedroid Hagoita",
+            1
+          ],
+          [
+            "Stardust Charge Warrior",
+            1
+          ],
+          [
+            "Hi-Speedroid Puzzle",
+            1
+          ],
+          [
+            "Clear Wing Fast Dragon",
+            1
+          ],
+          [
+            "Hi-Speedroid Kitedrake",
+            1
+          ],
+          [
+            "Hi-Speedroid Cork Shooter",
+            1
+          ],
+          [
+            "Crystal Clear Wing Synchro Dragon",
+            1
+          ],
+          [
+            "Hi-Speedroid Clear Wing Rider",
+            1
+          ],
+          [
+            "Crystal Clear Wing Over Synchro Dragon",
+            1
+          ],
+          [
+            "Hi-Speedroid Glider #2",
+            2
+          ],
+          [
+            "Hi-Speedroid Rubber Band Shooter",
+            2
+          ]
+        ],
+        "side": []
+      },
+      "versions": [
+        {
+          "id": "v01",
+          "label": "V01",
+          "title": "Lista originale Legendary ARC-V Decks",
+          "status": "CURRENT",
+          "mainCount": 40,
+          "extraCount": 15,
+          "trainingAvailable": false
+        }
+      ],
+      "deckEvolution": {
+        "summary": "La V01 conserva la configurazione originale del prodotto Legendary ARC-V Decks. Le evoluzioni saranno registrate in versioni successive, senza sovrascrivere la lista storica.",
+        "steps": [
+          {
+            "version": "V01",
+            "title": "Legendary ARC-V Decks",
+            "description": "Lista originale del prodotto Konami · 40 Main / 15 Extra."
+          }
+        ]
+      },
+      "chapters": [
+        {
+          "id": "anatomy",
+          "title": "Deck Anatomy",
+          "description": "Identità, struttura e lista V01",
+          "content": "<p><strong>Speedroid V01 – Legendary ARC-V Decks</strong> è la lista originale del prodotto Konami, registrata come base storica del progetto. La configurazione è composta da 40 carte Main Deck e 15 carte Extra Deck. La lista è stata ricontrollata sulle distinte del prodotto; non è una lista competitiva aggiornata né una proposta di modifica.</p><p><strong>Identità:</strong> archetipo WIND incentrato sulle Synchro Summon. Il motore combina mostri che si evocano facilmente, Tuner, manipolazione dei Livelli e strumenti di ricorsione. L'Extra Deck contiene anche un Link Monster, Hi-Speedroid Rubber Band Shooter.</p><h3>Main Deck · Mostri (26)</h3><table><thead><tr><th>Carta</th><th>Copie</th></tr></thead><tbody><tr><td>Effect Veiler</td><td>1</td></tr><tr><td>Droll & Lock Bird</td><td>2</td></tr><tr><td>Speedroid Terrortop</td><td>3</td></tr><tr><td>Speedroid Double Yoyo</td><td>1</td></tr><tr><td>Speedroid Taketomborg</td><td>3</td></tr><tr><td>Speedroid Red-Eyed Dice</td><td>1</td></tr><tr><td>Speedroid Den-Den Daiko Duke</td><td>1</td></tr><tr><td>Ash Blossom & Joyous Spring</td><td>1</td></tr><tr><td>Speedroid Marble Machine</td><td>3</td></tr><tr><td>Nibiru, the Primal Being</td><td>2</td></tr><tr><td>Speedroid CarTurbo</td><td>2</td></tr><tr><td>Speedroid Ultra Hound</td><td>1</td></tr><tr><td>Mulcharmy Fuwalos</td><td>1</td></tr><tr><td>Speedroid Wing Synchron</td><td>2</td></tr><tr><td>Speedroid Darumaknocker</td><td>2</td></tr></tbody></table><h3>Main Deck · Magie (10)</h3><table><thead><tr><th>Carta</th><th>Copie</th></tr></thead><tbody><tr><td>Speed Recovery</td><td>2</td></tr><tr><td>Called by the Grave</td><td>1</td></tr><tr><td>Triple Tactics Talent</td><td>1</td></tr><tr><td>Speedroid Wheel</td><td>3</td></tr><tr><td>Speedroid Scratch</td><td>3</td></tr></tbody></table><h3>Main Deck · Trappole (4)</h3><table><thead><tr><th>Carta</th><th>Copie</th></tr></thead><tbody><tr><td>Infinite Impermanence</td><td>2</td></tr><tr><td>Speedroid Dupligate</td><td>1</td></tr><tr><td>Speedroid Clear Wing Wonder</td><td>1</td></tr></tbody></table><h3>Extra Deck · 15 carte</h3><table><thead><tr><th>Carta</th><th>Copie</th></tr></thead><tbody><tr><td>Clear Wing Synchro Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Chanbara</td><td>1</td></tr><tr><td>Hi-Speedroid Hagoita</td><td>1</td></tr><tr><td>Stardust Charge Warrior</td><td>1</td></tr><tr><td>Hi-Speedroid Puzzle</td><td>1</td></tr><tr><td>Clear Wing Fast Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Kitedrake</td><td>1</td></tr><tr><td>Hi-Speedroid Cork Shooter</td><td>1</td></tr><tr><td>Crystal Clear Wing Synchro Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Clear Wing Rider</td><td>1</td></tr><tr><td>Crystal Clear Wing Over Synchro Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Glider #2</td><td>2</td></tr><tr><td>Hi-Speedroid Rubber Band Shooter</td><td>2</td></tr></tbody></table><p class='note'>V01 è congelata come lista di riferimento. Ogni modifica futura sarà registrata come V02 o successiva; non modificare questa lista quando si sviluppano nuove versioni.</p>"
+        },
+        {
+          "id": "engines",
+          "title": "Engine & Sub-engine",
+          "description": "Core Speedroid e funzionamento del motore",
+          "content": "<p>Il motore Speedroid occupa 29 carte: 19 mostri Speedroid e 10 Magie/Trappole Speedroid. Le restanti 11 carte sono Non-Engine.</p><h3>Accesso al motore</h3><ul><li><strong>Speedroid Terrortop:</strong> accesso autonomo quando non si controllano mostri; la sua Evocazione permette di cercare un altro mostro Speedroid.</li><li><strong>Speedroid Marble Machine:</strong> ricerca quando viene Evocata Normalmente; la sua restrizione alle Evocazioni Speciali WIND va pianificata prima di risolvere l'effetto.</li><li><strong>Speedroid Scratch:</strong> converte una carta Speedroid in mano in accesso a un mostro Speedroid dal Deck.</li><li><strong>Speedroid Wheel:</strong> estensione basata sul lancio del dado; il risultato determina le Evocazioni dal Deck e introduce variabilità.</li></ul><h3>Estensione e gestione risorse</h3><ul><li><strong>Taketomborg</strong> e <strong>CarTurbo</strong> facilitano la presenza di ulteriori corpi sul Terreno.</li><li><strong>Double Yoyo</strong> e <strong>Speed Recovery</strong> riutilizzano mostri dal Cimitero.</li><li><strong>Den-Den Daiko Duke</strong> offre una linea di recupero dal Cimitero per un Tuner Speedroid.</li><li><strong>Darumaknocker</strong> collega invio dal Deck, Evocazione Speciale e successivo accesso a Magie/Trappole Speedroid quando lascia il Terreno per il Cimitero.</li></ul><p class='note'>Le interazioni sono una mappa funzionale iniziale, non combo verificate. Costi, restrizioni e hard once per turn saranno verificati nelle schede carta per carta.</p>"
+        },
+        {
+          "id": "support",
+          "title": "Support & Extender",
+          "description": "Starter, estensione e gestione risorse",
+          "content": "<p>In questa sezione studieremo gli starter e gli extender della V01, distinguendo l'accesso iniziale al motore dalla capacità di proseguire dopo la prima Evocazione.</p><h3>Prima classificazione</h3><ul><li><strong>Starter/accesso:</strong> Terrortop, Marble Machine, Scratch.</li><li><strong>Extender:</strong> Taketomborg, CarTurbo, Double Yoyo, Speed Recovery.</li><li><strong>Tuner e regolazione dei Livelli:</strong> Red-Eyed Dice, Den-Den Daiko Duke, CarTurbo, Wing Synchron, Darumaknocker.</li><li><strong>Estensione variabile:</strong> Speedroid Wheel.</li></ul><p>La classificazione è funzionale e può sovrapporsi: una carta può svolgere ruoli diversi a seconda della mano e dello stato del Cimitero.</p><p class='note'>Prossimo approfondimento: schede individuali con testo, ruolo, condizioni, restrizioni e interazioni verificate.</p>"
+        },
+        {
+          "id": "nonengine",
+          "title": "Non-engine & Interaction",
+          "description": "Hand trap, protezioni e carte generiche",
+          "content": "<p>La V01 contiene 11 carte Non-Engine, ossia carte che non appartengono al motore Speedroid ma supportano l'interazione o la protezione.</p><h3>Mostri (7)</h3><ul><li>Effect Veiler ×1</li><li>Droll & Lock Bird ×2</li><li>Ash Blossom & Joyous Spring ×1</li><li>Nibiru, the Primal Being ×2</li><li>Mulcharmy Fuwalos ×1</li></ul><h3>Magie (2)</h3><ul><li>Called by the Grave ×1</li><li>Triple Tactics Talent ×1</li></ul><h3>Trappole (2)</h3><ul><li>Infinite Impermanence ×2</li></ul><p>Questa è la composizione originale, non un giudizio sulla sua adeguatezza al metagame attuale. Le valutazioni competitive verranno tenute separate dalla documentazione storica V01.</p>"
+        },
+        {
+          "id": "extra",
+          "title": "Extra Deck Mastery",
+          "description": "Analisi dei 15 mostri dell'Extra Deck",
+          "content": "<p>L'Extra Deck V01 contiene 15 carte: 14 Synchro Monster e 1 Link Monster.</p><h3>Synchro Monster (13? verificare)</h3><p>Il nucleo comprende i Synchro Speedroid e i payoff Clear Wing. Studieremo ogni carta in base a materiali, Livello, requisiti, effetto all'Evocazione, interazioni rapide e ruolo nelle linee.</p><h3>Link Monster</h3><ul><li><strong>Hi-Speedroid Rubber Band Shooter ×2</strong> – Link Monster di supporto all'accesso e alla conversione del motore; non è un Synchro.</li></ul><h3>Lista completa Extra Deck</h3><table><thead><tr><th>Carta</th><th>Copie</th></tr></thead><tbody><tr><td>Clear Wing Synchro Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Chanbara</td><td>1</td></tr><tr><td>Hi-Speedroid Hagoita</td><td>1</td></tr><tr><td>Stardust Charge Warrior</td><td>1</td></tr><tr><td>Hi-Speedroid Puzzle</td><td>1</td></tr><tr><td>Clear Wing Fast Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Kitedrake</td><td>1</td></tr><tr><td>Hi-Speedroid Cork Shooter</td><td>1</td></tr><tr><td>Crystal Clear Wing Synchro Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Clear Wing Rider</td><td>1</td></tr><tr><td>Crystal Clear Wing Over Synchro Dragon</td><td>1</td></tr><tr><td>Hi-Speedroid Glider #2</td><td>2</td></tr><tr><td>Hi-Speedroid Rubber Band Shooter</td><td>2</td></tr></tbody></table><p class='note'>Nessun mostro è ancora classificato come End Board verificata: le funzioni saranno validate durante l'Extra Deck Mastery.</p>"
+        },
+        {
+          "id": "interactions",
+          "title": "Interactions",
+          "description": "Timing, restrizioni e interazioni verificate",
+          "content": "<p>Archivio delle interazioni tra carte Speedroid, con attenzione a timing, costi, restrizioni di Evocazione, condizioni di attivazione e risoluzione delle catene.</p><p><strong>Stato:</strong> non ancora verificato. Le interazioni verranno aggiunte solo dopo analisi del testo ufficiale e test della linea.</p>"
+        },
+        {
+          "id": "endboards",
+          "title": "End Board Development",
+          "description": "Costruzione e verifica delle board",
+          "content": "<p>Le End Board della Speedroid V01 non sono ancora definite. Non registriamo come risultato verificato una board ipotetica: prima analizzeremo le opzioni dell'Extra Deck e poi costruiremo linee realistiche, indicando interazioni disponibili e vulnerabilità.</p><p><strong>Stato:</strong> da sviluppare e testare.</p>"
+        }
+      ]
     }
   ]
 }
