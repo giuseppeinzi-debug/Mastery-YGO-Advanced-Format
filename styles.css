@@ -1431,3 +1431,21 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .deck-card-speedroid .deck-card-content{z-index:2;max-width:62%}
 @media(max-width:760px){.deck-card-speedroid .speedroid-cover-art{width:64%;object-position:center 42%}.deck-card-speedroid .deck-card-content{max-width:64%}}
 @media(max-width:420px){.deck-card-speedroid .speedroid-cover-art{width:64%;object-position:center 42%}.deck-card-speedroid .deck-card-content{max-width:62%}}
+
+
+/* Collection-first Home: horizontal, swipeable deck carousel. */
+.deck-collection-section{margin-top:24px}
+.deck-collection-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin:0 0 14px}
+.deck-collection-heading h2{margin:5px 0 4px;font-size:clamp(22px,3vw,30px);letter-spacing:-.02em}
+.deck-collection-heading p{margin:0;color:var(--muted);font-size:13px}
+.deck-carousel-controls{display:flex;align-items:center;gap:9px;flex:0 0 auto}
+.deck-carousel-count{min-width:42px;text-align:center;color:var(--muted);font-size:11px;font-variant-numeric:tabular-nums}
+.deck-carousel-arrow{width:36px;height:36px;border:1px solid var(--line);border-radius:50%;background:#172238;color:var(--text);font-size:25px;line-height:1;cursor:pointer}
+.deck-carousel-arrow:hover{border-color:var(--gold);color:var(--gold)}
+.deck-carousel{display:grid;grid-auto-flow:column;grid-auto-columns:100%;gap:14px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding:2px 1px 14px}
+.deck-carousel::-webkit-scrollbar{display:none}
+.deck-carousel>.deck-card{width:100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always}
+.deck-carousel .deck-card-cover{min-height:320px}
+.deck-carousel .deck-card.is-expanded{min-height:360px}
+@media(min-width:900px){.deck-carousel{grid-auto-columns:100%}}
+@media(max-width:600px){.deck-collection-heading{align-items:center}.deck-collection-heading h2{font-size:22px}.deck-collection-heading p{max-width:245px}.deck-carousel-controls{gap:5px}.deck-carousel-arrow{width:32px;height:32px}.deck-carousel .deck-card-cover{min-height:320px}.deck-carousel .deck-card.is-expanded{min-height:390px}}
