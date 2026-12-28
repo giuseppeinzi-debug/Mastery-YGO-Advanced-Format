@@ -147,7 +147,9 @@ const COMBO_TRAINING_DATA_V02=[
 {title:"C-3 · Solblaze Synchro Rebuild",opening:["Performapal Odd-Eyes Synchron","Performapal Odd-Eyes Seer"],steps:["Attiva Seer nella Pendulum Zone (Scala 1).","Normal Summon Synchron (Tuner, Livello 2).","Attiva Synchron: bersaglia Seer nella Pendulum Zone, Evocalo con effetti negati e Synchro Summon immediatamente dopo.","Synchro Summon Solblaze (Livello 8) usando Synchron 2 + Seer 6; Seer va face-up nell'Extra Deck.","Solblaze è Special Summoned: Evoca Seer face-up dall'Extra Deck."],outcome:"Solblaze + Seer sul Terreno. Seer ha effetti negati; finché resta scoperto, Solblaze limita le Special Summon ai Pendulum.",note:"Mano minima Synchron + Seer. Ricostruzione di presenza, non negazione."},
 {title:"C-4 · Clear Wing Defensive Rebuild",opening:["Performapal Odd-Eyes Synchron","Performapal Odd-Eyes Butler"],steps:["Attiva Butler nella Pendulum Zone (Scala 2).","Normal Summon Synchron (Tuner DARK, Livello 2).","Attiva Synchron: bersaglia Butler nella Pendulum Zone, Evocalo con effetti negati e Synchro Summon immediatamente dopo.","Synchro Summon Clear Wing usando Synchron 2 + Butler 5 = Livello 7.","Usa Clear Wing per negare una volta per turno l'attivazione di un effetto di un altro mostro Livello 5+ sul Terreno, oppure un effetto mostro che bersaglia soltanto un mostro Livello 5+."],outcome:"Clear Wing Synchro Dragon con una negazione condizionata agli effetti dei mostri.",note:"Mano minima Synchron + Butler. Non nega Magie/Trappole né ogni effetto mostro."}
 ];
-function activeComboTrainingData(){return selectedDeckVersion==='v02'?COMBO_TRAINING_DATA_V02:COMBO_TRAINING_DATA}
+
+const SPEEDROID_COMBO_TRAINING_DATA=[{title:"SR-01 · Terrortop → Clear Wing",opening:["Speedroid Terrortop"],keepInDeck:["Speedroid Taketomborg","Speedroid Red-Eyed Dice"],steps:["Evoca Specialmente Speedroid Terrortop dalla mano: non controlli mostri.","Risolvi Terrortop e aggiungi Speedroid Taketomborg dal Deck alla mano.","Evoca Specialmente Taketomborg dalla mano: controlli un mostro VENTO.","Tributa Taketomborg; Evoca Specialmente Speedroid Red-Eyed Dice dal Deck. Da ora, per il resto del turno, puoi Evocare Specialmente solo mostri VENTO.","Attiva Red-Eyed Dice, bersaglia Terrortop e rendilo Livello 6. Dice resta Tuner di Livello 1.","Synchro Summon Clear Wing Synchro Dragon usando Terrortop Livello 6 + Red-Eyed Dice Tuner Livello 1 = Livello 7."],outcome:"Clear Wing Synchro Dragon sul Terreno. Terrortop, Taketomborg e Red-Eyed Dice nel Cimitero. Normal Summon ancora disponibile; lock VENTO applicato.",note:"Mano iniziale: Terrortop + 4 carte casuali. Taketomborg e Red-Eyed Dice restano nel Deck fino ai rispettivi passaggi. Linea didattica da testare nel simulatore; il simulatore registra le zone, non applica un motore completo di regole."}];
+function activeComboTrainingData(){if(currentDeck?.id==='speedroid')return SPEEDROID_COMBO_TRAINING_DATA;return selectedDeckVersion==='v02'?COMBO_TRAINING_DATA_V02:COMBO_TRAINING_DATA}
 function setupComboNavigation(root){const tabs=[...root.querySelectorAll('[data-combo-tab]')],panels=[...root.querySelectorAll('[data-combo-panel]')],current=root.querySelector('#comboCurrent');const activate=(index)=>{tabs.forEach((tab,i)=>{const active=i===index;tab.classList.toggle('active',active);tab.setAttribute('aria-selected',active?'true':'false')});panels.forEach((panel,i)=>{panel.classList.toggle('active',i===index)});if(current)current.textContent='COMBO 0'+(index+1)+' / '+String(tabs.length).padStart(2,'0')};tabs.forEach((tab,i)=>tab.addEventListener('click',()=>activate(i)));activate(0)}
 
 
@@ -174,9 +176,10 @@ function prepareComboTraining(index){
  while(chosen.length<5&&duelState.deck.length){const protectedNames=[...(config.keepInDeck||[]),...(config.opening||[])];const at=duelState.deck.findIndex(c=>!protectedNames.includes(c.name));if(at<0)break;chosen.push(duelState.deck.splice(at,1)[0])}
  chosen.forEach(card=>card.zone='hand');duelState.hand=chosen;duelHistory=[];window.comboTraining={index,step:0};
 }
-function isComboTrainingAutomated(index){return selectedDeckVersion==='v02'?[0,1,2,3,5,6,8,9].includes(index):[0,1,2,3,4,5].includes(index)}
+function isComboTrainingAutomated(index){if(currentDeck?.id==='speedroid')return index===0;return selectedDeckVersion==='v02'?[0,1,2,3,5,6,8,9].includes(index):[0,1,2,3,4,5].includes(index)}
 function comboCoachActionLabel(){
  const i=window.comboTraining?.index,step=window.comboTraining?.step;
+ if(currentDeck?.id==='speedroid'){const labels=[['Evoca Terrortop','Cerca Taketomborg','Evoca Taketomborg','Tributa Taketomborg; Evoca Dice','Modifica Terrortop a Livello 6','Synchro Summon Clear Wing']];return labels[i]?.[step]||'Conferma mossa'}
  if(selectedDeckVersion==='v02'){
   const labels={
    0:['Evoca Joker','Cerca Seer','Attiva le scale','Pendulum Summon Seer','Risolvi Butler e Arc'],
@@ -251,6 +254,14 @@ function applyV01ComboPlan(index,step){
  return; // Linea custom: conferma manuale del passaggio, senza simulare spostamenti non verificati.
 }
 function applyComboPlan(index,step){
+ if(currentDeck?.id==='speedroid'){const actions=[
+ ()=>moveComboCard('Speedroid Terrortop','hand','monster',2,'attack'),
+ ()=>moveComboCard('Speedroid Taketomborg','deck','hand'),
+ ()=>moveComboCard('Speedroid Taketomborg','hand','monster',3,'attack'),
+ ()=>{moveComboCard('Speedroid Taketomborg','monster','graveyard');moveComboCard('Speedroid Red-Eyed Dice','deck','monster',3,'attack')},
+ ()=>{const terrortop=duelState.monster.find(c=>c.name==='Speedroid Terrortop');if(!terrortop)throw new Error('Terrortop non è sul Terreno.');terrortop.level=6},
+ ()=>{moveComboCard('Speedroid Terrortop','monster','graveyard');moveComboCard('Speedroid Red-Eyed Dice','monster','graveyard');moveComboCard('Clear Wing Synchro Dragon','extra','monster',2,'attack')}
+ ];if(!actions[step])throw new Error('Passaggio combo non disponibile.');actions[step]();return}
  if(selectedDeckVersion!=='v02')return applyV01ComboPlan(index,step);
  const commonA1=()=>{moveIfPresent('Performapal Skullcrobat Joker','hand','monster',2,'attack');moveIfPresent('Performapal Odd-Eyes Seer','deck','hand');moveIfPresent('Performapal Ladyange','hand','spelltrap',0,'pendulum');moveIfPresent('Odd-Eyes Arc Pendulum Dragon','hand','spelltrap',4,'pendulum');moveIfPresent('Performapal Odd-Eyes Seer','hand','monster',1,'defense');moveIfPresent('Performapal Odd-Eyes Butler','deck','graveyard',null,'faceup');moveIfPresent('Performapal Odd-Eyes Butler','graveyard','monster',3,'attack');moveIfPresent('Performapal Odd-Eyes Seer','monster','extraFaceUp');moveIfPresent('Odd-Eyes Persona Dragon','deck','monster',4,'attack')};
  if(index===0){const actions=[
@@ -349,6 +360,7 @@ function openDuelCardBrowser(zone){
 }
 
 function renderComboTrainingSelector(){
+ if(currentDeck?.id==='speedroid'){const choices=[{short:'Terrortop → Clear Wing',status:'READY'}];const active=window.comboTraining?.index??0;return '<section class="duel-combo-selector"><div class="duel-combo-selector-heading"><div><span class="eyebrow">ALLENAMENTO COMBO · SPEEDROID V01</span><h2>Scegli la linea</h2></div><span>1 linea guidata</span></div><div class="duel-combo-selector-grid">'+choices.map((c,i)=>'<button type="button" class="duel-combo-option '+(i===active?'active ':'')+'" data-select-combo="'+i+'"><span class="duel-combo-option-number">01</span><span class="duel-combo-option-name">'+esc(c.short)+'</span><span class="duel-combo-option-status">LINEA GUIDATA · DA TESTARE</span></button>').join('')+'</div></section>'}
  const isV02=selectedDeckVersion==='v02';
  const choices=isV02?[
  'A-1 · Persona Control','A-2 · I:P → S:P','A-3 · Vortex Control','B-1 · Arc Rebellion','B-2 · Accesscode','B-3 · Chaos Angel','C-1 · Butler / Arc','C-2 · Exceed Recovery','C-3 · Solblaze','C-4 · Clear Wing'
