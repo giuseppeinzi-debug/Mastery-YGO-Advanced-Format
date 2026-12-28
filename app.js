@@ -371,7 +371,34 @@ function renderComboTrainingSelector(){
  return '<section class="duel-combo-selector"><div class="duel-combo-selector-heading"><div><span class="eyebrow">ALLENAMENTO COMBO</span><h2>Scegli la linea</h2></div><span>'+(isV02?'10 destinazioni V02':'Combo V01')+'</span></div><div class="duel-combo-selector-grid">'+choices.map((c,i)=>'<button type="button" class="duel-combo-option '+(i===active?'active ':'')+(c.status==='CONDITIONAL'?'is-scouting':'')+'" data-select-combo="'+i+'"><span class="duel-combo-option-number">'+String(i+1).padStart(2,'0')+'</span><span class="duel-combo-option-name">'+esc(c.short)+'</span><span class="duel-combo-option-status">'+(c.status==='READY'?'LINEA GUIDATA':'SETUP CONDIZIONALE')+'</span></button>').join('')+'</div></section>';
 }
 function renderDuelVersionIndicator(){const version=selectedDeckVersion==='v02'?'V02':'V01';const label=version==='V02'?'ARC-V 3x':'Deck originale';return '<div class="duel-version-indicator" role="status" aria-label="Versione deck attiva '+version+'"><span class="duel-version-label">VERSIONE ATTIVA</span><strong>'+version+'</strong><span class="duel-version-name">'+label+'</span></div>'}
+function renderSpeedroidInteractionTest(root){
+ const groups=[
+ ['01 · ACCESSO AL MOTORE',[
+ ['Speedroid Terrortop','Starter · Special Summon + search','Se non controlli mostri si Evoca dalla mano; quando viene Evocato cerca un altro Speedroid. La linea base prende Taketomborg.'],
+ ['Speedroid Taketomborg','Extender · Tuner access','Si Evoca se controlli un mostro VENTO; tributandosi chiama un Tuner Speedroid dal Deck e applica il lock VENTO.'],
+ ['Speedroid Marble Machine','Normal Summon · search','Alla Normal Summon cerca un mostro Speedroid; dopo la risoluzione limita le Special Summon ai mostri VENTO.'],
+ ['Speedroid Scratch','Search · setup GY','Scarta una carta Speedroid per cercare un mostro Speedroid con nome diverso; lo scarto può preparare effetti dal Cimitero.']]],
+ ['02 · ESTENSIONE E CONVERSIONE',[
+ ['Speedroid Red-Eyed Dice','Tuner · Level modulation','Quando viene Evocato bersaglia un altro Speedroid che controlli e dichiara un Livello da 1 a 6 fino a fine turno.'],
+ ['Speedroid Den-Den Daiko Duke','GY extender · Tuner','Dal Cimitero si bandisce per Evocare un Tuner Speedroid dalla mano o dal Cimitero; non può chiamarlo dal Deck.'],
+ ['Speedroid Double Yoyo','Normal Summon · revival','Alla Normal Summon rianima un Speedroid di Livello 3 o inferiore dal Cimitero.'],
+ ['Speedroid Wheel','Random extender · Levels','Evoca Speedroid dal Deck in base al risultato del dado; gli effetti dei mostri evocati vengono annullati.']]],
+ ['03 · CONVERSIONE SYNCHRO',[
+ ['Hi-Speedroid Cork Shooter','Synchro Tuner · Level 3','Con materiali Speedroid può recuperare una Magia/Trappola Speedroid oppure rievocare i materiali Speedroid dal Cimitero, secondo la condizione scelta.'],
+ ['Clear Wing Synchro Dragon','Level 7 · Conditional negation','Due negazioni distinte: effetto di un altro mostro Livello 5+ sul Terreno; oppure effetto di mostro che bersaglia un solo mostro Livello 5+ sul Terreno.'],
+ ['Crystal Clear Wing Synchro Dragon','Level 10 · Negate + protection','Richiede un Tuner Synchro e un non-Tuner Clear Wing. Nega una Magia/Trappola; contro un effetto mostro avversario ottiene protezione dagli effetti attivati dei mostri avversari e ATK.'],
+ ['Hi-Speedroid Clear Wing Rider','Level 11 · Tag-out','Durante la Main Phase avversaria può offrirsi, se Synchro Evocato, per Evocare fino a due Synchro VENTO di Livello 7 con nomi differenti.']]],
+ ['04 · INTERAZIONI E FOLLOW-UP',[
+ ['Speedroid Darumaknocker','GY trigger · search + removal','Se mandato dal Terreno al Cimitero aggiunge una Magia/Trappola Speedroid; se controlli un Clear Wing può anche distruggere un mostro sul Terreno.'],
+ ['Speedroid Clear Wing Wonder','Normal Trap · removal / dodge','Distrugge carte avversarie fino al numero di Tipi diversi tra i Synchro VENTO che controlli. Dal Cimitero, quando l’avversario Evoca Specialmente, può bandire temporaneamente un tuo Synchro VENTO e farlo tornare.'],
+ ['Hi-Speedroid Glider #2','Synchro Tuner · revival','Quando Synchro Evocato rianima un Synchro VENTO non-Tuner di Livello 7 o inferiore. Dal Cimitero può aumentare di 5 i Livelli dei mostri avversari se controlli un Clear Wing e l’avversario Evoca Specialmente.'],
+ ['Speedroid Dupligate','Trap · GY extender / bounce','Dal Cimitero può bandirsi per diventare un Tuner VENTO di Livello 1; come Trappola può rimbalzare una carta pagando un mostro VENTO dal Cimitero.']]]
+ ];
+ root.innerHTML='<div class="duel-lab-tabs"><button type="button" data-duel-panel="field">Campo di duello</button><button type="button" class="active" data-duel-panel="interactions">Linee strategiche</button></div>'+renderDuelVersionIndicator()+'<section class="speedroid-interaction-panel"><div class="eyebrow">SPEEDROID V01 · STRATEGY MAP</div><h2>Linee strategiche Speedroid</h2><p class="lead">Mappa dedicata al motore Synchro VENTO. Le relazioni mostrano accessi, vincoli e follow-up: non sostituiscono una combo completa verificata.</p>'+groups.map(g=>'<section class="interaction-section"><div class="interaction-section-heading"><h3>'+g[0]+'</h3></div><div class="interaction-flow">'+g[1].map(item=>'<article class="interaction-link"><div class="interaction-cards"><div class="interaction-card"><b>'+esc(item[0])+'</b><small>'+esc(item[1])+'</small></div></div><p>'+item[2]+'</p></article>').join('')+'</div></section>').join('')+'<p class="note">Il lock VENTO di Taketomborg e Marble Machine e il lock Synchro-only di Rubber Band Shooter sono restrizioni distinte. Pianifica l’ordine delle evocazioni prima di attivarli.</p></section>';
+ root.querySelectorAll('[data-duel-panel]').forEach(b=>b.onclick=()=>{duelPanelView=b.dataset.duelPanel;renderDuelSimulator()});
+}
 function renderRevolutionInteractionTest(root){
+ if(currentDeck?.id==='speedroid'){renderSpeedroidInteractionTest(root);return;}
  const imageFor=name=>(typeof duelImages!=='undefined'&&duelImages?duelImages[name]:null);
  const cardImage=name=>{const src=imageFor(name);return src?'<img src="'+esc(src)+'" alt="'+esc(name)+'">':'<span class="rev-map-card-fallback">'+esc(name.charAt(0))+'</span>'};
  const cards=[
