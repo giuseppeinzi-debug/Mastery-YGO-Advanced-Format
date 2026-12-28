@@ -21,8 +21,8 @@ for (const deck of data.decks || []) {
   }
   for (const chapter of deck.chapters || []) {
     const html = chapter.content || '';
-    for (const match of html.matchAll(/class=["'][^"']*card-entry[^"']*["'][^>]*>[\\s\\S]*?<h[34][^>]*>([^<]+)<\\/h[34]/gi)) {
-      const name = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/\\s*[×xX]\\s*\\d+\\s*$/, '').trim();
+    for (const match of html.matchAll(/class=["'][^"']*card-entry[^"']*["'][^>]*>[\s\S]*?<h[34][^>]*>([^<]+)<\\/h[34]/gi)) {
+      const name = match[1].replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/\s*[×xX]\s*\\d+\s*$/, '').trim();
       if (name) names.add(name);
     }
     for (const match of html.matchAll(/data-card=["']([^"']+)["']/g)) if (match[1]) names.add(match[1]);
@@ -36,7 +36,7 @@ await fs.mkdir(outDir, { recursive: true });
 const mapping = { ...existing };
 const details = {};
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
-const canonical = name => String(name || '').replace(/\\s*[×xX]\\s*\\d+\\s*$/, '').trim();
+const canonical = name => String(name || '').replace(/\s*[×xX]\s*\\d+\s*$/, '').trim();
 
 for (const rawName of [...names]) {
   const name = canonical(rawName);
@@ -89,6 +89,6 @@ for (const rawName of [...names]) {
   }
   await sleep(100);
 }
-await fs.writeFile('data/card-images.json', JSON.stringify(mapping, null, 2) + '\\n');
-await fs.writeFile('data/card-details.json', JSON.stringify(details, null, 2) + '\\n');
+await fs.writeFile('data/card-images.json', JSON.stringify(mapping, null, 2) + '\n');
+await fs.writeFile('data/card-details.json', JSON.stringify(details, null, 2) + '\n');
 console.log('Miniature pronte:', Object.keys(mapping).length, 'immagini;', Object.keys(details).length, 'schede carta; deck analizzati:', (data.decks || []).length);
