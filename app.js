@@ -66,26 +66,33 @@ async function resolveCardImage(rawName){
  if(duelImages?.[name])return duelImages[name];
  if(duelImageLookupPromises[name])return duelImageLookupPromises[name];
  duelImageLookupPromises[name]=(async()=>{
-  const cacheKey='ygo-card-image-v1:'+name;
-  try{const saved=localStorage.getItem(cacheKey);if(saved){const parsed=JSON.parse(saved);if(parsed?.url){duelImages=duelImages||{};duelImages[name]=parsed.url;return parsed.url}}}catch(e){}
-  try{
-   let response=await fetch('https://db.ygoprodeck.com/api/v7/cardinfo.php?name='+encodeURIComponent(name));
-   if(!response.ok)response=await fetch('https://db.ygoprodeck.com/api/v7/cardinfo.php?fname='+encodeURIComponent(name));
-   if(!response.ok)return null;
-   const json=await response.json();
-   const card=(json.data||[]).find(x=>x.name.toLowerCase()===name.toLowerCase())||(json.data||[])[0];
-   const url=card?.card_images?.[0]?.image_url_small||card?.card_images?.[0]?.image_url||null;
-   if(url){duelImages=duelImages||{};duelImages[name]=url;try{localStorage.setItem(cacheKey,JSON.stringify({url}))}catch(e){}}
-   return url;
-  }catch(error){console.warn('Card image lookup failed:',name,error);return null}
+  const cacheKey='ygo-card-image-v2:'+name;
+  try{const saved=localStorage.getItem(cacheKey);if(saved){const parsed=JSON.parse(saved);if(parsed?.url){duelImages[name]=parsed.url;return parsed.url}}}catch(e){}
+  const queries=[
+   'https://db.ygoprodeck.com/api/v7/cardinfo.php?name='+encodeURIComponent(name),
+   'https://db.ygoprodeck.com/api/v7/cardinfo.php?fname='+encodeURIComponent(name)
+  ];
+  for(const url of queries){
+   try{
+    const response=await fetch(url,{cache:'force-cache'});
+    if(!response.ok)continue;
+    const json=await response.json();
+    const cards=Array.isArray(json.data)?json.data:[];
+    const card=cards.find(x=>String(x.name||'').toLowerCase()===name.toLowerCase());
+    if(!card)continue;
+    const image=card.card_images?.find(x=>x.image_url_small||x.image_url);
+    const imageUrl=image?.image_url_small||image?.image_url;
+    if(imageUrl){duelImages[name]=imageUrl;try{localStorage.setItem(cacheKey,JSON.stringify({url:imageUrl}))}catch(e){}return imageUrl}
+   }catch(error){console.warn('Card image lookup failed:',name,error)}
+  }
+  return null;
  })();
  return duelImageLookupPromises[name];
 }
 async function resolveMissingCardImages(names){
  const unique=[...new Set(names.map(canonicalCardImageName).filter(Boolean))].filter(name=>!duelImages?.[name]);
- let cursor=0;
- const workers=Array.from({length:Math.min(4,unique.length)},async()=>{while(cursor<unique.length){const name=unique[cursor++];await resolveCardImage(name)}});
- await Promise.all(workers);
+ // Resolve in small batches to avoid API throttling on mobile browsers.
+ for(let i=0;i<unique.length;i+=3)await Promise.all(unique.slice(i,i+3).map(resolveCardImage));
 }
 async function enhanceCardEntries(root){
  const entries=[...root.querySelectorAll('.card-entry')];if(!entries.length)return;
@@ -118,7 +125,7 @@ async function enhanceInteractionMaps(root){
   const name=canonicalCardImageName(node.dataset.card);if(!name)return;let img=node.querySelector('img');
   if(!img){img=document.createElement('img');img.loading='lazy';img.decoding='async';node.prepend(img)}
   const fallback=()=>{const mark=document.createElement('span');mark.className='interaction-card-fallback';mark.textContent=name.slice(0,1);img.replaceWith(mark)};
-  const src=imageMap[name];
+  const src=imageMap[name]||duelImages?.[name];
   if(!src){fallback();return}
   let activeSrc=src;img.src=src;img.alt='Miniatura '+name;img.tabIndex=0;img.setAttribute('role','button');img.setAttribute('aria-label','Ingrandisci '+name);
   const open=()=>openCardImage(activeSrc,name);img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}});
