@@ -1449,3 +1449,8 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .deck-carousel .deck-card.is-expanded{min-height:360px}
 @media(min-width:900px){.deck-carousel{grid-auto-columns:100%}}
 @media(max-width:600px){.deck-collection-heading{align-items:center}.deck-collection-heading h2{font-size:22px}.deck-collection-heading p{max-width:245px}.deck-carousel-controls{gap:5px}.deck-carousel-arrow{width:32px;height:32px}.deck-carousel .deck-card-cover{min-height:320px}.deck-carousel .deck-card.is-expanded{min-height:390px}}
+
+
+/* Keep the carousel fixed on the expanded deck until it is explicitly collapsed. */
+.deck-carousel.has-expanded-deck{overflow-x:hidden;touch-action:pan-y;scroll-snap-type:none;overscroll-behavior-x:none}
+.deck-carousel-arrow:disabled{opacity:.3;cursor:not-allowed;pointer-events:none}
