@@ -21,13 +21,15 @@
  .card-filters select{flex:1 1 125px}
  .card-entry{margin:9px 0;padding:12px;grid-template-columns:58px minmax(0,1fr);gap:10px;align-items:start}
  .card-thumb{width:58px}
- .card-entry:not(.expanded) .card-entry-body>:not(.card-entry-head){display:none}
- .card-entry:not(.expanded){min-height:96px}
+ .card-entry{align-items:start}
  .card-entry-head{display:block}
  .card-entry-head h3{font-size:14px;line-height:1.35;margin:2px 0 7px}
  .card-role{display:inline-block;font-size:9px}
+ .card-entry-body{padding-top:2px}
+ .card-entry-body>:not(.card-entry-head){display:block}
+ .card-entry:not(.expanded) .card-entry-body>:not(.card-entry-head){display:block}
  .card-entry.expanded .card-entry-body>:not(.card-entry-head){display:block}
- .card-entry.expanded .card-entry-body{padding-top:2px}
+ .card-title-toggle:after{content:'⌄';float:right;color:var(--gold);font-size:15px;margin-left:8px}
  .card-entry p,.card-entry li{font-size:13px}
  .card-entry table{display:block;overflow-x:auto}
 }
