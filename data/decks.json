@@ -708,7 +708,7 @@
           "status": "CURRENT",
           "mainCount": 40,
           "extraCount": 15,
-          "trainingAvailable": false
+          "trainingAvailable": true
         }
       ],
       "deckEvolution": {
