@@ -1450,3 +1450,10 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 /* Keep the carousel fixed on the expanded deck until it is explicitly collapsed. */
 .deck-carousel.has-expanded-deck{overflow-x:hidden;touch-action:pan-y;scroll-snap-type:none;overscroll-behavior-x:none}
 .deck-carousel-arrow:disabled{opacity:.3;cursor:not-allowed;pointer-events:none}
+
+/* Card entries: keep text full-width until a thumbnail is actually inserted. */
+.card-entry{display:block;min-width:0;overflow:hidden}
+.card-entry:has(> .card-thumb){display:grid;grid-template-columns:92px minmax(0,1fr);gap:16px;align-items:start}
+.card-entry:has(> .card-thumb)>.card-entry-body{min-width:0;overflow-wrap:anywhere}
+.card-entry:has(> .card-thumb)>.card-thumb{width:92px;max-width:100%}
+@media(max-width:620px){.card-entry:has(> .card-thumb){grid-template-columns:76px minmax(0,1fr);gap:12px}.card-entry:has(> .card-thumb)>.card-thumb{width:76px}}
