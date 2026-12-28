@@ -14,7 +14,7 @@ const main=document.getElementById('main');const nav=document.getElementById('de
  }).join('')+'</div></section>';
   const deckCarousel=document.getElementById('deckCarousel'),carouselCount=main.querySelector('[data-carousel-count]');
  const carouselLocked=!!expandedDeckId;
- if(deckCarousel){deckCarousel.classList.toggle('has-expanded-deck',carouselLocked);const activeSlide=deckCarousel.children[deckCarouselIndex];if(activeSlide)deckCarousel.scrollLeft=activeSlide.offsetLeft-deckCarousel.offsetLeft;}
+ if(deckCarousel){deckCarousel.classList.toggle('has-expanded-deck',carouselLocked);const activeSlide=deckCarousel.children[deckCarouselIndex];if(activeSlide){deckCarousel.style.scrollBehavior='auto';deckCarousel.scrollLeft=activeSlide.offsetLeft-deckCarousel.offsetLeft;requestAnimationFrame(()=>deckCarousel.style.removeProperty('scroll-behavior'));}}
  const carouselButtons=main.querySelectorAll('[data-carousel-prev],[data-carousel-next]');
  carouselButtons.forEach(button=>{button.disabled=carouselLocked;button.setAttribute('aria-disabled',carouselLocked?'true':'false')});
  const updateCarouselCount=()=>{if(deckCarousel&&carouselCount){const slides=Array.from(deckCarousel.children);let index=0,bestDistance=Infinity;slides.forEach((slide,i)=>{const distance=Math.abs((slide.offsetLeft-deckCarousel.offsetLeft)-deckCarousel.scrollLeft);if(distance<bestDistance){bestDistance=distance;index=i}});deckCarouselIndex=index;carouselCount.textContent=(index+1)+' / '+collectionDecks.length}};
