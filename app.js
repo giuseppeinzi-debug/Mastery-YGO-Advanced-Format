@@ -678,6 +678,7 @@ function renderDuelSimulator(){
  const activeComboTitle=window.comboTraining?activeComboTrainingData()[window.comboTraining.index]?.title:'Seleziona una combo';
  const root=document.getElementById('duelSimulator')||document.getElementById('chapterContent');if(!root)return;root.classList.toggle('combo-training-active',!!window.comboTraining);document.body.classList.toggle('combo-training-fullscreen',!!window.comboTraining);
  if(duelLanding){
+  if(duelPanelView==='interactions'){renderRevolutionInteractionTest(root);return;}
   root.innerHTML='<div class="duel-lab-tabs"><button type="button" class="'+(duelPanelView==='field'?'active':'')+'" data-duel-panel="field">Campo di duello</button><button type="button" class="'+(duelPanelView==='interactions'?'active':'')+'" data-duel-panel="interactions">Linee strategiche</button></div>'+renderDuelVersionIndicator()+(duelPanelView==='interactions'?'<div class="duel-landing-strategy-note">Seleziona una combo dalla schermata Campo di duello per iniziare il test.</div>':'')+(duelPanelView==='field'?renderComboTrainingSelector():'');
   root.querySelectorAll('[data-duel-panel]').forEach(b=>b.onclick=()=>{duelPanelView=b.dataset.duelPanel;renderDuelSimulator()});
   root.querySelectorAll('[data-select-combo]').forEach(b=>b.onclick=()=>{const next=Number(b.dataset.selectCombo);if(!Number.isInteger(next))return;createDuelState();prepareComboTraining(next);duelLanding=false;duelPanelView='field';renderDuelSimulator()});
