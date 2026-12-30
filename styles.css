@@ -1502,3 +1502,15 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .strategy-card-thumb img{display:block;width:100%;height:100%;object-fit:cover;border-radius:7px}
 .strategy-card-thumb .interaction-card-fallback{display:grid;place-items:center;width:100%;height:100%;color:#d9c18c;font-weight:800;font-size:17px}
 @media(max-width:620px){.strategy-card-thumbnails{gap:7px;margin:10px 0 12px}.strategy-card-thumb{flex-basis:52px;width:52px;height:76px;min-width:52px}}
+
+
+/* Strategy entries: wide horizontal card strip, no generic placeholder column */
+.strategy-entry{display:block!important;min-width:0;overflow:hidden}
+.strategy-entry>.card-entry-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.strategy-entry>.card-entry-head h3{flex:1 1 190px;min-width:0}
+.strategy-entry .strategy-card-thumbnails{display:flex!important;flex-direction:row;flex-wrap:nowrap;align-items:flex-start;gap:9px;width:100%;overflow-x:auto;overflow-y:hidden;padding:12px 2px 14px;margin:12px 0 16px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.strategy-entry .strategy-card-thumb{display:block!important;flex:0 0 68px;width:68px;height:99px;min-width:68px;max-width:68px;overflow:hidden;border-radius:7px;background:#172238;scroll-snap-align:start}
+.strategy-entry .strategy-card-thumb img{display:block;width:100%;height:100%;object-fit:cover}
+.strategy-entry .strategy-card-thumb .interaction-card-fallback{display:grid;place-items:center;width:100%;height:100%;font-size:18px;font-weight:800;color:#d9c18c}
+.strategy-entry .card-entry-head+.strategy-card-thumbnails{margin-top:10px}
+@media(max-width:620px){.strategy-entry{padding:13px!important}.strategy-entry>.card-entry-head{display:flex!important}.strategy-entry .strategy-card-thumbnails{gap:8px}.strategy-entry .strategy-card-thumb{flex-basis:64px;width:64px;height:94px;min-width:64px;max-width:64px}}
