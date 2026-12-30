@@ -1494,3 +1494,11 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .version-banlist-badge{display:flex;flex-direction:column;gap:4px;margin-top:9px;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel,#172338)}
 .version-banlist-badge span{font-size:9px;font-weight:850;letter-spacing:1px;color:var(--muted)}
 .version-banlist-badge strong{font-size:11px;line-height:1.4;color:var(--text)}
+
+
+/* Compact card thumbnails for Speedroid combo and End Board entries */
+.strategy-card-thumbnails{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px;margin:12px 0 14px;padding:10px 0;border-top:1px solid var(--line,#2b3a53);border-bottom:1px solid var(--line,#2b3a53)}
+.strategy-card-thumb{flex:0 0 58px;width:58px;height:84px;min-width:58px;overflow:hidden;border-radius:7px;background:#172238;box-shadow:0 2px 8px #0003}
+.strategy-card-thumb img{display:block;width:100%;height:100%;object-fit:cover;border-radius:7px}
+.strategy-card-thumb .interaction-card-fallback{display:grid;place-items:center;width:100%;height:100%;color:#d9c18c;font-weight:800;font-size:17px}
+@media(max-width:620px){.strategy-card-thumbnails{gap:7px;margin:10px 0 12px}.strategy-card-thumb{flex-basis:52px;width:52px;height:76px;min-width:52px}}
