@@ -777,7 +777,7 @@ async function openDuelSimulator(trainingIndex=null){
   createDuelState();
   if(trainingIndex!==null)prepareComboTraining(trainingIndex);
   renderDuelSimulator();
-  if(!root.querySelector('.duel-toolbar'))throw new Error('Il simulatore non ha generato i suoi controlli.');
+  if(duelLanding?!root.querySelector('.duel-combo-selector'):!root.querySelector('.duel-toolbar'))throw new Error('Il Duel Lab non ha generato la schermata prevista.');
   // Card artwork is optional: never block the simulator while waiting for the image database.
   fetch('data/card-images.json').then(r=>{if(!r.ok)throw new Error('HTTP '+r.status);return r.json()}).then(async images=>{
    if(!images||typeof images!=='object')return;
