@@ -1488,3 +1488,9 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .strategy-combo-group[hidden],[data-strategy-description][hidden],[data-combo-tab][hidden],[data-combo-panel][hidden]{display:none!important}
 .strategy-combo-group{margin:14px 0 22px}
 .strategy-combo-group>.card-entry{margin:0 0 14px}
+
+
+/* Visible format and banlist reference for each selected deck version */
+.version-banlist-badge{display:flex;flex-direction:column;gap:4px;margin-top:9px;padding:9px 11px;border:1px solid var(--line);border-radius:9px;background:var(--panel,#172338)}
+.version-banlist-badge span{font-size:9px;font-weight:850;letter-spacing:1px;color:var(--muted)}
+.version-banlist-badge strong{font-size:11px;line-height:1.4;color:var(--text)}
