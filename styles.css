@@ -1482,3 +1482,9 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .speedroid-strategy-title{display:flex;flex:1;min-width:0;flex-direction:column;align-items:flex-start;gap:7px}
 .speedroid-strategy-title h4{overflow-wrap:anywhere}
 @media(max-width:620px){.speedroid-strategy-thumb{flex-basis:54px;width:54px;min-width:54px}.speedroid-strategy-thumb img,.speedroid-strategy-thumb .interaction-card-fallback{width:54px;height:79px}}
+
+
+/* Shared strategy navigation and combo grouping across every deck */
+.strategy-combo-group[hidden],[data-strategy-description][hidden],[data-combo-tab][hidden],[data-combo-panel][hidden]{display:none!important}
+.strategy-combo-group{margin:14px 0 22px}
+.strategy-combo-group>.card-entry{margin:0 0 14px}
