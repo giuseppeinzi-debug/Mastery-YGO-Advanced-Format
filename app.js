@@ -705,9 +705,32 @@ async function fetchDuelCardText(card){
  if(result){duelCardTextCache[key]=result;try{localStorage.setItem(storageKey,JSON.stringify(result))}catch(e){}}
  return result;
 }
+function getDeckSpecificCardRole(cardName){
+ const normalized=canonicalCardImageName(cardName).toLowerCase();
+ const versions=currentDeck?.versions||[];
+ const version=versions.find(v=>v.id===selectedDeckVersion)||versions.find(v=>v.status==='CURRENT')||versions[0];
+ const chapters=[...(version?.chapters||[]),...(currentDeck?.chapters||[])];
+ for(const chapter of chapters){
+  const html=chapter.content||'';
+  const re=/<section class="card-entry[^"]*"[^>]*>([\\s\\S]*?)<\\/section>/gi;let match;
+  while((match=re.exec(html))){
+   const entry=match[1],heading=entry.match(/<h[34][^>]*>([\\s\\S]*?)<\\/h[34]>/i);
+   if(!heading)continue;
+   const name=canonicalCardImageName(heading[1].replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&')).toLowerCase();
+   if(name!==normalized)continue;
+   const chip=entry.match(/<span class="card-role">([\\s\\S]*?)<\\/span>/i);
+   const desc=entry.match(/<p[^>]*>([\\s\\S]*?)<\\/p>/i);
+   if(chip){
+    const labels=chip[1].replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').split(/[·|]/).map(x=>x.trim()).filter(Boolean);
+    return [labels[0]||'Ruolo nel deck',labels.slice(1).join(' · ')||'Funzione strategica',desc?desc[1].replace(/<[^>]+>/g,' ').replace(/\\s+/g,' ').trim():'Ruolo della carta nella versione selezionata.'];
+   }
+  }
+ }
+ return null;
+}
 function openDuelCardDetails(card){
  if(!card)return;
- const role=CARD_ROLE_LABELS[card.name],img=duelImages[card.name],isGraveyard=card.zone==='graveyard';
+ const role=getDeckSpecificCardRole(card.name)||CARD_ROLE_LABELS[card.name],img=duelImages[card.name],isGraveyard=card.zone==='graveyard';
  const modal=document.createElement('div');modal.className='duel-suggestion-backdrop duel-card-detail-backdrop';
  modal.innerHTML='<section class="duel-suggestion duel-card-detail" role="dialog" aria-modal="true" aria-label="Scheda carta"><button type="button" class="duel-suggestion-close" aria-label="Chiudi">×</button><div class="duel-card-detail-head">'+(img?'<img src="'+esc(img)+'" alt="">':'')+'<div><span class="eyebrow">DUEL LAB · SCHEDA CARTA</span><h3>'+esc(card.name)+'</h3><div class="duel-suggestion-role">'+(role?role.slice(0,2).map(esc).join(' · '):'Carta del deck')+'</div><span class="duel-card-location">Zona attuale: '+esc(card.zone||'non specificata')+'</span></div></div><div class="duel-card-quick-info"><b>Ruolo nel deck</b><p>'+(role?esc(role[2]):'Nessuna nota strategica disponibile.')+'</p><div class="duel-card-quick-stats">Testo completo disponibile qui sotto</div></div><details class="duel-card-effect-accordion"><summary>Mostra testo completo degli effetti</summary><div class="duel-card-detail-body"><div class="duel-card-text-loading" aria-live="polite">Caricamento testo carta…</div><div class="duel-card-text-content" hidden></div><p class="duel-card-detail-note">Testo recuperato dal database YGOPRODeck. Se la traduzione italiana non è disponibile, viene mostrato il testo inglese. Verifica sempre il testo ufficiale aggiornato per i ruling.</p></div></details><div class="duel-card-detail-actions"><button type="button" class="duel-card-select">Setta la carta</button><button type="button" class="duel-card-add-hand" '+(isGraveyard?'':'hidden')+'>Aggiungi alla mano</button><button type="button" class="duel-card-send-graveyard" '+(card.zone==="deck"?'':'hidden')+'>Manda al Cimitero</button><button type="button" class="duel-card-discard" '+(card.zone==="hand"?'':'hidden')+'>Scarta</button><button type="button" class="duel-card-close-action">Chiudi</button></div></section>';
  document.body.appendChild(modal);
