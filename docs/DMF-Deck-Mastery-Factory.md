@@ -1,0 +1,130 @@
+# DMF — Deck Mastery Factory
+Versione: 1.0 · Manuale operativo ufficiale
+Repository: `giuseppeinzi-debug/Mastery-YGO-Advanced-Format`
+
+## Scopo
+DMF è il processo standard per trasformare una decklist in una sezione completa, coerente e utilizzabile in YGO Advanced Mastery. L'input minimo è la decklist; l'output è un deck documentato, allenabile e pronto per la revisione. La pubblicazione nell'app richiede sempre l'approvazione dell'utente.
+
+## Principi non negoziabili
+- Accuratezza prima della velocità: verificare testi, requisiti, materiali, HOPT, lock, condizioni e ruling.
+- Specificità: ogni ruolo, combo, interazione ed End Board deve riflettere il deck e la versione esatti.
+- Separazione rigorosa tra deck e versioni. Non riutilizzare linee o ruoli incompatibili.
+- Nessuna modifica alle versioni già approvate, salvo richiesta esplicita.
+- Distinguere contenuto verificato, teorico e da testare; non presentare una linea non testata come verificata.
+- Nessuna pubblicazione senza approvazione dell'utente.
+
+## Fase 1 — Decklist Intelligence
+1. Acquisire Main, Extra e Side Deck con quantità esatte.
+2. Verificare conteggi, nomi ufficiali e duplicati.
+3. Identificare archetipo, motori, sottopacchetti, starter, extender, payoff, interazioni e staple.
+4. Registrare formato e Banlist di riferimento, con data di pubblicazione/efficacia quando documentata.
+5. Segnalare ambiguità prima di costruire contenuti.
+
+## Fase 2 — Deck Placement
+1. Identificare famiglia, prodotto o collezione di appartenenza.
+2. Riutilizzare una collezione esistente quando appropriato.
+3. Se non esiste, proporre una nuova collezione; se non ci sono legami, proporre un deck indipendente.
+4. Assegnare un `collectionId` e un `sortOrder` espliciti.
+5. Mostrare in Home anche le collezioni con un solo deck.
+6. Sottoporre collocazione e ordine all'approvazione dell'utente.
+
+## Fase 3 — Deck Anatomy e Card Knowledge
+Documentare Main, Extra e Side distinguendo engine e non-engine. Ogni scheda carta deve contenere informazioni utili: quantità, statistiche rilevanti, effetto/condizioni, sinergie, limiti e ruolo specifico nel deck. Evitare testo generico o puramente descrittivo quando non aiuta il giocatore.
+
+## Fase 4 — Strategic Lines
+Organizzare le linee strategiche con una struttura comune e label coerenti tra tutti i deck, preservando la peculiarità dell'archetipo:
+- A — Going First / Control
+- B — Going Second / Break & Pressure
+- C — Grind Game / Recovery
+Adattare o omettere una categoria solo se non pertinente, spiegandolo nel report di QA. Ogni linea deve indicare prerequisiti, mano/materiali, sequenza, risultato, risorse residue, restrizioni e punti vulnerabili.
+
+## Fase 5 — Extra Deck Mastery
+Per ogni carta Extra Deck chiarire requisiti, materiali, ruolo, condizioni di accesso, sinergie, alternative e limiti. Le schede devono distinguere payoff primari, ponti, estensioni, interazioni e opzioni situazionali.
+
+## Fase 6 — Combo Library
+Creare combo ID stabili e univoci per deck/versione. Ogni combo include:
+- mano iniziale e requisiti;
+- sequenza numerata e zone;
+- effetti attivati e condizioni;
+- risultato e interazioni generate;
+- risorse residue e vulnerabilità;
+- stato: VERIFIED, THEORETICAL o TO TEST.
+Le combo devono essere raggruppate secondo le linee strategiche A/B/C, non raccolte in un elenco indifferenziato. Le combo e il simulatore devono seguire sempre il deck/versione selezionati.
+
+## Fase 7 — End Board Mastery
+Definire End Board realistiche, non soltanto payoff teorici. Per ciascuna: prerequisiti, linea di accesso, campo finale, interazioni nel turno avversario, risorse residue, condizioni e limiti. Separare board primarie, estensioni condizionate e linee di recovery. Non attribuire negazioni o interazioni che il testo delle carte non concede.
+
+## Fase 8 — Interactions, META Staples e Ruling
+Documentare interazioni in apertura e interazioni generate dall'End Board. Per ogni interazione indicare trigger, finestra, costo, bersagli, risposta possibile e limiti. Le sezioni META STAPLES e RULING devono essere pertinenti al formato e aggiornate con fonti affidabili. Le informazioni non confermate devono essere marcate come tali.
+
+## Fase 9 — Duel Lab Card Role QA (gate obbligatorio)
+Per ogni deck e per ogni versione:
+1. Confrontare ogni carta di Main, Extra e Side con le schede carta.
+2. Verificare che il campo **Ruolo nel deck** sia compilato per tutte le carte.
+3. Il ruolo deve essere contestuale a quella specifica versione e coerente con la strategia dell'archetipo.
+4. Le carte senza scheda dedicata devono comunque ricevere un ruolo verificato e specifico; non basta un fallback generico.
+5. Verificare coerenza con combo, linee strategiche ed End Board.
+6. Verificare che la scheda carta nel Duel Lab mostri ruolo e spiegazione corretti per la versione selezionata.
+7. Controllare mismatch di nomi, carte mancanti, ruoli copiati da altre versioni e testi segnaposto.
+**Gate:** una sola carta senza ruolo contestuale valido blocca l'approvazione.
+
+## Fase 10 — Thumbnail QA (gate obbligatorio)
+Per ogni miniatura prevista:
+- verificare presenza, associazione alla carta corretta e caricamento effettivo;
+- controllare URL/asset raggiungibili, immagini rotte, vuote o placeholder;
+- verificare ingrandimento al tocco;
+- verificare leggibilità su mobile.
+Non basta trovare un riferimento immagine nel codice: la miniatura deve essere realmente caricata e visibile. Se un controllo live non è tecnicamente eseguibile, dichiararlo come non verificato e non certificare il gate.
+
+## Fase 11 — Zero Noise UI
+Ogni elemento UI deve aiutare a conoscere il deck, prendere una decisione o eseguire/valutare una strategia. Rimuovere note generiche, conteggi ridondanti, didascalie ripetitive, box decorativi e placeholder. Conservare condizioni, restrizioni, costi, ruling e avvertenze operative.
+Lo stile visuale approvato:
+- miniature orizzontali, leggibili e compatte;
+- scorrimento laterale quando necessario;
+- testo strategico a tutta larghezza;
+- ingrandimento delle carte al tocco;
+- nessun riquadro IMG vuoto e nessuna colonna verticale di miniature.
+
+## Fase 12 — Banlist e formato
+Associare a ogni versione una sigla di formato e un riferimento Banlist esplicito, con data. Verificare la legalità di Main, Extra e Side rispetto alla lista applicabile. Separare lista pubblicata, data di efficacia e annunci futuri. Non modificare automaticamente una decklist in seguito a un aggiornamento: preparare un report e chiedere approvazione.
+
+## Fase 13 — Congruenza e Quality Control
+Verificare che tutti i deck abbiano le stesse sezioni e label standard, mantenendo contenuti e strategie specifici dell'archetipo. Controllare:
+- struttura, ordine e denominazione delle sezioni;
+- coerenza deck/versione in dati, Combo Library e simulatore;
+- corrispondenza delle carte tra decklist e schede;
+- riferimenti incrociati e link;
+- assenza di contenuti di altri deck o versioni;
+- distinzione tra verificato, teorico e da testare;
+- Zero Noise UI, Thumbnail QA e Duel Lab Card Role QA.
+
+## Fase 14 — Approval & Publication
+Consegnare un report con: decklist recepita, collocazione proposta, sezioni create, stato delle verifiche, anomalie residue e gate superati/non superati. Chiedere approvazione prima della pubblicazione. Dopo l'approvazione:
+1. aggiornare i dati e i file necessari;
+2. preservare le versioni esistenti non coinvolte;
+3. aggiornare cache-busting degli asset quando necessario;
+4. verificare commit e GitHub Actions;
+5. distinguere chiaramente tra salvato su GitHub, deploy completato e comportamento effettivamente testato nell'app.
+Non dichiarare il lavoro completato sulla sola base del commit o del deploy.
+
+## Input e comando
+Comando: **Avvia DMF**
+Input minimo: decklist Main / Extra / Side. Se alcuni dati mancano, chiedere solo quelli indispensabili o segnalarli come non verificati.
+Output: deck completo secondo questo manuale, report QA e proposta di collocazione. La pubblicazione resta subordinata all'approvazione dell'utente.
+
+## Checklist finale
+- [ ] Decklist Main/Extra/Side verificata
+- [ ] Deck Placement approvato
+- [ ] Sezioni e label uniformi
+- [ ] Strategie A/B/C pertinenti
+- [ ] Extra Deck Mastery completa
+- [ ] Combo Library raggruppata per strategia
+- [ ] End Board realistiche e contestuali
+- [ ] Interactions / META Staples / Ruling
+- [ ] Banlist e formato indicati
+- [ ] Duel Lab Card Role QA superato su tutte le versioni
+- [ ] Thumbnail QA superato
+- [ ] Zero Noise UI applicato
+- [ ] Congruenza e versioning verificati
+- [ ] Approvazione utente ottenuta
+- [ ] Deploy verificato e stato comunicato correttamente
