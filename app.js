@@ -95,7 +95,7 @@ async function resolveMissingCardImages(names){
  for(let i=0;i<unique.length;i+=3)await Promise.all(unique.slice(i,i+3).map(resolveCardImage));
 }
 async function enhanceCardEntries(root){
- const entries=[...root.querySelectorAll('.card-entry')];if(!entries.length)return;
+ const entries=[...root.querySelectorAll('.card-entry:not(.strategy-entry)')];if(!entries.length)return;
  bindCardEntryToggles(root);
  if(!root.querySelector('.card-role-legend')){const legend=document.createElement('p');legend.className='card-role-legend';legend.textContent='RUOLO NEL DECK · Le label descrivono la funzione strategica della carta in questa lista e in questa versione; non sono classificazioni assolute della carta.';root.prepend(legend)}
  let imageMap={},details={};
