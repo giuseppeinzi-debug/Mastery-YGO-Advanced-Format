@@ -27,7 +27,7 @@
  .card-role{display:inline-block;font-size:9px}
  .card-entry-body{padding-top:2px}
  .card-entry-body>:not(.card-entry-head){display:block}
- .card-entry:not(.expanded) .card-entry-body>:not(.card-entry-head){display:block}
+ .card-entry:not(.expanded) .card-entry-body>:not(.card-entry-head){display:none}
  .card-entry.expanded .card-entry-body>:not(.card-entry-head){display:block}
  .card-title-toggle:after{content:'⌄';float:right;color:var(--gold);font-size:15px;margin-left:8px}
  .card-entry p,.card-entry li{font-size:13px}
