@@ -128,3 +128,14 @@ Output: deck completo secondo questo manuale, report QA e proposta di collocazio
 - [ ] Congruenza e versioning verificati
 - [ ] Approvazione utente ottenuta
 - [ ] Deploy verificato e stato comunicato correttamente
+
+
+## Regola DMF — Duel Lab entry flow
+L'accesso al simulatore deve aprire prima una schermata di selezione, mai una combo preselezionata o il campo già predisposto:
+1. L'utente seleziona deck e versione dalla Home.
+2. Cliccando Duel Lab / Simulatore atterra sulla schermata iniziale di selezione, coerente con il layout approvato: intestazione deck, formato e conteggi, indicatore versione, schede Campo di duello / Linee strategiche e selettore delle strategie/ combo raggruppate per Going First, Going Second e Grind Game quando pertinenti.
+3. Nessuna combo viene avviata automaticamente. La schermata iniziale non deve preparare la mano, spostare carte o inizializzare una sessione di test.
+4. Solo dopo il tocco su una combo viene preparata la mano/scenario e aperto il campo di duello operativo.
+5. Dal simulatore operativo deve essere possibile tornare alla selezione combo senza cambiare deck o versione.
+6. La selezione e le combo mostrate devono essere filtrate sulla versione attiva. Le label e la struttura restano uniformi tra deck, mantenendo le peculiarità dell'archetipo.
+Questa sequenza è obbligatoria per tutti i deck presenti e futuri e va verificata in QA prima dell'approvazione.
