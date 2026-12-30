@@ -290,11 +290,19 @@ function applyComboPlan(index,step){
  ()=>{moveComboCard('Speedroid Terrortop','monster','graveyard');moveComboCard('Speedroid Red-Eyed Dice','monster','graveyard');moveComboCard('Clear Wing Synchro Dragon','extra','monster',2,'attack')}
  ];actions[step]();return}
  if(index===6){const actions=[
+ ()=>{moveComboCard('Speedroid Scratch','hand','graveyard');moveComboCard('Speedroid Wheel','hand','spelltrap',1,'faceupST')},
+ ()=>{moveComboCard('Speedroid Double Yoyo','deck','monster',2,'attack');moveComboCard('Speedroid Red-Eyed Dice','deck','monster',3,'attack')},
+ ()=>{moveComboCard('Speedroid Double Yoyo','monster','graveyard');moveComboCard('Speedroid Red-Eyed Dice','monster','graveyard');moveComboCard('Hi-Speedroid Chanbara','extra','monster',2,'attack')},
+ ()=>{},
+ ()=>{}
+ ];actions[step]();return}
+ if(index===7){const actions=[
  ()=>moveComboCard('Speedroid Double Yoyo','hand','monster',2,'attack'),
  ()=>moveComboCard('Speedroid Red-Eyed Dice','graveyard','monster',3,'attack'),
  ()=>{const c=duelState.monster.find(c=>c.name==='Speedroid Double Yoyo');if(!c)throw new Error('Double Yoyo non è sul Terreno.');c.level=6},
  ()=>moveComboCard('Speedroid Speed Recovery','hand','spelltrap',1,'faceupST'),
- ()=>moveComboCard('Speedroid Den-Den Daiko Duke','graveyard','banished')
+ ()=>moveComboCard('Speedroid Den-Den Daiko Duke','graveyard','banished'),
+ ()=>{}
  ];actions[step]();return}
  const plan=plans[index];if(!plan||!plan[step])throw new Error('Questa linea richiede una risoluzione manuale o un passaggio condizionale.');plan[step]();return
  }
