@@ -24,7 +24,7 @@ const main=document.getElementById('main');const nav=document.getElementById('de
  main.querySelectorAll('[data-expand-deck]').forEach(b=>b.onclick=()=>{expandedDeckId=expandedDeckId===b.dataset.expandDeck?null:b.dataset.expandDeck;renderOverview()});
  main.querySelectorAll('[data-pick-version]').forEach(b=>b.onclick=()=>{selectedDeckVersions[b.dataset.pickVersion]=b.dataset.versionId;renderOverview()});
  main.querySelectorAll('[data-open-version]').forEach(b=>b.onclick=()=>{const id=b.dataset.openVersion;selectedDeckVersion=selectedDeckVersions[id]||null;openDeck(id)});
- main.querySelectorAll('[data-train-version]').forEach(b=>b.onclick=()=>{const id=b.dataset.trainVersion,deck=library.decks.find(d=>d.id===id),version=deck?.versions?.find(v=>v.id===selectedDeckVersions[id])||deck?.versions?.find(v=>v.status==='CURRENT');if(version&&version.trainingAvailable!==false)launchDuelSimulator(id,0,version.id)});
+ main.querySelectorAll('[data-train-version]').forEach(b=>b.onclick=()=>{const id=b.dataset.trainVersion,deck=library.decks.find(d=>d.id===id),version=deck?.versions?.find(v=>v.id===selectedDeckVersions[id])||deck?.versions?.find(v=>v.status==='CURRENT');if(version&&version.trainingAvailable!==false)launchDuelSimulator(id,null,version.id)});
  fetch('data/card-images.json').then(r=>r.ok?r.json():{}).then(images=>{[['arc-v-pendulum','Odd-Eyes Rebellion Dragon Overlord'],['speedroid','Crystal Clear Wing Over Synchro Dragon']].forEach(([id,name])=>{const card=main.querySelector('[data-deck-card="'+id+'"]'),src=images[name];if(card&&src)card.style.setProperty('--deck-cover-image','url("'+src+'")')})}).catch(()=>{});
 }
 function launchDuelSimulator(id,trainingIndex=null,versionId=null){
