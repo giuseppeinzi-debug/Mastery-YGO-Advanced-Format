@@ -712,17 +712,17 @@ function getDeckSpecificCardRole(cardName){
  const chapters=[...(version?.chapters||[]),...(currentDeck?.chapters||[])];
  for(const chapter of chapters){
   const html=chapter.content||'';
-  const re=/<section class="card-entry[^"]*"[^>]*>([\\s\\S]*?)<\\/section>/gi;let match;
+  const re=/<section class="card-entry[^"]*"[^>]*>([\s\S]*?)<\/section>/gi;let match;
   while((match=re.exec(html))){
-   const entry=match[1],heading=entry.match(/<h[34][^>]*>([\\s\\S]*?)<\\/h[34]>/i);
+   const entry=match[1],heading=entry.match(/<h[34][^>]*>([\s\S]*?)<\/h[34]>/i);
    if(!heading)continue;
    const name=canonicalCardImageName(heading[1].replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&')).toLowerCase();
    if(name!==normalized)continue;
-   const chip=entry.match(/<span class="card-role">([\\s\\S]*?)<\\/span>/i);
-   const desc=entry.match(/<p[^>]*>([\\s\\S]*?)<\\/p>/i);
+   const chip=entry.match(/<span class="card-role">([\s\S]*?)<\/span>/i);
+   const desc=entry.match(/<p[^>]*>([\s\S]*?)<\/p>/i);
    if(chip){
     const labels=chip[1].replace(/<[^>]+>/g,' ').replace(/&amp;/g,'&').split(/[·|]/).map(x=>x.trim()).filter(Boolean);
-    return [labels[0]||'Ruolo nel deck',labels.slice(1).join(' · ')||'Funzione strategica',desc?desc[1].replace(/<[^>]+>/g,' ').replace(/\\s+/g,' ').trim():'Ruolo della carta nella versione selezionata.'];
+    return [labels[0]||'Ruolo nel deck',labels.slice(1).join(' · ')||'Funzione strategica',desc?desc[1].replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim():'Ruolo della carta nella versione selezionata.'];
    }
   }
  }
