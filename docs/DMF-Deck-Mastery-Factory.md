@@ -163,3 +163,23 @@ La DMF non deve sostituire automaticamente le carte. Deve segnalare le anomalie,
 
 ### Stato e QA
 Il contenuto documentale e gli scenari sono stati prodotti. Non dichiarare conclusi i test live delle miniature, il test end-to-end del Duel Lab o l'approvazione torneo finché non siano effettivamente verificati. La pubblicazione e l'abilitazione definitiva della versione restano bloccate finché la decklist non viene resa conforme e i QA live non sono superati.
+
+
+## Regola vincolante — Versioni archivio V01/V02 e versione META V03
+
+### Identità delle versioni
+- **V01 = Structure Deck originale.** Conservare la decklist originale del prodotto, senza aggiornamenti o sostituzioni retroattive.
+- **V02 = configurazione 3x del prodotto.** Costruire la lista usando esclusivamente le carte contenute nelle tre copie del prodotto/collezione dichiarata. Non aggiungere carte acquistate separatamente o provenienti da altri prodotti.
+- **V03 = versione META.** È la prima versione destinata a essere ottimizzata per il metagame e per la legalità Advanced Format corrente. Sarà sottoposta a revisione continua quando cambiano Banlist, meta e card pool.
+
+### Gestione Forbidden / Limited nelle V01 e V02
+La presenza di carte oggi Forbidden o Limited **non autorizza la DMF a modificare V01 o V02**. Queste versioni documentano rispettivamente il prodotto originale e la configurazione 3x, non sono necessariamente liste da torneo. La decklist fornita va mantenuta intatta.
+- La DMF deve controllare la lista rispetto alla Banlist TCG EU corrente e registrare data di efficacia e anomalie.
+- Non rimuovere, sostituire o ridurre copie in V01/V02 senza una richiesta esplicita dell'utente.
+- Mostrare un badge ben visibile **CONTIENE CARTE FORBIDDEN** se almeno una carta della versione risulta Forbidden alla data di riferimento.
+- Mostrare separatamente un badge **QUANTITÀ NON CONFORMI** se una carta Limited/Semi-Limited supera il numero consentito. Non confondere questo caso con Forbidden.
+- Il badge deve indicare o rendere consultabile la data della Banlist usata. Non chiamare V01/V02 "torneo-legali" se contengono anomalie.
+- La presenza di Forbidden/Limited in V01/V02 non blocca la conservazione, la documentazione o il completamento didattico della versione; blocca soltanto l'eventuale dichiarazione di legalità torneo.
+
+### V03 META — ciclo di aggiornamento
+V03 deve essere mantenuta come versione separata e aggiornata nel tempo. Ogni revisione deve controllare la Banlist ufficiale TCG EU, la data di efficacia, le carte diventate Forbidden/Limited/Semi-Limited, i cambiamenti del metagame e le sostituzioni necessarie. Ogni modifica va documentata in Deck Evolution; V01 e V02 restano immutate.
