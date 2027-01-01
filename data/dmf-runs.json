@@ -10,92 +10,100 @@
       "versionId": "v02",
       "versionLabel": "V02 · ARC-V 3x",
       "status": "running",
-      "overallPercent": 20,
-      "summary": "Decklist V02 registrata in data/decks.json con 40 Main, 15 Extra e Side vuoto. Prima mappa Deck Anatomy inserita con ruoli preliminari; legalità Called by the Grave da correggere prima dell'approvazione.",
-      "lastUpdated": "2027-01-01T23:59:00+01:00",
+      "overallPercent": 76,
+      "summary": "Decklist e 7 capitoli V02 prodotti. Duel Lab dispone di 8 scenari specifici V02. Banlist ufficiale verificata: 2 carte Forbidden e 1 quantità eccedente. QA miniature e test end-to-end ancora da completare; pubblicazione bloccata dalla legalità.",
+      "lastUpdated": "2027-01-02T00:20:00+01:00",
       "stages": [
         {
           "id": "decklist",
           "label": "Decklist Intelligence",
           "status": "completed",
           "percent": 100,
-          "note": "Main 40/40 · Extra 15/15 · Side 0/15 · registrata"
+          "note": "Main 40/40 · Extra 15/15 · Side 0/15. Lista originale conservata; legalità non conforme."
         },
         {
           "id": "placement",
           "label": "Deck Placement",
           "status": "completed",
           "percent": 100,
-          "note": "Speedroid V02 dopo V01 nella collezione Deck Leggendari ARC-V"
+          "note": "Speedroid V02 dopo V01 in Deck Leggendari ARC-V."
         },
         {
           "id": "anatomy",
           "label": "Deck Anatomy & Card Knowledge",
-          "status": "running",
-          "percent": 35,
-          "note": "Prima mappa inserita; schede approfondite e verifica ruoli Duel Lab ancora da completare."
+          "status": "completed",
+          "percent": 100,
+          "note": "33 voci con ruolo nel deck: 20 Main + 13 Extra."
         },
         {
           "id": "strategies",
           "label": "Strategic Lines A/B/C",
-          "status": "pending",
-          "percent": 0
+          "status": "completed",
+          "percent": 100,
+          "note": "Strategie A/B/C documentate con prerequisiti e limiti."
         },
         {
           "id": "extra",
           "label": "Extra Deck Mastery",
-          "status": "pending",
-          "percent": 0
+          "status": "completed",
+          "percent": 100,
+          "note": "15 carte Extra documentate con ruoli, livelli e requisiti."
         },
         {
           "id": "combos",
           "label": "Combo Library",
-          "status": "pending",
-          "percent": 0
+          "status": "completed",
+          "percent": 100,
+          "note": "8 scenari V02 inseriti nel Duel Lab, distinti dai training V01."
         },
         {
           "id": "endboards",
           "label": "End Board Mastery",
-          "status": "pending",
-          "percent": 0
+          "status": "completed",
+          "percent": 100,
+          "note": "Board A/B/C con prerequisiti, interazioni e condizioni."
         },
         {
           "id": "interactions",
           "label": "Interactions / META / Ruling",
-          "status": "pending",
-          "percent": 0
+          "status": "completed",
+          "percent": 100,
+          "note": "Interazioni engine/non-engine e limiti documentati."
         },
         {
           "id": "roles",
           "label": "Duel Lab Card Role QA",
-          "status": "pending",
-          "percent": 0
+          "status": "completed",
+          "percent": 100,
+          "note": "Ruoli inseriti in card-entry/card-role per la risoluzione Duel Lab."
         },
         {
           "id": "thumbnails",
           "label": "Thumbnail QA",
-          "status": "pending",
-          "percent": 0
+          "status": "running",
+          "percent": 65,
+          "note": "Miniature dichiarate nelle linee; caricamento live non ancora verificato in browser."
         },
         {
           "id": "congruence",
           "label": "Congruenza & Zero Noise UI",
-          "status": "pending",
-          "percent": 0
+          "status": "running",
+          "percent": 75,
+          "note": "Capitoli allineati alle label DMF; QA visuale finale ancora necessario."
         },
         {
           "id": "banlist",
           "label": "Banlist & formato",
-          "status": "running",
-          "percent": 25,
-          "note": "Rilevata anomalia: Called by the Grave nella lista fornita."
+          "status": "completed",
+          "percent": 100,
+          "note": "TCG EU 19/10/2026: Called by the Grave Forbidden; Triple Tactics Talent Forbidden; Droll & Lock Bird Limited, 2 presenti (max 1)."
         },
         {
           "id": "approval",
           "label": "Approval & Publication",
           "status": "blocked",
           "percent": 0,
-          "note": "Richiede completamento QA e approvazione utente"
+          "note": "Bloccata: decklist contiene 2 carte Forbidden e 1 copia eccedente; inoltre QA live miniature e test end-to-end da completare."
         }
       ]
     }
