@@ -727,12 +727,12 @@
           "id": "v02",
           "label": "V02",
           "title": "ARC-V 3x",
-          "status": "IN_DEVELOPMENT",
+          "status": "IN_DEVELOPMENT · LEGALITY BLOCKED",
           "description": "Configurazione 3x dei Legendary ARC-V Decks: più consistenza, Darumaknocker a 3 e pacchetto staple ampliato. Side Deck temporaneamente vuoto.",
           "mainCount": 40,
           "extraCount": 15,
-          "trainingAvailable": false,
-          "banlistLabel": "TCG EU Advanced · 19/10/2026 · legalità da completare",
+          "trainingAvailable": true,
+          "banlistLabel": "TCG EU Advanced · 19/10/2026 · 3 anomalie",
           "decklist": {
             "main": [
               [
@@ -913,9 +913,35 @@
               "id": "interactions",
               "title": "Interactions",
               "description": "Interazioni, staple, legalità e ruling",
-              "content": "<h3>Interazioni proprie del deck</h3><ul><li><strong>Clear Wing Synchro Dragon:</strong> negazioni condizionate a effetti mostro e ai Livelli dei bersagli; non è una omni-negate.</li><li><strong>Crystal Clear Wing Synchro Dragon:</strong> risposta a Magie/Trappole e protezione contro effetti mostro, con condizioni specifiche.</li><li><strong>Crystal Clear Wing Over:</strong> negazione ampia una volta per turno.</li><li><strong>Kitedrake:</strong> board break all'Evocazione Synchro; scegliere tra distruzione e negazione degli effetti scoperti.</li><li><strong>Clear Wing Wonder:</strong> rimozione dipendente dai Tipi dei Synchro WIND controllati; effetto GY per proteggere temporaneamente un Synchro WIND.</li><li><strong>Dupligate:</strong> rimbalzo con costo di bandire un WIND dal GY; secondo effetto la converte in Tuner.</li></ul><h3>Non-Engine</h3><ul><li>Ash Blossom: stop a ricerca, evocazione dal Deck o invio dal Deck al GY.</li><li>Fuwalos: pescata reattiva contro sviluppo avversario con Special Summon; valutare il timing rispetto alle condizioni e alle restrizioni dell'effetto.</li><li>Droll: blocca ulteriori aggiunte dal Main Deck alla mano dopo la prima aggiunta non-draw; V02 a 2 copie è non conforme, max 1.</li><li>Veiler: negazione di un mostro scoperto nella Main Phase avversaria.</li><li>Impermanence: negazione di mostro, con possibilità di attivazione dalla mano se non controlli carte.</li></ul><h3>Banlist / legalità</h3><p><strong>TCG EU Advanced · efficace 19/10/2026.</strong> Called by the Grave: Forbidden (1 copia illegale). Triple Tactics Talent: Forbidden (1 copia illegale). Droll & Lock Bird: Limited (la lista ne contiene 2, eccede di 1). La lista V02 non è torneo-legale finché questi tre punti non sono corretti. Non modificare silenziosamente la lista: attendere decisione dell'utente o registrare una proposta separata.</p><p><strong>Interazioni tra carte:</strong> Darumaknocker può mandare Speedroid Wheel o altra carta Speedroid al GY per auto-evocarsi; se Darumaknocker poi lascia il Terreno per il GY, cerca una S/T Speedroid. Se controlli Clear Wing, può anche distruggere un mostro. L'effetto di ricerca non si attiva se Darumaknocker viene mandato direttamente dalla mano o Deck al GY.</p>"
+              "content": "<h3>Interazioni proprie del deck</h3><ul><li><strong>Clear Wing Synchro Dragon:</strong> negazioni condizionate a effetti mostro e ai Livelli dei bersagli; non è una omni-negate.</li><li><strong>Crystal Clear Wing Synchro Dragon:</strong> risposta a Magie/Trappole e protezione contro effetti mostro, con condizioni specifiche.</li><li><strong>Crystal Clear Wing Over:</strong> negazione ampia una volta per turno.</li><li><strong>Kitedrake:</strong> board break all'Evocazione Synchro; scegliere tra distruzione e negazione degli effetti scoperti.</li><li><strong>Clear Wing Wonder:</strong> rimozione dipendente dai Tipi dei Synchro WIND controllati; effetto GY per proteggere temporaneamente un Synchro WIND.</li><li><strong>Dupligate:</strong> rimbalzo con costo di bandire un WIND dal GY; secondo effetto la converte in Tuner.</li></ul><h3>Non-Engine</h3><ul><li>Ash Blossom: stop a ricerca, evocazione dal Deck o invio dal Deck al GY.</li><li>Fuwalos: pescata reattiva contro sviluppo avversario con Special Summon; valutare il timing rispetto alle condizioni e alle restrizioni dell'effetto.</li><li>Droll: blocca ulteriori aggiunte dal Main Deck alla mano dopo la prima aggiunta non-draw; V02 a 2 copie è non conforme, max 1.</li><li>Veiler: negazione di un mostro scoperto nella Main Phase avversaria.</li><li>Impermanence: negazione di mostro, con possibilità di attivazione dalla mano se non controlli carte.</li></ul><h3>Banlist / legalità</h3><p><strong>TCG EU Advanced · efficace 19/10/2026.</strong> Called by the Grave: Forbidden (1 copia illegale). Triple Tactics Talent: Forbidden (1 copia illegale). Droll & Lock Bird: Limited (la lista ne contiene 2, eccede di 1). La lista V02 non è torneo-legale finché questi tre punti non sono corretti. Non modificare silenziosamente la lista: attendere decisione dell'utente o registrare una proposta separata.</p><p><strong>Interazioni tra carte:</strong> Darumaknocker può mandare Speedroid Wheel o altra carta Speedroid al GY per auto-evocarsi; se Darumaknocker poi lascia il Terreno per il GY, cerca una S/T Speedroid. Se controlli Clear Wing, può anche distruggere un mostro. L'effetto di ricerca non si attiva se Darumaknocker viene mandato direttamente dalla mano o Deck al GY.</p><h3>Esito controllo Banlist ufficiale</h3><p>Riferimento: TCG EU Advanced, efficace dal 19 ottobre 2026. La decklist fornita non è legale per torneo: Called by the Grave (1) e Triple Tactics Talent (1) sono Forbidden; Droll & Lock Bird è Limited e la lista ne contiene 2, quindi una copia eccedente. La verifica è completata, ma la legalità della lista è bloccata. Non sono state effettuate sostituzioni senza autorizzazione.</p><p><strong>Fonti:</strong> Konami EU Forbidden & Limited List e lista ufficiale del 19/10/2026.</p>"
             }
-          ]
+          ],
+          "decklistValidation": {
+            "status": "blocked",
+            "banlist": "TCG EU Advanced",
+            "effectiveDate": "2026-10-19",
+            "issues": [
+              {
+                "card": "Called by the Grave",
+                "copies": 1,
+                "status": "Forbidden",
+                "allowed": 0
+              },
+              {
+                "card": "Triple Tactics Talent",
+                "copies": 1,
+                "status": "Forbidden",
+                "allowed": 0
+              },
+              {
+                "card": "Droll & Lock Bird",
+                "copies": 2,
+                "status": "Limited",
+                "allowed": 1
+              }
+            ],
+            "sideDeck": "empty"
+          }
         }
       ],
       "deckEvolution": {
