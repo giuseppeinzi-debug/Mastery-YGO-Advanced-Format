@@ -722,15 +722,178 @@
           "extraCount": 15,
           "trainingAvailable": true,
           "banlistLabel": "TCG EU Advanced · riferimento storico da verificare"
+        },
+        {
+          "id": "v02",
+          "label": "V02",
+          "title": "ARC-V 3x",
+          "status": "IN_DEVELOPMENT",
+          "description": "Configurazione 3x dei Legendary ARC-V Decks: più consistenza, Darumaknocker a 3 e pacchetto staple ampliato. Side Deck temporaneamente vuoto.",
+          "mainCount": 40,
+          "extraCount": 15,
+          "trainingAvailable": false,
+          "banlistLabel": "TCG EU Advanced · 19/10/2026 · legalità da completare",
+          "decklist": {
+            "main": [
+              [
+                "Speedroid Terrortop",
+                3
+              ],
+              [
+                "Speedroid Taketomborg",
+                3
+              ],
+              [
+                "Speedroid Marble Machine",
+                3
+              ],
+              [
+                "Speedroid Darumaknocker",
+                3
+              ],
+              [
+                "Speedroid CarTurbo",
+                2
+              ],
+              [
+                "Speedroid Red-Eyed Dice",
+                1
+              ],
+              [
+                "Speedroid Den-Den Daiko Duke",
+                1
+              ],
+              [
+                "Speedroid Double Yoyo",
+                1
+              ],
+              [
+                "Ash Blossom & Joyous Spring",
+                3
+              ],
+              [
+                "Mulcharmy Fuwalos",
+                3
+              ],
+              [
+                "Droll & Lock Bird",
+                2
+              ],
+              [
+                "Effect Veiler",
+                1
+              ],
+              [
+                "Speedroid Scratch",
+                3
+              ],
+              [
+                "Speedroid Wheel",
+                3
+              ],
+              [
+                "Speed Recovery",
+                1
+              ],
+              [
+                "Called by the Grave",
+                1
+              ],
+              [
+                "Triple Tactics Talent",
+                1
+              ],
+              [
+                "Infinite Impermanence",
+                3
+              ],
+              [
+                "Speedroid Dupligate",
+                1
+              ],
+              [
+                "Speedroid Clear Wing Wonder",
+                1
+              ]
+            ],
+            "extra": [
+              [
+                "Crystal Clear Wing Over Synchro Dragon",
+                2
+              ],
+              [
+                "Crystal Clear Wing Synchro Dragon",
+                1
+              ],
+              [
+                "Hi-Speedroid Clear Wing Rider",
+                1
+              ],
+              [
+                "Clear Wing Synchro Dragon",
+                1
+              ],
+              [
+                "Clear Wing Fast Dragon",
+                1
+              ],
+              [
+                "Hi-Speedroid Kitedrake",
+                1
+              ],
+              [
+                "Stardust Charge Warrior",
+                1
+              ],
+              [
+                "Hi-Speedroid Chanbara",
+                1
+              ],
+              [
+                "Hi-Speedroid Hagoita",
+                1
+              ],
+              [
+                "Hi-Speedroid Puzzle",
+                1
+              ],
+              [
+                "Hi-Speedroid Cork Shooter",
+                1
+              ],
+              [
+                "Hi-Speedroid Glider #2",
+                1
+              ],
+              [
+                "Hi-Speedroid Rubber Band Shooter",
+                2
+              ]
+            ],
+            "side": []
+          },
+          "chapters": [
+            {
+              "id": "anatomy",
+              "title": "Deck Anatomy",
+              "description": "Identità, lista e ruoli delle carte V02",
+              "content": "<p><strong>Speedroid V02 · ARC-V 3x.</strong> Configurazione costruita su tre copie del prodotto Legendary ARC-V Decks. Main Deck 40 carte, Extra Deck 15, Side Deck attualmente vuoto. La V02 mantiene il piano Synchro WIND di Speedroid, ma aumenta la densità di starter/extender e di interazioni generiche rispetto alla V01.</p>\n<h3>Main Deck · Mostri (26)</h3><table><thead><tr><th>Carta</th><th>Copie</th><th>Ruolo nella V02</th></tr></thead><tbody><tr><td>Speedroid Terrortop</td><td>3</td><td>Starter autonomo</td></tr><tr><td>Speedroid Taketomborg</td><td>3</td><td>Extender WIND / accesso Tuner</td></tr><tr><td>Speedroid Marble Machine</td><td>3</td><td>Starter da Normal Summon / ricerca</td></tr><tr><td>Speedroid Darumaknocker</td><td>3</td><td>Extender Tuner / setup GY / ricerca S/T</td></tr><tr><td>Speedroid CarTurbo</td><td>2</td><td>Extender Tuner WIND</td></tr><tr><td>Speedroid Red-Eyed Dice</td><td>1</td><td>Tuner / modulazione Livelli</td></tr><tr><td>Speedroid Den-Den Daiko Duke</td><td>1</td><td>Ricorsione Tuner dal GY</td></tr><tr><td>Speedroid Double Yoyo</td><td>1</td><td>Recupero Speedroid dal GY</td></tr><tr><td>Ash Blossom & Joyous Spring</td><td>3</td><td>Hand trap / interruzione ricerche ed evocazioni dal Deck</td></tr><tr><td>Mulcharmy Fuwalos</td><td>3</td><td>Hand trap / pescata reattiva contro Special Summon</td></tr><tr><td>Droll & Lock Bird</td><td>2</td><td>Hand trap / limitazione aggiunte alla mano</td></tr><tr><td>Effect Veiler</td><td>1</td><td>Hand trap / negazione effetto mostro</td></tr></tbody></table>\n<h3>Main Deck · Magie (9)</h3><table><thead><tr><th>Carta</th><th>Copie</th><th>Ruolo nella V02</th></tr></thead><tbody><tr><td>Speedroid Scratch</td><td>3</td><td>Ricerca mostro Speedroid con scarto</td></tr><tr><td>Speedroid Wheel</td><td>3</td><td>Estensione variabile tramite dado</td></tr><tr><td>Speed Recovery</td><td>1</td><td>Rianimazione / recupero Speedroid</td></tr><tr><td>Called by the Grave</td><td>1</td><td>Interazione rapida contro GY · legalità da correggere</td></tr><tr><td>Triple Tactics Talent</td><td>1</td><td>Punizione/valore dopo effetto mostro avversario</td></tr></tbody></table>\n<h3>Main Deck · Trappole (5)</h3><table><thead><tr><th>Carta</th><th>Copie</th><th>Ruolo nella V02</th></tr></thead><tbody><tr><td>Infinite Impermanence</td><td>3</td><td>Interruzione generica / negazione mostro</td></tr><tr><td>Speedroid Dupligate</td><td>1</td><td>Interazione archetipica / rimbalzo e tuner GY</td></tr><tr><td>Speedroid Clear Wing Wonder</td><td>1</td><td>Rimozione condizionata / protezione e ricorsione Synchro</td></tr></tbody></table>\n<h3>Extra Deck · 15 carte</h3><table><thead><tr><th>Carta</th><th>Copie</th><th>Funzione</th></tr></thead><tbody><tr><td>Crystal Clear Wing Over Synchro Dragon</td><td>2</td><td>Boss Synchro / negazione ampia</td></tr><tr><td>Crystal Clear Wing Synchro Dragon</td><td>1</td><td>Boss Synchro / negazione Magia-Trappola e protezione</td></tr><tr><td>Hi-Speedroid Clear Wing Rider</td><td>1</td><td>Synchro Level 11 / pressione e tag-out</td></tr><tr><td>Clear Wing Synchro Dragon</td><td>1</td><td>Synchro Level 7 / controllo effetti mostri</td></tr><tr><td>Clear Wing Fast Dragon</td><td>1</td><td>Synchro Level 7 / interruzione contro mostri Extra Deck</td></tr><tr><td>Hi-Speedroid Kitedrake</td><td>1</td><td>Synchro Level 8 / board breaker</td></tr><tr><td>Stardust Charge Warrior</td><td>1</td><td>Synchro Level 6 / pescata e sviluppo</td></tr><tr><td>Hi-Speedroid Chanbara</td><td>1</td><td>Synchro Level 5 / pressione Battle Phase</td></tr><tr><td>Hi-Speedroid Hagoita</td><td>1</td><td>Synchro Tuner Level 5 / ricorsione</td></tr><tr><td>Hi-Speedroid Puzzle</td><td>1</td><td>Synchro Level 4 / utility e recupero</td></tr><tr><td>Hi-Speedroid Cork Shooter</td><td>1</td><td>Synchro Tuner Level 3 / ricostruzione engine</td></tr><tr><td>Hi-Speedroid Glider #2</td><td>1</td><td>Synchro Tuner Level 5 / estensione e ricorsione</td></tr><tr><td>Hi-Speedroid Rubber Band Shooter</td><td>2</td><td>Link-2 / conversione risorse in accesso</td></tr></tbody></table>\n<p><strong>Architettura:</strong> 26 mostri, 9 Magie, 5 Trappole. Motore principale: Speedroid; non-engine: Ash Blossom, Fuwalos, Droll, Veiler, Called by the Grave, Talent e Impermanence. La V02 aumenta la componente non-engine rispetto alla V01, con Fuwalos e Ash a tre copie e più copie di Darumaknocker.</p>\n<p><strong>Ruoli chiave:</strong> Terrortop è l'accesso autonomo; Marble Machine è lo starter da Normal Summon; Scratch converte una carta Speedroid in mano in accesso al mostro mancante; Taketomborg e CarTurbo estendono dopo aver stabilito un mostro WIND; Darumaknocker è un Tuner di Livello 4 che si auto-evoca mandando una carta Speedroid dal Deck al GY e può cercare una S/T quando lascia il Terreno per il GY. Le restrizioni WIND devono essere pianificate prima di ogni estensione.</p>\n<p><strong>Side Deck:</strong> 0/15, lasciato vuoto su indicazione dell'utente.</p>\n<p class=\"note\"><strong>Legalità:</strong> Called by the Grave è segnalata come anomalia da risolvere rispetto alla Banlist TCG EU corrente. La lista è registrata come fornita, ma non va considerata legalmente approvata fino alla sostituzione/decisione dell'utente.</p>"
+            }
+          ]
         }
       ],
       "deckEvolution": {
-        "summary": "La V01 conserva la configurazione originale del prodotto Legendary ARC-V Decks. Le evoluzioni saranno registrate in versioni successive, senza sovrascrivere la lista storica.",
+        "summary": "V01 conserva la lista originale del prodotto. V02 ARC-V 3x aumenta consistenza e interazioni generiche senza sovrascrivere la versione storica.",
         "steps": [
           {
             "version": "V01",
             "title": "Legendary ARC-V Decks",
             "description": "Lista originale del prodotto Konami · 40 Main / 15 Extra."
+          },
+          {
+            "version": "V02",
+            "title": "ARC-V 3x",
+            "description": "Tre copie dei Legendary ARC-V Decks: più starter/extender, Darumaknocker a 3 e staple più dense. Side Deck ancora da costruire."
           }
         ]
       },
