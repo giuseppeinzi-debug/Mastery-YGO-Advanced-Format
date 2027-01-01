@@ -816,11 +816,23 @@ function enhanceDmfChapterVisuals(root,id){
  });
  if(id!=='engines'&&id!=='combo-library')return;
  const allCards=[...(version.decklist?.main||[]),...(version.decklist?.extra||[])].map(([name])=>canonicalCardImageName(name));
- const targets=id==='engines'?[...root.querySelectorAll('.card-entry')]:[...root.querySelectorAll('.card-entry')];
+ const targets=[...root.querySelectorAll('.card-entry')];
+ const speedroidComboCards={
+  'srv2-01':['Speedroid Terrortop','Speedroid Taketomborg','Speedroid Red-Eyed Dice','Clear Wing Synchro Dragon'],
+  'srv2-02':['Speedroid Marble Machine','Speedroid Taketomborg','Speedroid Red-Eyed Dice','Hi-Speedroid Rubber Band Shooter'],
+  'srv2-03':['Speedroid Terrortop','Speedroid CarTurbo','Hi-Speedroid Kitedrake'],
+  'srv2-04':['Speedroid Wheel','Speedroid Red-Eyed Dice','Hi-Speedroid Chanbara'],
+  'srv2-05':['Hi-Speedroid Glider #2','Clear Wing Synchro Dragon'],
+  'srv2-06':['Hi-Speedroid Cork Shooter','Speedroid Terrortop','Speedroid Taketomborg'],
+  'srv2-07':['Hi-Speedroid Hagoita','Speedroid Den-Den Daiko Duke','Speedroid Red-Eyed Dice']
+ };
  targets.forEach(entry=>{
   if(entry.querySelector('.dmf-inline-thumbnails'))return;
   const text=(entry.textContent||'').toLowerCase();
-  const names=allCards.filter(name=>text.includes(name.toLowerCase())).slice(0,4);
+  const heading=(entry.querySelector('.card-entry-head h3,.card-entry-head h4,h3,h4')?.textContent||'').toLowerCase();
+  const speedroidKey=heading.match(/srv2-0[1-7]/)?.[0];
+  const mapped=id==='combo-library'&&currentDeck?.id==='speedroid'&&selectedDeckVersion==='v02'&&speedroidKey?speedroidComboCards[speedroidKey]:null;
+  const names=(mapped||allCards.filter(name=>text.includes(name.toLowerCase()))).map(canonicalCardImageName).filter(name=>allCards.some(card=>card.toLowerCase()===name.toLowerCase())).slice(0,4);
   if(!names.length)return;
   const wrap=document.createElement('div');wrap.className='dmf-inline-thumbnails';wrap.setAttribute('aria-label','Miniature delle carte citate');
   names.forEach(name=>{const node=document.createElement('div');node.className='interaction-card strategy-card-thumb';node.dataset.card=name;node.title=name;wrap.appendChild(node)});
