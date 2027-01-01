@@ -10,16 +10,16 @@
       "versionId": "v02",
       "versionLabel": "V02 · ARC-V 3x",
       "status": "running",
-      "overallPercent": 12,
-      "summary": "Decklist acquisita e conteggi verificati. Side Deck temporaneamente vuoto. Sviluppo dei contenuti DMF non ancora completato.",
-      "lastUpdated": "2027-01-01T23:40:00+01:00",
+      "overallPercent": 20,
+      "summary": "Decklist V02 registrata in data/decks.json con 40 Main, 15 Extra e Side vuoto. Prima mappa Deck Anatomy inserita con ruoli preliminari; legalità Called by the Grave da correggere prima dell'approvazione.",
+      "lastUpdated": "2027-01-01T23:59:00+01:00",
       "stages": [
         {
           "id": "decklist",
           "label": "Decklist Intelligence",
           "status": "completed",
           "percent": 100,
-          "note": "Main 40/40 · Extra 15/15 · Side 0/15"
+          "note": "Main 40/40 · Extra 15/15 · Side 0/15 · registrata"
         },
         {
           "id": "placement",
@@ -31,8 +31,9 @@
         {
           "id": "anatomy",
           "label": "Deck Anatomy & Card Knowledge",
-          "status": "pending",
-          "percent": 0
+          "status": "running",
+          "percent": 35,
+          "note": "Prima mappa inserita; schede approfondite e verifica ruoli Duel Lab ancora da completare."
         },
         {
           "id": "strategies",
@@ -85,8 +86,9 @@
         {
           "id": "banlist",
           "label": "Banlist & formato",
-          "status": "pending",
-          "percent": 0
+          "status": "running",
+          "percent": 25,
+          "note": "Rilevata anomalia: Called by the Grave nella lista fornita."
         },
         {
           "id": "approval",
