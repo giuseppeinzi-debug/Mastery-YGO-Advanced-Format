@@ -139,3 +139,27 @@ L'accesso al simulatore deve aprire prima una schermata di selezione, mai una co
 5. Dal simulatore operativo deve essere possibile tornare alla selezione combo senza cambiare deck o versione.
 6. La selezione e le combo mostrate devono essere filtrate sulla versione attiva. Le label e la struttura restano uniformi tra deck, mantenendo le peculiarità dell'archetipo.
 Questa sequenza è obbligatoria per tutti i deck presenti e futuri e va verificata in QA prima dell'approvazione.
+
+
+## Prima esecuzione completa documentale — Speedroid V02 · ARC-V 3x
+
+Questa esecuzione introduce un requisito vincolante: le versioni dello stesso deck devono avere contenuti e training separati. La V02 non deve riutilizzare automaticamente il dataset combo V01. Il selettore Duel Lab deve leggere la versione selezionata e mostrare il relativo set di scenari.
+
+### Output prodotto
+- Decklist V02 registrata separatamente in `data/decks.json`: Main 40, Extra 15, Side 0.
+- Deck Anatomy: ruoli registrati per 20 voci Main Deck e 13 voci Extra Deck.
+- Capitoli V02 distinti: Deck Anatomy, Engine & Sub-engine, Strategic Lines A/B/C, Extra Deck Mastery, Combo Library, End Board Mastery, Interactions.
+- Duel Lab: 8 scenari di training dedicati a Speedroid V02; dataset V01 preservato.
+- Banlist: etichetta versione e anomalie esplicitate.
+- DMF RUN STATUS aggiornato con contenuti prodotti, controlli completati e blocchi residui.
+
+### Gate normativo obbligatorio
+Riferimento controllato: Yu-Gi-Oh! TCG EU Advanced Format, Forbidden & Limited List efficace dal 19 ottobre 2026.
+Anomalie sulla decklist ricevuta:
+1. Called by the Grave ×1 — Forbidden, non utilizzabile.
+2. Triple Tactics Talent ×1 — Forbidden, non utilizzabile.
+3. Droll & Lock Bird ×2 — Limited a 1 copia, una copia eccedente.
+La DMF non deve sostituire automaticamente le carte. Deve segnalare le anomalie, mantenere la lista fornita come input originale e richiedere una decisione prima di dichiarare la versione tournament legal.
+
+### Stato e QA
+Il contenuto documentale e gli scenari sono stati prodotti. Non dichiarare conclusi i test live delle miniature, il test end-to-end del Duel Lab o l'approvazione torneo finché non siano effettivamente verificati. La pubblicazione e l'abilitazione definitiva della versione restano bloccate finché la decklist non viene resa conforme e i QA live non sono superati.
