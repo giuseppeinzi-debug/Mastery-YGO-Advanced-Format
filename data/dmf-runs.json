@@ -10,9 +10,9 @@
       "versionId": "v02",
       "versionLabel": "V02 · ARC-V 3x",
       "status": "running",
-      "overallPercent": 88,
-      "summary": "Aggiunti badge quantità dinamici in Deck Anatomy e miniature automatiche in Engine & Sub-engine e Combo Library. Regola inserita nella DMF. Deploy/QA visivo in attesa.",
-      "lastUpdated": "2027-01-02T01:20:00+01:00",
+      "overallPercent": 91,
+      "summary": "La correzione Combo Library è stata confermata dall'utente: miniature visibili. Rimangono da verificare quantità in Deck Anatomy e miniature in Engine & Sub-engine, oltre al QA finale di congruenza e navigazione.",
+      "lastUpdated": "2027-01-02T00:45:00+01:00",
       "stages": [
         {
           "id": "decklist",
@@ -81,15 +81,15 @@
           "id": "thumbnails",
           "label": "Thumbnail QA",
           "status": "running",
-          "percent": 80,
-          "note": "Generazione miniature aggiunta a Engine & Sub-engine e Combo Library; verifica live dopo deploy ancora da fare."
+          "percent": 90,
+          "note": "Combo Library: miniature confermate dall'utente dopo deploy #701. Da completare controllo Deck Anatomy ed Engine & Sub-engine."
         },
         {
           "id": "congruence",
           "label": "Congruenza & Zero Noise UI",
           "status": "running",
           "percent": 90,
-          "note": "Badge quantità e regole DMF aggiunti; QA visivo post-deploy in attesa."
+          "note": "Combo Library corretta e confermata; restano controlli finali quantità e miniature negli altri capitoli."
         },
         {
           "id": "banlist",
