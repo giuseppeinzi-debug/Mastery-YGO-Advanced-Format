@@ -4,8 +4,8 @@
     "title": "META STAPLES",
     "format": "Yu-Gi-Oh! TCG · Advanced Format · Europe",
     "reviewCadence": "Mensile",
-    "lastReviewed": "2026-12-19",
-    "reviewStatus": "Snapshot TCG aggiornato al 15/12/2026 · classificazioni distinte tra Generic, Staple e Meta Relevant; campioni e finestre temporali indicati nelle schede.",
+    "lastReviewed": "2027-01-01",
+    "reviewStatus": "Revisione TCG Advanced Format al 01/01/2027. Dati di utilizzo basati su 832 top list TCG degli ultimi 90 giorni, aggiornamento 28/12/2026; Main e Side distinti. Le quote descrivono diffusione nel campione, non universalità. OCG e Genesys esclusi.",
     "description": "Archivio trasversale di carte generiche e staple. Genericità, diffusione e rilevanza competitiva sono valutazioni distinte: una carta non viene definita meta staple senza riscontri nel formato.",
     "categories": [
       {
@@ -90,27 +90,28 @@
         "type": "Trap · Normal",
         "tags": [
           "Generic",
-          "Staple",
           "Meta Relevant"
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Alla fine della Battle Phase, se l'avversario controlla più carte, lo costringe a bandire coperte carte fino ad averne lo stesso numero.",
-        "role": "Riduzione di board; attenzione alla condizione di attivazione e al fatto che il giocatore che la attiva deve controllare zero carte per attivarla dalla mano.",
-        "metaEvidence": "3 copie nel 38% delle Side Deck Angelechy Elfnote.",
-        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
-        "sourceDate": "2026-12-15"
+        "role": "Board breaker da Side situazionale; richiede la finestra di fine Battle Phase e la condizione per attivarla dalla mano.",
+        "metaEvidence": "Presente nel 9% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/board-breakers/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Forbidden Droplet",
         "category": "board-breakers",
         "type": "Spell · Quick-Play",
         "tags": [
-          "Generic",
-          "Staple"
+          "Generic"
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Invia carte dalla mano o Terreno al Cimitero come costo, bersaglia mostri avversari e nega i loro effetti con riduzione ATK.",
-        "role": "Interazione e board breaker; la scelta dei costi influenza le risposte possibili dell'avversario."
+        "role": "Board breaker generico ma a bassa diffusione nel campione attuale; i costi e il tipo delle carte inviate determinano le risposte avversarie possibili.",
+        "metaEvidence": "Presente nel 6% delle Main Deck e nell'1% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/board-breakers/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Hey, Trunade!",
@@ -128,14 +129,13 @@
         "category": "board-breakers",
         "type": "Monster · Effect",
         "tags": [
-          "Generic",
-          "Meta Relevant"
+          "Generic"
         ],
         "effectSummary": "Può essere Evocato Specialmente sul Terreno avversario offrendo come Tributo 2 mostri che controlla; il controllore subisce danni durante le proprie Standby Phase.",
-        "role": "Rimozione tramite Tributo contro mostri difficili da bersagliare o distruggere; sostituisce la Normal Summon del turno.",
-        "metaEvidence": "3 copie nel 50% delle Side Deck Angelechy Elfnote.",
-        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
-        "sourceDate": "2026-12-15",
+        "role": "Rimozione da Side tramite Tributo di due mostri avversari; scelta molto situazionale e incompatibile con la Normal Summon del turno.",
+        "metaEvidence": "Presente nel 4% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/board-breakers/",
+        "sourceDate": "2026-12-28",
         "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
@@ -300,10 +300,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Scartandola, può negare l'attivazione di un effetto che include aggiungere dal Deck alla mano, Evocare Specialmente dal Deck o mandare dal Deck al Cimitero.",
-        "role": "Interazione versatile contro ricerca, estensione e setup dal Deck. Verificare che l'effetto attivato includa almeno una delle azioni indicate nel testo.",
-        "metaEvidence": "3 copie nel 98% delle 129 liste Angelechy; 3 copie nel 100% delle 19 liste Angelechy Toon.",
-        "source": "https://reprintradar.com/meta/angelechy/",
-        "sourceDate": "2026-12-15"
+        "role": "Hand Trap generica ad ampia diffusione; nega effetti che includono ricerca, Special Summon dal Deck o invio dal Deck al Cimitero.",
+        "metaEvidence": "Presente nell'89% delle Main Deck e nel 9% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "D.D. Crow",
@@ -328,10 +328,10 @@
         ],
         "status": "Limited · massimo 1 copia totale",
         "effectSummary": "Dopo che l'avversario aggiunge una o più carte dal Deck alla mano fuori dalla Draw Phase, impedisce ulteriori aggiunte dal Deck alla mano per il resto del turno.",
-        "role": "Interrompe sequenze di ricerca e motori che aggiungono ripetutamente carte.",
-        "metaEvidence": "1 copia nell'89% delle 129 liste Angelechy; carta limitata a 1 copia totale.",
-        "source": "https://reprintradar.com/meta/angelechy/",
-        "sourceDate": "2026-12-15"
+        "role": "Hand Trap molto diffusa nel formato osservato; dopo un'aggiunta dal Main Deck alla mano blocca ulteriori aggiunte da entrambi i Main Deck per il turno.",
+        "metaEvidence": "Carta Limited: presente nel 91% delle Main Deck e nel 5% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Effect Veiler",
@@ -376,10 +376,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può scartarsi per distruggere una carta sul Terreno che attiva il proprio effetto, senza negarlo.",
-        "role": "Rimuove carte-chiave che attivano effetti sul Terreno; non è una negazione e non ferma effetti che non richiedono la carta sul Terreno.",
-        "metaEvidence": "3 copie nel 98% delle liste Elfnote e nel 97% delle liste Angelechy.",
-        "source": "https://reprintradar.com/meta/elfnote/",
-        "sourceDate": "2026-12-15"
+        "role": "Hand Trap molto diffusa che distrugge la carta sul Terreno che attiva il proprio effetto; non nega l'effetto.",
+        "metaEvidence": "Presente nell'83% delle Main Deck e nel 12% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Mulcharmy Fuwalos",
@@ -392,10 +392,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Hand Trap che genera vantaggio quando l'avversario effettua determinate Special Summon dal Deck o Extra Deck.",
-        "role": "Interazione preventiva contro strategie che sviluppano molte evocazioni. Va valutata in base al matchup e alla costruzione del deck.",
-        "metaEvidence": "3 copie nel 98% delle liste Elfnote e nel 74% delle liste Angelechy.",
-        "source": "https://reprintradar.com/meta/elfnote/",
-        "sourceDate": "2026-12-15"
+        "role": "Hand Trap ad alta diffusione nel Main Deck; genera pescate sulle Special Summon dal Deck/Extra Deck, con efficacia dipendente dal matchup e dal vincolo Mulcharmy.",
+        "metaEvidence": "3 copie nell'88% delle Main Deck e nel 11% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Mulcharmy Purulia",
@@ -406,10 +406,10 @@
           "Meta Relevant"
         ],
         "effectSummary": "Hand Trap della serie Mulcharmy che limita il vantaggio generato da determinate Special Summon dell'avversario dalla mano o dal Deck, secondo il testo specifico.",
-        "role": "Scelta di Side o Main in base al matchup; verificare con precisione le zone e le condizioni del testo.",
-        "metaEvidence": "3 copie nel 61% delle Side Deck Angelechy; scelta di Side e non staple universale Main Deck.",
-        "source": "https://reprintradar.com/meta/angelechy/",
-        "sourceDate": "2026-12-15",
+        "role": "Scelta di Side molto frequente contro strategie che Evocano dalla mano; non va descritta come staple universale del Main Deck.",
+        "metaEvidence": "Presente nel 16% delle Main Deck e nel 65% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/side-deck/",
+        "sourceDate": "2026-12-28",
         "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
@@ -418,15 +418,14 @@
         "type": "Monster · Effect",
         "tags": [
           "Generic",
-          "Staple",
           "Meta Relevant"
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Dopo che l'avversario ha Evocato Normalmente o Specialmente almeno 5 mostri durante il turno, può offrire come Tributo quanti più mostri possibile sul Terreno e poi Evocarsi.",
-        "role": "Punisce le linee combo con molte evocazioni; la finestra e la possibilità di risposta dell'avversario sono decisive.",
-        "metaEvidence": "3 copie nel 75% delle Side Deck Angelechy Elfnote.",
-        "source": "https://reprintradar.com/meta/angelechy-elfnote/",
-        "sourceDate": "2026-12-15"
+        "role": "Hand Trap/board breaker da Side contro strategie che raggiungono cinque o più Summon nella Main Phase; la finestra e il matchup ne condizionano l'efficacia.",
+        "metaEvidence": "Presente nel 16% delle Main Deck e nel 41% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/side-deck/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Skull Meister",
@@ -437,10 +436,10 @@
           "Meta Relevant"
         ],
         "effectSummary": "Quando un effetto viene attivato nel Cimitero avversario, può essere scartato per negare quell'effetto.",
-        "role": "Hand Trap specializzata contro effetti attivati nel Cimitero; non risponde a ogni carta che semplicemente si trova lì.",
-        "metaEvidence": "3 copie nel 79% delle Side Deck Angelechy Toon; 3 copie nel 40% delle Side Deck Angelechy.",
-        "source": "https://reprintradar.com/meta/angelechy-toon/",
-        "sourceDate": "2026-12-15",
+        "role": "Interazione da Side contro effetti attivati nel Cimitero; la diffusione è soprattutto da Side e dipende dai matchup.",
+        "metaEvidence": "Presente nel 7% delle Main Deck e nel 37% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/side-deck/",
+        "sourceDate": "2026-12-28",
         "status": "Legal · Unlimited (lista 19/10/2026)"
       },
       {
@@ -661,10 +660,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Può essere attivata dalla mano se l'avversario controlla almeno 2 Magie/Trappole; distrugge una Magia/Trappola scoperta.",
-        "role": "Interazione rapida contro retrocampo, spesso considerata per il Side Deck.",
-        "metaEvidence": "Opzione going-second contro Angelechy e Toon; compare tra le risposte side/board breaker del meta snapshot.",
-        "source": "https://reprintradar.com/meta/toon/",
-        "sourceDate": "2026-12-15"
+        "role": "Rimozione mirata di Magie/Trappole scoperte; Side card di grande diffusione contro strategie basate su backrow scoperta, ma non staple universale.",
+        "metaEvidence": "Presente nell'8% delle Main Deck e nel 54% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/board-breakers/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Baronne de Fleur",
@@ -746,9 +745,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Bersaglia un mostro scoperto avversario e nega i suoi effetti fino alla fine del turno; se Set, può essere attivata dalla mano quando non si controllano carte.",
-        "role": "Interazione flessibile da mano o retrocampo; la colonna può avere rilevanza per il suo effetto aggiuntivo.",
-        "metaEvidence": "Staple generica di interazione; nessuna quota di utilizzo attribuita nel campione consultato.",
-        "sourceDate": "2026-12-14"
+        "role": "Interazione generica diffusa ma non universale nel campione corrente; la possibilità di attivarla dalla mano richiede di non controllare carte.",
+        "metaEvidence": "Presente nel 30% delle Main Deck e nel 6% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "sourceDate": "2026-12-28",
+        "source": "https://reprintradar.com/hand-traps/"
       },
       {
         "name": "Skill Drain",
@@ -856,10 +856,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Se l'avversario controlla una carta, può essere attivata dalla mano. Quando viene attivata una carta o un effetto che include un effetto che Evoca Specialmente uno o più mostri, nega quell'effetto; se hai una Trappola nel Cimitero, distrugge anche quella carta.",
-        "role": "Negazione da mano contro effetti che Evocano Specialmente. Se attivata dalla mano, impedisce per il resto del Duello di attivare gli effetti dei mostri LUCE, TERRA e VENTO: la restrizione può renderla incompatibile con molte strategie.",
-        "metaEvidence": "3 copie nel 98% delle liste Angelechy e nel 100% delle liste Angelechy Toon del campione recente.",
-        "source": "https://reprintradar.com/meta/angelechy/",
-        "sourceDate": "2026-12-15"
+        "role": "Trappola d'interruzione diffusa nel campione, ma archetype-dependent: l'attivazione dalla mano applica un lock sugli effetti di mostri LIGHT, EARTH e WIND per il resto del Duello.",
+        "metaEvidence": "Presente nel 34% delle Main Deck e nel 5% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Dominus Purge",
@@ -872,10 +872,10 @@
         ],
         "status": "Legal · Unlimited (lista 19/10/2026)",
         "effectSummary": "Se l'avversario controlla una carta, può essere attivata dalla mano. Quando viene attivata una carta o un effetto che include un effetto che aggiunge carte dal Deck alla mano, nega quell'effetto; se hai una Trappola nel Cimitero, distrugge anche quella carta.",
-        "role": "Negazione da mano contro ricerca dal Deck. Se attivata dalla mano, impedisce per il resto del Duello di attivare gli effetti dei mostri OSCURITÀ, ACQUA e FUOCO: la restrizione va controllata prima di inserirla in una strategia.",
-        "metaEvidence": "3 copie nel 98% delle liste Angelechy secondo il campione competitivo recente.",
-        "source": "https://reprintradar.com/meta/angelechy/",
-        "sourceDate": "2026-12-15"
+        "role": "Trappola contro effetti che aggiungono dal Deck alla mano; archetype-dependent per il lock sugli effetti di mostri DARK, WATER e FIRE se attivata dalla mano.",
+        "metaEvidence": "Presente nel 21% delle Main Deck e nel 2% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       },
       {
         "name": "Foolish Burial Goods",
@@ -908,6 +908,83 @@
         "metaEvidence": "2 copie nel 31% delle liste Angelechy: scelta flessibile, non inclusione universale.",
         "source": "https://reprintradar.com/meta/angelechy/",
         "sourceDate": "2026-12-15"
+      },
+      {
+        "name": "Hey, Space Trunade!",
+        "category": "board-breakers",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (lista 19/10/2026)",
+        "effectSummary": "Rimanda fino a 2 carte dal Terreno alla mano; poi ciascun giocatore mette in fondo al Deck dalla propria mano un numero di carte pari a quelle rimandate.",
+        "role": "Board breaker da Side molto presente nel campione contro board con permanenti chiave; non distrugge né bandisce e il riordino delle mani è parte della risoluzione.",
+        "metaEvidence": "Presente nell'8% delle Main Deck e nel 36% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/board-breakers/",
+        "sourceDate": "2026-12-28"
+      },
+      {
+        "name": "Gordian Slicer",
+        "category": "board-breakers",
+        "type": "Spell · Normal",
+        "tags": [
+          "Generic",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (lista 19/10/2026)",
+        "effectSummary": "All'inizio della Main Phase 1 o 2, bersaglia carte scoperte sul Terreno; per ciascun bersaglio bandisce 1 carta dalla mano oppure 6 carte dall'Extra Deck coperte, poi rimanda i bersagli alla mano. Attivazione ed effetto non possono essere negati.",
+        "role": "Board breaker da Side di nicchia per rimuovere carte scoperte senza distruggerle; il costo elevato in mano o Extra Deck lo rende dipendente dalla costruzione e dal matchup.",
+        "metaEvidence": "Presente nel 4% delle Main Deck e nel 14% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/board-breakers/",
+        "sourceDate": "2026-12-28"
+      },
+      {
+        "name": "The Great Gallant Bandit",
+        "category": "generic-monsters",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (lista 19/10/2026)",
+        "effectSummary": "Può essere Evocato tramite Tributo scoperto offrendo mostri dalla mano e/o dal Terreno avversario mentre non si controllano mostri. Se Evocato Normalmente/Settato e controllato, può negare e distruggere l'attivazione di un effetto avversario attivato nella mano, Cimitero o zona bandite; durante la Battle Phase può rivelare la mano per cambiare in Difesa i mostri avversari.",
+        "role": "Mostro di controllo da Side o Main in strategie che possono sfruttare la procedura di Tribute Summon e tollerare i requisiti di campo; non è uno staple universale.",
+        "metaEvidence": "Presente nel 18% delle Main Deck e nel 22% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/side-deck/",
+        "sourceDate": "2026-12-28"
+      },
+      {
+        "name": "Dominus Spark",
+        "category": "traps",
+        "type": "Trap · Normal",
+        "tags": [
+          "Generic",
+          "Archetype-dependent",
+          "Meta Relevant"
+        ],
+        "status": "Legal · Unlimited (lista 19/10/2026)",
+        "effectSummary": "Durante un turno in cui l'avversario ha attivato un effetto mostro nella mano o nel Cimitero, può essere attivata dalla mano: bersaglia e bandisce un mostro avversario; se non hai Trappole nel Cimitero, l'avversario può Evocare Specialmente un mostro dalla mano. L'attivazione dalla mano applica inoltre un lock sugli effetti di mostri EARTH, WATER, FIRE e WIND per il resto del Duello.",
+        "role": "Trappola da Side contro effetti mostro dalla mano/Cimitero; archetype-dependent per il lock attributi e per la condizione aggiuntiva se il Cimitero non contiene Trappole.",
+        "metaEvidence": "Presente nel 10% delle Main Deck e nel 5% delle Side Deck del campione di 832 top list TCG (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
+      },
+      {
+        "name": "Mulcharmy Meowls",
+        "category": "hand-traps",
+        "type": "Monster · Effect",
+        "tags": [
+          "Generic",
+          "Archetype-dependent"
+        ],
+        "status": "Legal · Unlimited (lista 19/10/2026)",
+        "effectSummary": "Se non controlli carte, può essere scartata come Quick Effect: per il turno, ogni volta che l'avversario Evoca Specialmente mostri da qualsiasi Cimitero o dalla zona bandite, peschi 1 carta; si applica il limite di carte in mano nella End Phase e il vincolo di attivazione di un altro effetto Mulcharmy.",
+        "role": "Hand Trap mirata a strategie che riciclano risorse dal Cimitero o dalla zona bandite; scelta di Side e dipendente dal matchup, non staple generalista.",
+        "metaEvidence": "Riportata come opzione Side in circa il 4% delle top list TCG del campione (ultimi 90 giorni; aggiornamento 28/12/2026).",
+        "source": "https://reprintradar.com/hand-traps/",
+        "sourceDate": "2026-12-28"
       }
     ],
     "sources": [
@@ -965,6 +1042,26 @@
         "label": "Konami · Yu-Gi-Oh! Neuron Card Database",
         "url": "https://www.db.yugioh-card.com/yugiohdb/",
         "purpose": "Fonte primaria per testo ufficiale delle carte, tipologia e dati di stampa."
+      },
+      {
+        "label": "Reprint Radar · TCG Meta decks (aggiornato 01/01/2027)",
+        "url": "https://reprintradar.com/meta/",
+        "purpose": "Top-cut TCG degli ultimi 30 giorni e metodologia; esclude OCG e Genesys."
+      },
+      {
+        "label": "Reprint Radar · Hand Traps (aggiornato 28/12/2026)",
+        "url": "https://reprintradar.com/hand-traps/",
+        "purpose": "Diffusione Main/Side su 832 top list TCG degli ultimi 90 giorni e matchup."
+      },
+      {
+        "label": "Reprint Radar · Board Breakers (aggiornato 28/12/2026)",
+        "url": "https://reprintradar.com/board-breakers/",
+        "purpose": "Diffusione Main/Side e matchup su 832 top list TCG degli ultimi 90 giorni."
+      },
+      {
+        "label": "Reprint Radar · Side Deck Cards (aggiornato 28/12/2026)",
+        "url": "https://reprintradar.com/side-deck/",
+        "purpose": "Diffusione delle scelte Side su 832 top list TCG degli ultimi 90 giorni."
       }
     ],
     "snapshotDate": "2026-12-15",
