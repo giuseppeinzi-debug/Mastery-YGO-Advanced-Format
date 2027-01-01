@@ -193,3 +193,7 @@ V03 deve essere mantenuta come versione separata e aggiornata nel tempo. Ogni re
 - In **Combo Library**, ogni combo deve mostrare le miniature delle carte coinvolte, ricavate dai nomi delle carte presenti nel contenuto della singola combo. Mostrare un gruppo compatto (massimo 4 miniature per riga/blocco), senza duplicare la stessa carta.
 - Le miniature devono essere cliccabili per l'anteprima ingrandita e avere alt/title accessibili. Se un'immagine non è disponibile, eseguire il recupero automatico e mostrare un fallback esplicito, non uno spazio vuoto.
 - Il QA DMF deve controllare quantità corrette per Main/Extra/Side, presenza dei badge in Deck Anatomy, miniature in Engine & Sub-engine e miniature per ciascuna Combo Library. Il controllo deve essere ripetuto per ogni deck e ogni versione.
+
+
+### Correzione QA Combo Library — mapping esplicito per linea
+Il matching automatico dei nomi nel testo non è sufficiente per combo scritte con nomi abbreviati o alias. Per ogni combo la DMF deve associare esplicitamente le carte starter, extender/materiali e payoff tramite mapping per ID della linea; poi deve renderizzare le miniature reali con `enhanceInteractionMaps`. Il QA deve aprire ogni linea (non solo il primo pannello) e verificare che il gruppo di miniature sia visibile e corretto. Per Speedroid V02 sono mappate individualmente le linee SRV2-01…SRV2-07.
