@@ -732,7 +732,7 @@
           "mainCount": 40,
           "extraCount": 15,
           "trainingAvailable": true,
-          "banlistLabel": "TCG EU Advanced · 19/10/2026 · 3 anomalie",
+          "banlistLabel": "TCG EU Advanced · riferimento 19/10/2026 · contiene Forbidden",
           "decklist": {
             "main": [
               [
@@ -917,7 +917,7 @@
             }
           ],
           "decklistValidation": {
-            "status": "blocked",
+            "status": "archival-version",
             "banlist": "TCG EU Advanced",
             "effectiveDate": "2026-10-19",
             "issues": [
@@ -940,8 +940,13 @@
                 "allowed": 1
               }
             ],
-            "sideDeck": "empty"
-          }
+            "sideDeck": "empty",
+            "note": "Lista conservata intenzionalmente come configurazione 3x del prodotto. Le anomalie Forbidden/Limited sono segnalate, non corrette. V02 non è dichiarata torneo-legale."
+          },
+          "banlistBadges": [
+            "FORBIDDEN_CARDS",
+            "LIMITED_QUANTITY_EXCEEDED"
+          ]
         }
       ],
       "deckEvolution": {
