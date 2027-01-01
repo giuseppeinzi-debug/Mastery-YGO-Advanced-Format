@@ -183,3 +183,13 @@ La presenza di carte oggi Forbidden o Limited **non autorizza la DMF a modificar
 
 ### V03 META — ciclo di aggiornamento
 V03 deve essere mantenuta come versione separata e aggiornata nel tempo. Ogni revisione deve controllare la Banlist ufficiale TCG EU, la data di efficacia, le carte diventate Forbidden/Limited/Semi-Limited, i cambiamenti del metagame e le sostituzioni necessarie. Ogni modifica va documentata in Deck Evolution; V01 e V02 restano immutate.
+
+
+## Regola visuale obbligatoria — quantità e miniature nei capitoli
+
+- In **Deck Anatomy**, ogni carta che compone la versione deve mostrare la quantità effettiva della decklist come badge breve e leggibile: `1x`, `2x`, `3x` ecc. Il dato va letto dalla decklist della versione selezionata, mai scritto manualmente nel testo e mai dedotto dal numero di occorrenze.
+- Il badge deve comparire accanto al nome della carta nella testata della relativa scheda; deve aggiornarsi quando si cambia deck o versione.
+- In **Engine & Sub-engine**, le schede e i blocchi strategici che citano carte devono mostrare miniature reali delle carte citate, recuperate dal database immagini e con fallback di risoluzione. Non lasciare sezioni di engine puramente testuali quando si parla di carte specifiche.
+- In **Combo Library**, ogni combo deve mostrare le miniature delle carte coinvolte, ricavate dai nomi delle carte presenti nel contenuto della singola combo. Mostrare un gruppo compatto (massimo 4 miniature per riga/blocco), senza duplicare la stessa carta.
+- Le miniature devono essere cliccabili per l'anteprima ingrandita e avere alt/title accessibili. Se un'immagine non è disponibile, eseguire il recupero automatico e mostrare un fallback esplicito, non uno spazio vuoto.
+- Il QA DMF deve controllare quantità corrette per Main/Extra/Side, presenza dei badge in Deck Anatomy, miniature in Engine & Sub-engine e miniature per ciascuna Combo Library. Il controllo deve essere ripetuto per ogni deck e ogni versione.
