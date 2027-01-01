@@ -10,9 +10,9 @@
       "versionId": "v02",
       "versionLabel": "V02 · ARC-V 3x",
       "status": "running",
-      "overallPercent": 76,
-      "summary": "Decklist e 7 capitoli V02 prodotti. Duel Lab dispone di 8 scenari specifici V02. Banlist ufficiale verificata: 2 carte Forbidden e 1 quantità eccedente. QA miniature e test end-to-end ancora da completare; pubblicazione bloccata dalla legalità.",
-      "lastUpdated": "2027-01-02T00:20:00+01:00",
+      "overallPercent": 82,
+      "summary": "V02 mantenuta intenzionalmente come configurazione 3x del prodotto, senza correzioni banlist. Le carte Forbidden e le quantità Limited sono segnalate con badge; la conformità torneo è distinta dall'approvazione documentale. V03 sarà la versione META aggiornata.",
+      "lastUpdated": "2027-01-02T00:55:00+01:00",
       "stages": [
         {
           "id": "decklist",
@@ -96,14 +96,14 @@
           "label": "Banlist & formato",
           "status": "completed",
           "percent": 100,
-          "note": "TCG EU 19/10/2026: Called by the Grave Forbidden; Triple Tactics Talent Forbidden; Droll & Lock Bird Limited, 2 presenti (max 1)."
+          "note": "Anomalie rilevate e annotate; V01/V02 archivio non si modificano. V03 META avrà conformità aggiornata."
         },
         {
           "id": "approval",
           "label": "Approval & Publication",
-          "status": "blocked",
-          "percent": 0,
-          "note": "Bloccata: decklist contiene 2 carte Forbidden e 1 copia eccedente; inoltre QA live miniature e test end-to-end da completare."
+          "status": "running",
+          "percent": 30,
+          "note": "Non bloccata dalla presenza di Forbidden nelle versioni archivio. Restano QA live miniature, congruenza e test funzionali."
         }
       ]
     }
