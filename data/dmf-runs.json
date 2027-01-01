@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2027-01-01T23:40:00+01:00",
+  "activeRunId": "speedroid-v02",
+  "runs": [
+    {
+      "id": "speedroid-v02",
+      "deckId": "speedroid",
+      "deckName": "Speedroid",
+      "versionId": "v02",
+      "versionLabel": "V02 · ARC-V 3x",
+      "status": "running",
+      "overallPercent": 12,
+      "summary": "Decklist acquisita e conteggi verificati. Side Deck temporaneamente vuoto. Sviluppo dei contenuti DMF non ancora completato.",
+      "lastUpdated": "2027-01-01T23:40:00+01:00",
+      "stages": [
+        {
+          "id": "decklist",
+          "label": "Decklist Intelligence",
+          "status": "completed",
+          "percent": 100,
+          "note": "Main 40/40 · Extra 15/15 · Side 0/15"
+        },
+        {
+          "id": "placement",
+          "label": "Deck Placement",
+          "status": "completed",
+          "percent": 100,
+          "note": "Speedroid V02 dopo V01 nella collezione Deck Leggendari ARC-V"
+        },
+        {
+          "id": "anatomy",
+          "label": "Deck Anatomy & Card Knowledge",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "strategies",
+          "label": "Strategic Lines A/B/C",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "extra",
+          "label": "Extra Deck Mastery",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "combos",
+          "label": "Combo Library",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "endboards",
+          "label": "End Board Mastery",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "interactions",
+          "label": "Interactions / META / Ruling",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "roles",
+          "label": "Duel Lab Card Role QA",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "thumbnails",
+          "label": "Thumbnail QA",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "congruence",
+          "label": "Congruenza & Zero Noise UI",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "banlist",
+          "label": "Banlist & formato",
+          "status": "pending",
+          "percent": 0
+        },
+        {
+          "id": "approval",
+          "label": "Approval & Publication",
+          "status": "blocked",
+          "percent": 0,
+          "note": "Richiede completamento QA e approvazione utente"
+        }
+      ]
+    }
+  ]
+}
