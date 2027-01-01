@@ -1523,3 +1523,9 @@ body.combo-training-fullscreen #duelSimulator .duel-combo-selector{display:none!
 .banlist-version-badge.forbidden{background:rgba(190,65,65,.16);color:#e06b6b;border:1px solid rgba(190,65,65,.38)}
 .banlist-version-badge.limited{background:rgba(191,137,45,.15);color:#d5a94f;border:1px solid rgba(191,137,45,.35)}
 .duel-version-banlist-date{display:block;margin-top:5px;font-size:9px;color:var(--muted,#9aa8b8)}
+
+/* DMF: copy-count labels and inline card miniatures */
+.card-quantity-badge{display:inline-flex;align-items:center;justify-content:center;min-width:27px;padding:3px 7px;border-radius:999px;background:rgba(89,145,205,.16);border:1px solid rgba(89,145,205,.34);color:var(--text,#e8edf5);font-size:10px;font-weight:850;letter-spacing:.02em;line-height:1.2;white-space:nowrap}
+.dmf-inline-thumbnails{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:8px 0 12px}
+.dmf-inline-thumbnails .strategy-card-thumb{width:48px;height:68px;min-width:48px;border-radius:5px;overflow:hidden}
+.dmf-inline-thumbnails .strategy-card-thumb img{width:100%;height:100%;object-fit:cover}
