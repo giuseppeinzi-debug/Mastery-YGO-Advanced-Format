@@ -10,9 +10,9 @@
       "versionId": "v02",
       "versionLabel": "V02 · ARC-V 3x",
       "status": "running",
-      "overallPercent": 91,
-      "summary": "La correzione Combo Library è stata confermata dall'utente: miniature visibili. Rimangono da verificare quantità in Deck Anatomy e miniature in Engine & Sub-engine, oltre al QA finale di congruenza e navigazione.",
-      "lastUpdated": "2027-01-02T00:45:00+01:00",
+      "overallPercent": 95,
+      "summary": "Miniature Combo Library confermate dall'utente. Corretto il rendering: le sezioni Engine con heading e testo semplice ora ricevono miniature per blocco; badge quantità dinamici in Deck Anatomy. QA codice completato; deploy e conferma visuale Engine/Deck Anatomy in attesa.",
+      "lastUpdated": "2027-01-02T01:10:00+01:00",
       "stages": [
         {
           "id": "decklist",
@@ -81,15 +81,15 @@
           "id": "thumbnails",
           "label": "Thumbnail QA",
           "status": "running",
-          "percent": 90,
-          "note": "Combo Library: miniature confermate dall'utente dopo deploy #701. Da completare controllo Deck Anatomy ed Engine & Sub-engine."
+          "percent": 95,
+          "note": "Combo Library confermata dall'utente; Engine & Sub-engine corretto per sezioni h3 senza card-entry. Attesa deploy e conferma visiva."
         },
         {
           "id": "congruence",
           "label": "Congruenza & Zero Noise UI",
           "status": "running",
-          "percent": 90,
-          "note": "Combo Library corretta e confermata; restano controlli finali quantità e miniature negli altri capitoli."
+          "percent": 95,
+          "note": "Badge quantità agganciati alle 33 card-entry Speedroid V02; controllo live post-deploy in attesa."
         },
         {
           "id": "banlist",
@@ -102,8 +102,8 @@
           "id": "approval",
           "label": "Approval & Publication",
           "status": "running",
-          "percent": 30,
-          "note": "Non bloccata dalla presenza di Forbidden nelle versioni archivio. Restano QA live miniature, congruenza e test funzionali."
+          "percent": 60,
+          "note": "Contenuti e correzioni codice completati; attesa deploy e QA visivo finale."
         }
       ]
     }
