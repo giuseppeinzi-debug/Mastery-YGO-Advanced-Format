@@ -806,38 +806,56 @@ async function openDuelSimulator(trainingIndex=null){
 function renderSideDeckSection(deck){const cards=deck.decklist?.side||[];const count=cards.reduce((n,row)=>n+Number(row[1]||0),0);return '<section class="side-deck-panel"><div class="side-deck-heading"><div><div class="eyebrow">SIDE DECK · POST-SIDE</div><h3>Side Deck · '+count+' / 15</h3></div><span class="side-deck-limit">MAX 15</span></div>'+(cards.length?'<p>Carte disponibili per gli scambi tra un Duello e l’altro.</p><table class="side-deck-table"><thead><tr><th>Carta</th><th>Copie</th></tr></thead><tbody>'+cards.map(row=>'<tr><td>'+esc(row[0])+'</td><td>'+Number(row[1]||0)+'</td></tr>').join('')+'</tbody></table>':'<p class="side-deck-empty">Nessuna carta inserita nella lista attuale. Il Side Deck è predisposto per le future versioni e per i nuovi deck.</p>')+'<p class="side-deck-rule">Regola TCG: massimo 15 carte. Tra i Duelli puoi scambiare carte con Main Deck ed Extra Deck; al termine dello scambio, Main Deck ed Extra Deck devono mantenere lo stesso numero di carte che avevano prima dello scambio.</p></section>'}
 function enhanceDmfChapterVisuals(root,id){
  const version=currentDeck?.versions?.find(v=>v.id===selectedDeckVersion)||currentDeck?.versions?.[0];if(!version)return;
- const counts=new Map([...(version.decklist?.main||[]),...(version.decklist?.extra||[]),...(version.decklist?.side||[])].map(([name,count])=>[canonicalCardImageName(name).toLowerCase(),Number(count)]));
+ const pairs=[...(version.decklist?.main||[]),...(version.decklist?.extra||[]),...(version.decklist?.side||[])];
+ const counts=new Map(pairs.map(([name,count])=>[canonicalCardImageName(name).toLowerCase(),Number(count)]));
  root.querySelectorAll('.card-entry').forEach(entry=>{
-  const heading=entry.querySelector('.card-entry-head h3,.card-entry-head h4');if(!heading)return;
+  const heading=entry.querySelector('.card-entry-head h3,.card-entry-head h4,.card-entry h3,.card-entry h4');if(!heading)return;
   const name=canonicalCardImageName(heading.textContent).toLowerCase(),qty=counts.get(name);if(!qty)return;
-  const head=entry.querySelector('.card-entry-head');if(head&&!head.querySelector('.card-quantity-badge')){
+  const head=entry.querySelector('.card-entry-head')||heading.parentElement;
+  if(head&&!head.querySelector('.card-quantity-badge')){
    const badge=document.createElement('span');badge.className='card-quantity-badge';badge.textContent=qty+'x';badge.setAttribute('aria-label',qty+' copie nel deck');head.appendChild(badge);
   }
  });
  if(id!=='engines'&&id!=='combo-library')return;
- const allCards=[...(version.decklist?.main||[]),...(version.decklist?.extra||[])].map(([name])=>canonicalCardImageName(name));
- const targets=[...root.querySelectorAll('.card-entry')];
- const speedroidComboCards={
-  'srv2-01':['Speedroid Terrortop','Speedroid Taketomborg','Speedroid Red-Eyed Dice','Clear Wing Synchro Dragon'],
-  'srv2-02':['Speedroid Marble Machine','Speedroid Taketomborg','Speedroid Red-Eyed Dice','Hi-Speedroid Rubber Band Shooter'],
-  'srv2-03':['Speedroid Terrortop','Speedroid CarTurbo','Hi-Speedroid Kitedrake'],
-  'srv2-04':['Speedroid Wheel','Speedroid Red-Eyed Dice','Hi-Speedroid Chanbara'],
-  'srv2-05':['Hi-Speedroid Glider #2','Clear Wing Synchro Dragon'],
-  'srv2-06':['Hi-Speedroid Cork Shooter','Speedroid Terrortop','Speedroid Taketomborg'],
-  'srv2-07':['Hi-Speedroid Hagoita','Speedroid Den-Den Daiko Duke','Speedroid Red-Eyed Dice']
- };
- targets.forEach(entry=>{
-  if(entry.querySelector('.dmf-inline-thumbnails'))return;
-  const text=(entry.textContent||'').toLowerCase();
-  const heading=(entry.querySelector('.card-entry-head h3,.card-entry-head h4,h3,h4')?.textContent||'').toLowerCase();
-  const speedroidKey=heading.match(/srv2-0[1-7]/)?.[0];
-  const mapped=id==='combo-library'&&currentDeck?.id==='speedroid'&&selectedDeckVersion==='v02'&&speedroidKey?speedroidComboCards[speedroidKey]:null;
-  const names=(mapped||allCards.filter(name=>text.includes(name.toLowerCase()))).map(canonicalCardImageName).filter(name=>allCards.some(card=>card.toLowerCase()===name.toLowerCase())).slice(0,4);
-  if(!names.length)return;
+ const allCards=pairs.map(([name])=>canonicalCardImageName(name));
+ const alias=n=>n.toLowerCase().replace(/^speedroid\s+/,'').replace(/^hi-speedroid\s+/,'').replace(/\s+/g,' ').trim();
+ const makeThumbs=(names)=>{
   const wrap=document.createElement('div');wrap.className='dmf-inline-thumbnails';wrap.setAttribute('aria-label','Miniature delle carte citate');
-  names.forEach(name=>{const node=document.createElement('div');node.className='interaction-card strategy-card-thumb';node.dataset.card=name;node.title=name;wrap.appendChild(node)});
-  const head=entry.querySelector('.card-entry-head');if(head)head.insertAdjacentElement('afterend',wrap);else entry.prepend(wrap);
- });
- if(id==='engines'||id==='combo-library')enhanceInteractionMaps(root);
+  [...new Set(names)].slice(0,5).forEach(name=>{const node=document.createElement('div');node.className='interaction-card strategy-card-thumb';node.dataset.card=name;node.title=name;node.setAttribute('role','img');node.setAttribute('aria-label',name);wrap.appendChild(node)});
+  return wrap;
+ };
+ if(id==='engines'){
+  const headings=[...root.querySelectorAll('h3')];
+  headings.forEach(h=>{
+   if(h.nextElementSibling?.classList?.contains('dmf-inline-thumbnails'))return;
+   let text='';let el=h.nextElementSibling;while(el&&el.tagName!=='H3'){text+=' '+(el.textContent||'');el=el.nextElementSibling}
+   const lower=text.toLowerCase();
+   let names=allCards.filter(name=>lower.includes(name.toLowerCase())||lower.includes(alias(name)));
+   if(!names.length&&currentDeck?.id==='speedroid'){
+    const map=[['terrortop','Speedroid Terrortop'],['marble machine','Speedroid Marble Machine'],['scratch','Speedroid Scratch'],['darumaknocker','Speedroid Darumaknocker'],['taketomborg','Speedroid Taketomborg'],['carturbo','Speedroid CarTurbo'],['red-eyed dice','Speedroid Red-Eyed Dice'],['den-den daiko duke','Speedroid Den-Den Daiko Duke'],['double yoyo','Speedroid Double Yoyo'],['speed recovery','Speed Recovery'],['wheel','Speedroid Wheel']];
+    names=map.filter(([key])=>lower.includes(key)).map(([,name])=>name).filter(name=>allCards.includes(name));
+   }
+   if(names.length)h.insertAdjacentElement('afterend',makeThumbs(names));
+  });
+ }
+ if(id==='combo-library'){
+  const speedroidComboCards={
+   'srv2-01':['Speedroid Terrortop','Speedroid Taketomborg','Speedroid Red-Eyed Dice','Clear Wing Synchro Dragon'],
+   'srv2-02':['Speedroid Marble Machine','Speedroid Taketomborg','Speedroid Red-Eyed Dice','Hi-Speedroid Rubber Band Shooter'],
+   'srv2-03':['Speedroid Terrortop','Speedroid CarTurbo','Hi-Speedroid Kitedrake'],
+   'srv2-04':['Speedroid Wheel','Speedroid Red-Eyed Dice','Hi-Speedroid Chanbara'],
+   'srv2-05':['Hi-Speedroid Glider #2','Clear Wing Synchro Dragon'],
+   'srv2-06':['Hi-Speedroid Cork Shooter','Speedroid Terrortop','Speedroid Taketomborg'],
+   'srv2-07':['Hi-Speedroid Hagoita','Speedroid Den-Den Daiko Duke','Speedroid Red-Eyed Dice']
+  };
+  root.querySelectorAll('.card-entry').forEach(entry=>{
+   if(entry.querySelector('.dmf-inline-thumbnails'))return;
+   const heading=(entry.querySelector('h3,h4')?.textContent||'').toLowerCase();
+   const key=heading.match(/srv2-0[1-7]/)?.[0];
+   let names=currentDeck?.id==='speedroid'&&selectedDeckVersion==='v02'&&key?speedroidComboCards[key]:allCards.filter(name=>(entry.textContent||'').toLowerCase().includes(name.toLowerCase()));
+   if(names?.length)entry.querySelector('h4,h3')?.insertAdjacentElement('afterend',makeThumbs(names));
+  });
+ }
+ enhanceInteractionMaps(root);
 }
 function showChapter(id){const chapters=getActiveDeckChapters(currentDeck);const c=chapters.find(x=>x.id===id);if(!c)return;currentChapter=id;document.querySelectorAll('.chapter-nav-button').forEach(b=>{const active=b.dataset.chapter===id;b.classList.toggle('active',active);b.setAttribute('aria-pressed',active?'true':'false')});const el=document.getElementById('chapterContent');if(id==='duel-simulator'){duelPanelView='field';revolutionExpandedNode='';el.innerHTML='<article class="content-panel"><div class="eyebrow">STRUMENTO DI TEST · '+String(chapters.indexOf(c)+1).padStart(2,'0')+' / '+String(chapters.length).padStart(2,'0')+'</div><h2>'+esc(c.title)+'</h2><p>Simula la mano iniziale e organizza le carte nelle zone del duello.</p><div id="duelSimulator"></div></article>';openDuelSimulator();return}el.innerHTML='<article class="content-panel"><div class="eyebrow">CAPITOLO DI STUDIO · '+String(chapters.indexOf(c)+1).padStart(2,'0')+' / '+String(chapters.length).padStart(2,'0')+'</div><h2>'+esc(c.title)+'</h2>'+c.content+(id==='anatomy'?renderSideDeckSection(currentDeck):'')+'</article>';enhanceCardEntries(el);enhanceInteractionMaps(el);enhanceDmfChapterVisuals(el,id);if(id==='combo-library'){setupComboNavigation(el)}else{setupCardFilters(el)}}document.getElementById('addDeck').onclick=()=>alert('Per aggiungere un deck, aggiorneremo data/decks.json con la lista esatta delle carte e creeremo il suo percorso indipendente.');let deferredPrompt;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;const b=document.getElementById('installBtn');b.hidden=false;b.onclick=async()=>{deferredPrompt.prompt();deferredPrompt=null;b.hidden=true}});const updateBtn=document.getElementById('updateBtn');const syncStatus=document.getElementById('syncStatus');if('serviceWorker'in navigator){navigator.serviceWorker.addEventListener('controllerchange',()=>{if(refreshing)return;refreshing=true;window.location.reload()});window.addEventListener('load',async()=>{try{swRegistration=await navigator.serviceWorker.register('service-worker.js');await swRegistration.update()}catch(e){console.error('Service worker:',e)}})}updateBtn.onclick=async()=>{updateBtn.disabled=true;updateBtn.textContent='Forzo aggiornamento…';syncStatus.textContent='PULIZIA CACHE';try{if('serviceWorker'in navigator){swRegistration=swRegistration||await navigator.serviceWorker.getRegistration();if(swRegistration){await swRegistration.update();if(swRegistration.waiting){swRegistration.waiting.postMessage({type:'SKIP_WAITING'});updateBtn.textContent='Installazione…';return}await swRegistration.unregister()}}if('caches'in window){const keys=await caches.keys();await Promise.all(keys.map(key=>caches.delete(key)))}const url=new URL(window.location.href);url.searchParams.set('refresh',Date.now().toString());window.location.replace(url.toString())}catch(e){console.error(e);updateBtn.textContent='Riprova';syncStatus.textContent='AGGIORNAMENTO NON RIUSCITO';updateBtn.disabled=false}};init();
